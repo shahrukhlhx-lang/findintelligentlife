@@ -93,7 +93,7 @@ for n, (big, more) in enumerate(BIG, 1):
     more = f' <span>{more}</span>' if more else ''
     story += f'<li class="scene s{n}"><div class="hold"><div class="art" role="img" aria-label="{alt}">{svg}</div><p class="verse">{big}{more}</p></div></li>\n'
 
-WHO = 'Author: Shahrukh Amir. The idea, the choice to draw by lot and the main decisions came from the author, who read the reports and answers for this page. AI agents (Claude, made by Anthropic; for some checks Codex, made by OpenAI) did the looking, the checking, the figures and most of the words. No astronomer has checked it, it is not peer reviewed, and no person has recalculated the numbers.'
+WHO = 'Author: Shahrukh Amir (<a href="https://orcid.org/0009-0001-8248-4947">ORCID</a>). The idea, the choice to draw by lot and the main decisions came from the author, who read the reports and answers for this page. AI agents (Claude, made by Anthropic; for some checks Codex, made by OpenAI) did the looking, the checking, the figures and most of the words. No astronomer has checked it, it is not peer reviewed, and no person has recalculated the numbers.'
 AREA = 'This counts the whole area of each place. In looks 4 and 5 about half of the light curves were not loaded, in look 23 only 61% of the circle was searched, in look 27 only 32% had data, and in look 2 only bright objects were searched.'
 evidence.RESPONSIBLE = RESPONSIBLE or 'the author of findintelligentlife'
 # email_off: without it Cloudflare hides the address behind a script, which our own headers forbid.

@@ -13,7 +13,7 @@
 | **Main numbers** | From the 2017/18 to the 2024/25 season: red 0.106 +/- 0.006 mag, green 0.125 +/- 0.019 mag fainter, outside the eclipses. Of 100 like stars in the same part of the camera none changed as much (largest: 0.013 and 0.036). Period 6.92996 +/- 0.00003 days (TESS). Colour of the fading, green to red: 1.18 +/- 0.23, which decides nothing |
 | **Stronger, weaker or gone?** | **The fading: stronger, it is real. "Growing spots" as its cause: weaker, now not settled.** A small wave in step with the orbit is likely from spots, but the infrared did not fade measurably, and spots predict that it should |
 | **Ordinary causes still open** | spots, dust, a fading third star in the same light |
-| **Is it known?** | The pair: yes (SIMBAD, VSX, Gaia). The slow fading: none found in SIMBAD, VSX, 44 catalogues at VizieR and arXiv (by three names). Did not answer or not searched: the library ADS, about 80 of 113 Gaia tables. So we do not say that nobody has described it |
+| **Is it known?** | The pair: yes (SIMBAD, VSX, Gaia). The slow fading: none found in SIMBAD, VSX, 44 catalogues at VizieR and arXiv (by three names). Also none found on SkyDex, GitHub and Zenodo. Did not answer or not searched: the library ADS, about 80 of 113 Gaia tables. So we do not say that nobody has described it |
 | **What is missing** | a spectrum, a second camera after 2019 (from then on the fading rests on ZTF alone), new measurements, an astronomer |
 | **To repeat it** | `trials/candidates/`: `pair-choose.py`, `pair-load.py`, then `pair-trend.py` (main test), `pair-wave.py`, `pair-ps1neo.py`, `pair-tess.py`. Note: `fading-pair.md`. Blind check by another AI: `outside/second-look/look-04-pair/` |
 
@@ -39,17 +39,37 @@
 | **Main numbers** | Our 3.5 and 5.5 were counted wrongly, in magnitudes. In light: first about 2 to 3 errors, second about 4 to 5. Without its best exposure the second falls to 2.0, where our limit was 3. Third star: 1.93 times the green light of a normal red star, 13.0 errors, four nights. Fourth: 2.41 times, 18.8 errors, four nights. SkyMapper, a second telescope, agrees for both. Parallax 1.78 +/- 0.20 and 1.20 +/- 0.43 |
 | **Stronger, weaker or gone?** | **First star: weaker, noise is enough. Second star: not settled,** one good exposure carries nearly everything. **Third star, 296.84994 -56.43883: found by the second AI. Likely a red dwarf with a white dwarf; a spectrum is missing. Fourth star, 296.63567 -56.41587: found afterwards, the most extreme of 806. Likely a pair too; a spectrum is missing.** |
 | **Ordinary causes still open** | for the first two: noise, a faint neighbour in the same light; for the other two an active red star or a star that draws gas is unlikely, not excluded |
-| **Is it known?** | SIMBAD: none found within 10 arcseconds. Five lists were not in the copy we asked, one of them the main list of such pairs. We do not know whether an ultraviolet telescope looked here |
+| **Is it known?** | SIMBAD: none found within 10 arcseconds. For stars 3 and 4 we then searched the lists of such pairs themselves: none found. That says little, because by their limits of distance and brightness the main lists could not have had these two stars. Gaia DR4 calls both variable, star 3 with a rhythm of 0.4392 days, so that rhythm is not our find. Not searched or no answer: the library ADS, spectra at ESO, ultraviolet pictures (GALEX, Swift) |
 | **What is missing** | for the second star a deep green picture, for the third and fourth a spectrum |
 | **To repeat it** | `trials/candidates/`: `red-pull.py`, `red-chips.py`, `red-measure.py`, then `red-real.py` (main test); for the third and fourth `red-sky.py`, `red-fit.py`, `red-bprp.py`, `red-r4.py`, `red-r4fit.py`. The try with small Gaia spectra (`red-xpfit.py`) failed its own test. Note: `red-stars.md` |
 
-## Look 2: a star with a slow wave
-Gaia: 43.6029 +36.8483, third odd thing of look 2. **Still being checked.** The page says today: probably more than one star; the cause of the slow wave is not settled.
+## Look 2: a star that changes over years
+| | |
+|---|---|
+| **Object** | Gaia DR4 140728898420995584, 43.6029 +36.8483 |
+| **First idea** | a ten-year wave; several stars |
+| **What we asked** | Is it real? What makes it? Is there a companion? |
+| **Main numbers** | From the 2018 to the 2020 season fainter by 0.110 and 0.120 mag in green, 0.096 and 0.094 in red (two ZTF fields, each +/- 0.006); 0 of 59 like stars as much; infrared (W1) to red 0.38 +/- 0.07 |
+| **Stronger, weaker or gone?** | **The change, and spots as its cause: stronger (likely). Ten-year wave: gone. Several stars: weaker, not settled** |
+| **Ordinary causes still open** | bright patches; for its brightness: several stars, or one very young star |
+| **Is it known?** | The star: yes (ATLAS, 2018). A slow change too: the ATLAS table already gives it a long term of 0.09 mag, so that is not our find. Its course since 2018: not described where we looked; SIMBAD did not answer that day, ADS was not searched |
+| **What is missing** | a spectrum (lithium, double lines) |
+| **To repeat it** | `trials/candidates/`: `slow-load.py` (asks for 52 MB), then `slow-trend.py` (main test). `slow-ratio.py` also needs `slow-neo.py` before it, and `slow-gaia-ztf.py` needs the Gaia curve from `trials/random/follow-up-gaia-pull.py`. These two also read files of looks 2 and 6 whose questions were not logged. Not yet repeated from this folder alone. Note: `slow-stars.md`. Blind check by another AI: `outside/second-look/look-02-06-stars/` |
 
 ## Look 6: a star that slowly brightens
-6.33235 -12.55082, first odd thing of look 6. **Still being checked.** The page says today: seen by two archives; perhaps magnetic spots, which is only our guess.
+| | |
+|---|---|
+| **Object** | Gaia DR4 2423782678018691712, 6.33235 -12.55082 |
+| **First idea** | magnetic spots (weak) |
+| **What we asked** | Is it real? What makes it? |
+| **Main numbers** | From 2018 to 2025 brighter by 0.182 +/- 0.014 mag in green and 0.175 +/- 0.039 in red (4.4 errors; our limit was 5); 0 of 54 like stars as much; infrared (W1) to red 0.23 +/- 0.06 |
+| **Stronger, weaker or gone?** | **The brightening: stronger, but red missed our limit. Spots: unchanged, weak** |
+| **Ordinary causes still open** | spots; spots mixed with bright patches; a second star |
+| **Is it known?** | The turning: yes (ASAS-SN, ATLAS). The brightening: none found where we looked, and the ATLAS table gives no long term for this star. SIMBAD did not answer that day, ADS was not searched |
+| **What is missing** | a valid line width, spectra, two more years of light |
+| **To repeat it** | as for look 2. Note: `slow-stars.md`. Blind check: as for look 2 |
 
 ## For all of them
-- The questions to the archives are in `addresses.csv`, with time and SHA-256; `fetch_again.py` asks them again. Some programs also need files of looks 4 and 10, whose questions were not logged, so their list is not complete.
+- The questions to the archives are in `addresses.csv`, with time and SHA-256; `fetch_again.py` asks them again. Some programs also need files of looks 2, 4, 6 and 10, whose questions were not logged, so their list is not complete.
 - **Nobody outside has repeated any of this yet.**
 - What we got wrong on the way stands in the notes and in `CHANGELOG.md`.

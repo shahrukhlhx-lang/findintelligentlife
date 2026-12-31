@@ -638,7 +638,7 @@
    "file": "look-02/overview.webp",
    "width": 960,
    "height": 1026,
-   "caption": "The circle of look 2, one degree wide, on old red photographs. Marked: 1 the star with the clock, 3 the star with the slow wave. Thing 2 is the whole field.",
+   "caption": "The circle of look 2, one degree wide, on old red photographs. Marked: 1 the star with the clock, 3 the star that changes slowly. Thing 2 is the whole field.",
    "alt": "Photograph of a field of stars with a dashed circle. Mark 1 is a little below the middle, mark 3 to the right and above.",
    "sources": [
     {
@@ -779,7 +779,7 @@
    "file": "look-02/3-slow-wave.webp",
    "width": 960,
    "height": 1890,
-   "caption": "Both archives see the slow wave. Without it the 22.7 days nearly vanish, and ZTF does not show them: most probably no real rhythm. Spots or an eclipsing pair would fit; neither is shown. White marks: middle of each tenth.",
+   "caption": "Both archives see the slow change. Without it the 22.7 days nearly vanish, and ZTF does not show them: most probably no real rhythm. Dark spots are the likely cause of the change; the follow-up has the numbers. White marks: middle of each tenth.",
    "alt": "Four plots. The brightness drifts slowly over years in both archives, by about 0.1 magnitude in ZTF and about 0.04 in NEOWISE. Folded on 22.7 days NEOWISE shows a small wave as measured and a flat band once the slow wave is taken out. Folded on 2.71 days ZTF shows a small wave.",
    "sources": [
     {
@@ -986,7 +986,7 @@
    "file": "look-02/original-ztf-star-3.webp",
    "width": 1000,
    "height": 450,
-   "caption": "Star 3 in ZTF: green, red and infrared over time above, folded on the best long period below. The slow wave is visible, a clean rhythm is not.",
+   "caption": "Star 3 in ZTF: green, red and infrared over time above, folded on the best long period below. The slow change is visible, a clean rhythm is not.",
    "alt": "Six working plots of small points; the upper ones drift slowly.",
    "sources": [
     {
@@ -3145,7 +3145,7 @@
    ],
    "carries_the_cause": "partly",
    "object": "Gaia DR4 2423782678018691712; ASASSN-V J002519.75-123302.9 (VSX)",
-   "note": "Points are medians: NEOWISE per visit (half a year apart), ZTF per quarter of a year. The correction is the median shift of the other stars brighter than W1 = 13.5 at the same visit. The first impression of a bowl came mostly from the drift of the camera; ZTF begins only in 2018. Spots are inferred from the fast turning in VSX, the X-rays and the cool surface."
+   "note": "Points are medians: NEOWISE per visit (half a year apart), ZTF per quarter of a year. The correction is the median shift of the other stars brighter than W1 = 13.5 at the same visit. The first impression of a bowl came mostly from the drift of the camera; ZTF begins only in 2018. Gaia hints at a fading before 2018. Spots are inferred from the fast turning in VSX, the X-rays and the cool surface."
   },
   {
    "look": 6,

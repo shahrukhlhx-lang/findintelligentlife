@@ -1,0 +1,4 @@
+Two fields, 41 stars each, seen by one camera from 2018 to 2025 in green and red. Within a field: same chip corner, similar brightness. Columns as in the public ZTF light curve files (dates in days; brightness "mag" relative to the middle of each star in each colour, larger is fainter; catflags 0 is good).
+Does any star behave differently from the others in its field? In what way, how sure, and what could be the reason? Write your limits down before you open the files. Say so if there is nothing.
+
+Work only inside this folder; open nothing outside it, use no network and do not try to find out which stars these are. Count with whole nights and seasons, not with single points. If a star stands out, say how its size in green compares with red and what that says about the reason. Name every test, also those that found nothing, and correct for their number. At most 500 words of plain English, with a small table.

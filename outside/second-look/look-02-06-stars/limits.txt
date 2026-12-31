@@ -1,0 +1,35 @@
+Written before listing or opening the data. Blind, two fields, 82 stars.
+Use finite good (catflags=0) measurements, positive quoted errors if supplied.
+One median per star, band and observing night (floor of observation day
+with boundary chosen for the camera's daylight gap if needed). Subtract
+the same-night, same-band median of the other stars after centring each
+star, requiring >=15 peers. Use equal-night medians per season. Define
+annual seasons at the largest recurring sampling gap per field, using dates
+only. Require >=10 nights per band-season, >=5 paired seasons for long
+term tests. No single-exposure claims.
+
+Primary search, 5 statistics per star. Use equal-weight green/red means
+for paired seasons, and paired nights for short events.
+1. Absolute linear slope of seasonal levels against time.
+2. Largest absolute seasonal departure from median of remaining seasons.
+3. Largest absolute departure in a 30-day window in one season (median
+   >=5 paired nights) from the rest of that season (>=10 paired nights).
+4. Excess typical night-to-night variability (MAD of paired night levels
+   about season medians, scaled for noise).
+5. Excess variation in seasonal green minus red (largest absolute
+   departure as in 2).
+For 1,2,3,5 compare signed contrasts with the field peers on the same
+interval, using robust peer centre and scale; for 4 compare log scatter
+ratios. Allow for differing precision. Calibrate against peer dispersion
+with a small-sample allowance. Also report empirical rank limits; do
+not treat the measurements within a season as independent evidence of
+a long-term effect. Account for *every* searched season/window as well as
+stars and tests by Bonferroni (or a joint maximum null). Family threshold
+0.05, two-sided except excess scatter. Model-based tails are conditional,
+not distribution-free. No extra exploratory discovery tests.
+For a convincing brightness change require same direction in both
+bands, multiple nights and persistence on omitting any one contributing
+night; for trends check dropping each season. Check sampling and field
+systematics. Describe band sizes on the same contrast, with uncertainty
+from whole nights or seasons. These checks and effect estimates are
+not further searches. Report inconclusive cases as such.

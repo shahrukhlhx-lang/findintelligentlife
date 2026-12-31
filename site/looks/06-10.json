@@ -3,8 +3,8 @@
   "look": 6,
   "title": "A star that slowly brightens, a restless blue dot and twin stars",
   "looked": "30 December 2026",
-  "version": "0.96, 31 December 2026",
-  "changes": "30 December 2026: first version for the site. Against our note of the look: the \"bowl\" of the first star is mostly the drift of the camera; the second is a quasar candidate, not a known quasar; SIMBAD was asked again. 31 December 2026: numbers and ratings were corrected after another AI had searched this report for faults.",
+  "version": "0.97, 31 December 2026",
+  "changes": "30 December 2026: first version for the site. Against our note of the look: the \"bowl\" of the first star is mostly the drift of the camera; the second is a quasar candidate, not a known quasar; SIMBAD was asked again. 31 December 2026: numbers and ratings were corrected after another AI had searched this report for faults. 31 December 2026, follow-up: Tested again: green passes, red misses our limit (4.4, not 5). The cause stays a guess.",
   "place": "6.3023 -12.5024",
   "shape": "circle",
   "size": 0.2,
@@ -19,9 +19,9 @@
      "6.33235 -12.55082"
     ],
     "what": "A star whose infrared light seemed to sink for four years and then come back.",
-    "cause": "Perhaps magnetic spots on a cool star that turns once in 0.26 days: fewer dark ones, or more bright ones. Neither was measured. When we take out the drift that all stars here share, a slow rise is left, not a bowl. ZTF sees this rise too.",
+    "cause": "Perhaps magnetic spots on a cool star that turns in 0.26 days. It grew brighter from 2018 to 2025. Green passes our test; red just misses the limit we had set. The infrared changes less than spots should make it.",
     "state": "explained",
-    "open": "A star that has slowly grown brighter since about 2019, seen by two archives. Perhaps magnetic spots. That is only our guess."
+    "open": "A star that has grown brighter since 2018. Perhaps magnetic spots. That is only our guess."
    },
    {
     "where": [
@@ -39,6 +39,9 @@
     "cause": "Two red dwarf stars side by side, equally bright, 5.3 arcsec apart. For the infrared telescope they melt into one long blur. That is proven. That they belong together is only most probable.",
     "state": "explained"
    }
+  ],
+  "second": [
+   "We gave Codex, an AI of another company, two fields with 41 stars each, under random numbers, and did not say that we meant one in each. It named four stars; ours were two of them. Of the star of this look it found that it grew brighter in every usable season, by about 0.18 magnitudes in green and 0.16 in red, and a rhythm of 0.2618 days, though the gaps between the nights allow other periods. By its own test, set before it opened the data, the rise holds in both colours. It used the same camera as we did."
   ]
  },
  {
@@ -213,7 +216,8 @@
   ],
   "second": [
    "We gave Codex, an AI of another company, the table of colours without places. We did not say which stars we meant. It named the bluest star first, as we did. It did not name our two faint red stars. Measured against the stated errors, 14 and 31 other stars are stranger. That ranking cannot say why they look unusual. Noise at the limit of the green picture, mixed light, a change between two exposures or a hot companion could each do it. They stay not settled.",
-   "It found four other stars that are stranger than our two. We looked at them the same night. Two have a close neighbour whose light may disturb the measurement. One is a faint point that may be a quasar. One is a red star with twice the green light of its like (296.84994 -56.43883). Four nights and a second telescope show it. Likely it is a red dwarf with a white dwarf beside it; a spectrum is missing. Gaia lists a rhythm of 10.5 hours, probably the turning of the red star. In the lists that answered, no one names it as a pair; the main list of such pairs was not in the copy we asked. The other three are not explained.","In the follow-up we found one more of this kind (296.63567 -56.41587): 2.4 times the usual green light in all four pictures, and a second telescope agrees. Likely it is a pair like the first. We chose it afterwards, as the most extreme of 806 red stars. Later we gave Codex 76 faint red stars under random numbers. It named one clear case, the star it had found before. From its colours alone it said: probably a red dwarf, possibly with a white dwarf. That is more careful than our “likely”. The star we found afterwards was not among the 76. Our look missed these red stars and the other three because it did not weigh the colours with their errors."
+   "It found four other stars that are stranger than our two. We looked at them the same night. Two have a close neighbour whose light may disturb the measurement. One is a faint point that may be a quasar. One is a red star with twice the green light of its like (296.84994 -56.43883). Four nights and a second telescope show it. Likely it is a red dwarf with a white dwarf beside it; a spectrum is missing. Gaia lists a rhythm of 10.5 hours, probably the turning of the red star. In the lists that answered, no one names it as a pair; the main list of such pairs was not in the copy we asked. The other three are not explained.",
+   "In the follow-up we found one more of this kind (296.63567 -56.41587): 2.4 times the usual green light in all four pictures, and a second telescope agrees. Likely it is a pair like the first. We chose it afterwards, as the most extreme of 806 red stars. Later we gave Codex 76 faint red stars under random numbers. It named one clear case, the star it had found before. From its colours alone it said: probably a red dwarf, possibly with a white dwarf. That is more careful than our “likely”. The star we found afterwards was not among the 76. Our look missed these red stars and the other three because it did not weigh the colours with their errors."
   ]
  }
 ]

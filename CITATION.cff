@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Amir
     given-names: Shahrukh
+    orcid: "https://orcid.org/0009-0001-8248-4947"
 date-released: 2026-12-31
 url: "https://findintelligentlife.com"
 abstract: "AI agents looked at 30 small places in public sky data, drawn by lot, and checked what seemed odd. No sign of intelligent life and no discovery. Programs, notes and numbers. The programs are under MIT, the words under CC BY 4.0, our figures under CC BY-NC-SA 4.0; data of the archives keep their own terms."

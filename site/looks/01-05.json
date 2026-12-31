@@ -42,10 +42,10 @@
  },
  {
   "look": 2,
-  "title": "A pair like a clock, a zigzag from the camera and a slow wave",
+  "title": "A pair like a clock, a zigzag from the camera and a star that changes over years",
   "looked": "30 December 2026",
-  "version": "0.96, 31 December 2026",
-  "changes": "30 December 2026: SIMBAD was asked again; for the third thing it names a second possible cause, which was added. “Nothing is left unexplained” was taken out of the summary. The rating of the third thing was changed from weak to not settled. 31 December 2026: corrected after another AI had searched this report for faults. The rhythm of 22.7 days was taken back. 31 December 2026, second look: the third thing was looked at again with Gaia DR4 and ZTF. It is probably more than one star; the slow wave stays not settled.",
+  "version": "0.97, 31 December 2026",
+  "changes": "30 December 2026: SIMBAD was asked again; for the third thing it names a second possible cause, which was added. “Nothing is left unexplained” was taken out of the summary. The rating of the third thing was changed from weak to not settled. 31 December 2026: corrected after another AI had searched this report for faults. The rhythm of 22.7 days was taken back. 31 December 2026, second look: the third thing was looked at again with Gaia DR4 and ZTF. It is probably more than one star; the slow wave stays not settled. 31 December 2026, follow-up: The slow change is now likely from spots. Gaia does confirm the 2.71 days; we were wrong. “Probably more than one star” is withdrawn: a very young star is possible.",
   "place": "44.0717 +36.7428",
   "shape": "circle",
   "size": 0.5,
@@ -75,11 +75,14 @@
     "where": [
      "43.6029 +36.8483"
     ],
-    "what": "A slow wave over about ten years. Our search also gave a weak rhythm of 22.7 days, but that was most probably a false one.",
-    "cause": "Second look, 31 December 2026: Most probably two or more stars that look like one: together too bright for one star, and Gaia sees a second peak of light in 23% of its pictures. That does not explain the slow wave. Dark spots would fit; ZTF shows a 2.71-day rhythm, but Gaia does not confirm it. ZTF shows almost no swing (0.002 mag) at the listed period of a pair.",
-    "state": "not_settled",
-    "open": "A star, probably more than one, that changes slowly over years. Perhaps dark spots. Not settled."
+    "what": "A star whose light changes slowly over years. Our search also gave a weak rhythm of 22.7 days, but that was most probably a false one.",
+    "cause": "Follow-up, 31 December 2026: Likely dark spots on a turning star. Its light fell by about a tenth from 2018 to 2020 and half came back by 2024. The colours fit spots, not dust. ZTF and Gaia both show a turn of 2.71 days. Bright patches are not excluded. It is too bright for one ordinary grown star: two or more stars, or one very young star. That is open.",
+    "state": "explained",
+    "open": "A star that changes over years, likely through dark spots. Is it several stars or a very young one? Not settled."
    }
+  ],
+  "second": [
+   "We gave Codex, an AI of another company, two fields with 41 stars each, under random numbers, and did not say that we meant one in each. It named four stars; ours were two of them. Of the star of this look it found the fall from 2018 to 2020, the return by 2024 and the turn of 2.71 days. It says that cooler patches on a turning star fit, and that two colours alone cannot settle the cause. It used the same camera as we did."
   ]
  },
  {

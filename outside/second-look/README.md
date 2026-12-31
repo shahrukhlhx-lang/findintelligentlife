@@ -5,6 +5,7 @@ Codex, an AI made by OpenAI, looked again at some things without being told our 
 | Folder | Look | Here |
 |---|---|---|
 | `look-03` | 3 | programs |
+| `look-02-06-stars` | 2 and 6, the two slow stars | question, limits written before, answer, keys of the star numbers |
 | `look-04-pair` | 4, the fading pair | question, limits written before, answer, all test results, key of the star numbers |
 | `look-09-star`, `looks-09-10` | 9, 10 | programs, key |
 | `look-10-stars` | 10, the red stars | question, answer, key of the star numbers |

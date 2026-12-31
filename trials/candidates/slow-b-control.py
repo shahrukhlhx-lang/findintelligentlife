@@ -1,0 +1,5 @@
+# ADDED: do the comparison stars of B change with colour or brightness (colour was left free)? and what would that give at B's colour?
+import runpy,pathlib,numpy as np
+D=pathlib.Path(__file__).resolve().parent; T=runpy.run_path(str(D/'slow-trend.py'),run_name='x'); C=[c for c in T['C'] if c['star']=='B']
+for b,o in(('g','345102100003767'),('r','345202100008236')):
+    Y,d,E,L,B,n,ks=T['corr'](o,[c['oid_'+b] for c in C]); w=np.ptp(Y); s=np.array([T['line'](Y,l)*w for l in L]); c={c['oid_'+b]:(float(c['g'])-float(c['r']),float(c[b])) for c in C}; q=np.array([c[k] for k in ks]); g=abs(s)<.05; A=np.c_[np.ones(g.sum()),q[g,0]-.6,q[g,1]-q[g,1].mean()]; k,*_=np.linalg.lstsq(A,s[g],rcond=None); r=s[g]-A@k; e=np.sqrt(np.diag(np.linalg.inv(A.T@A))*(r@r)/(g.sum()-3)); print(b,'change over 7 yr per mag of colour',k[1].round(4),'+-',e[1].round(4),'per mag of brightness',k[2].round(4),'+-',e[2].round(4),'-> at colour 1.22:',(k[0]+k[1]*.62).round(4)); m=q[:,0]>.9; print('  red comparison stars (g-r above 0.9):',m.sum(),'their changes',s[m].round(3).tolist())
