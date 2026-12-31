@@ -7,7 +7,7 @@ Made by a program from the lines "What we changed later" on the page of each loo
 - **Look 1.** Corrected after another AI had searched this report for faults.
 - **Look 2.** Corrected after another AI had searched this report for faults. The rhythm of 22.7 days was taken back. *Second look:* The third thing was looked at again with Gaia DR4 and ZTF. It is probably more than one star; the slow wave stays not settled. *Follow-up:* The slow change is now likely from spots. Gaia does confirm the 2.71 days; we were wrong. “Probably more than one star” is withdrawn: a very young star is possible.
 - **Look 3.** Corrected after another AI had searched this report for faults.
-- **Look 4.** Corrected after another AI had searched this report for faults. *Follow-up:* The fading was measured again against 100 like stars. It is real. The cause changed from “weak: growing spots” to “not settled”.
+- **Look 4.** Corrected after another AI had searched this report for faults. *Follow-up:* The fading was measured again against 100 like stars. It is real. The cause changed from “weak: growing spots” to “not settled”. *Late evening:* Three more tests added; none of them gave a clear yes or no. “The fading is real” now reads “clear in ZTF”, because no second telescope has confirmed it.
 - **Look 5.** Corrected after another AI had searched this report for faults.
 - **Look 6.** Numbers and ratings were corrected after another AI had searched this report for faults. *Follow-up:* Tested again: green passes, red misses our limit (4.4, not 5). The cause stays a guess.
 - **Look 7.** Numbers and ratings were corrected after another AI had searched this report for faults.

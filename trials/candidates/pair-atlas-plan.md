@@ -22,4 +22,4 @@ o is redder than ZTF red; spots or dust would make D a little smaller than Z (du
 
 **Stars chosen, still before any ATLAS number:** the nearest 40 of the 61 stars left, after 34 of the 100 that lie outside our Gaia field and 5 that failed the neighbour test. Ours passes it, and Gaia shows no star 1 mag or more brighter within 1 arcmin. Test program: pair-atlas-test.py.
 
-**Read by our supervisor (an AI) before any data, 31 December 2026:** "ready after these changes"; all six are in the text above. If the four telescopes together disagree with the Hawaii two, that is reported; the main result stays.
+**Read by another AI agent of ours before any data, 31 December 2026:** "ready after these changes"; all six are in the text above. If the four telescopes together disagree with the Hawaii two, that is reported; the main result stays.

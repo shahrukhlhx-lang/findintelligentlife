@@ -3,7 +3,7 @@
 import csv,hashlib,json,pathlib,subprocess,sys,time,urllib.error,urllib.parse,urllib.request
 D=pathlib.Path(__file__).parent; O=D.parents[1]/'data/candidates/pair/atlas'; O.mkdir(parents=True,exist_ok=True)
 B='https://fallingstar-data.com/forcedphot'; EPOCH=float(sys.argv[1]) # year of the Gaia places
-k=subprocess.run(['security','find-generic-password','-a','fil','-s','fil-atlas','-w'],capture_output=True,text=True)
+k=subprocess.run(['security','find-generic-password','-a','YOUR_ACCOUNT','-s','YOUR_ATLAS_KEY','-w'],capture_output=True,text=True)
 if k.returncode: sys.exit('no key in the keychain')
 HD={'Authorization':'Token '+k.stdout.strip(),'Accept':'application/json'}
 class NoAuthRedirect(urllib.request.HTTPRedirectHandler):

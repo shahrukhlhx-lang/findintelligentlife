@@ -111,3 +111,22 @@ One spectrum (Ca II H and K, H-alpha) outside the eclipses: strong emission in t
 ## Corrected after a check by another AI agent, 31 December 2026
 The other agent counted again with its own programs. Confirmed: the fading (red 0.106 +/- 0.005, green 0.126 +/- 0.014; 0 of 100), the wave (whole nights shuffled: none of 1,000 as strong in red 2023, red 2024, green 2024), no equal loss in all colours. **Withdrawn: "likely spots" as the cause of the slow fading.** The infrared (W1 change per red change -0.2 +/- 0.4) leans against spots, which predict 0.4 to 0.5; dust predicts 0.07. The control pairs have no correction by comparison stars, and their periods may be wrong.
 Missing from public data: ADS full text and the other Gaia tables; a second camera after 2019 (ATLAS, account needed); infrared and red fitted together; better control pairs; a model of both stars. Missing from people: a spectrum, new brightness points, an astronomer.
+
+## Added, 31 December 2026, 21:13: infrared against red, half-year by half-year (pair-infrared.py)
+Change per red change: **W1 -0.29 +/- 0.47** (35 like stars), W2 -2.1 +/- 1.4 (33 like stars). W1 is off by 1.6 uncertainties from spots (0.45), 0.8 from dust (0.07), 2.7 from a loss equal in all colours (the earlier number was 3.3 to 3.4, so "excluded" is now too strong for that by this way of counting). W2 is too rough to say anything. **It does not decide between spots and dust.** NEOWISE has ended, so better numbers need a new reduction of the same pictures or another telescope.
+An outside text says W1 was "brightest around 2018 and faintest around early 2020" for this pair. That belongs to the star of look 2, not to this one.
+
+## Added, 31 December 2026, 21:25: other cameras after 2019 (only dates asked, no brightness seen)
+| Camera | What there is | State |
+|---|---|---|
+| **DECam** (Chile, NOIRLab archive) | 38 reduced pictures centred within about 1 degree, 2016 to 2026: g 2016, 2018, 2021, 2024; r 2016, 2018, 2019, 2026; i 2017, 2018, 2021, 2026; z 2017 to 2024. Not yet checked: does our star lie on a chip, is it too bright (30 to 124 s), are those of 2026 public | **best second way.** Own plan with a fixed rule, a check by another AI agent, then cut-outs only |
+| SkyMapper DR4 (Australia) | 29 measurements, December 2014 to April 2021; i in 5 seasons, r and g fewer | small check, few nights |
+| ASAS-SN Sky Patrol 2 | server answers, but its star list holds 0 stars on this evening. Our star is 17.3 in green, near its limit | try again later |
+| TESS | star lost in stray light | done, no level |
+| ZTF pictures | same camera, no second witness | - |
+Existing spectra: ESO timed out for the pair; DESI DR1: none within 0.02 degrees.
+
+**DECam, checked closer, 21:29:** the 38 files counted above are fewer pictures (many stand there twice, in two versions); a wider question finds 54 files. The two of 2026 were taken yesterday, 30 December 2026, and are public only from **29 March 2027**. We do not use them before. Public: g 2016, 2018, 2021, 2024; z 2017, 2018, 2019, 2023, 2024; r 2016, 2018, 2019; i 2017, 2018, 2021. Best for the fading: **g and z**, because both reach 2024.
+
+## Added, 31 December 2026, 23:29: wave and fading fitted together (pair-wave-and-fade.py)
+Seasons with 9 or more nights, no comparison stars. 2018 to 2024: red 0.089 +/- 0.007 without the wave, 0.092 +/- 0.011 with it (2021 left out, 8 nights); green 0.115 +/- 0.017 and 0.119 +/- 0.016. So the wave on few nights does not make the fading.

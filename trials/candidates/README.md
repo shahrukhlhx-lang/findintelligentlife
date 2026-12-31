@@ -4,7 +4,7 @@
 
 | Note | Thing | What the page says now |
 |---|---|---|
-| `fading-pair.md`, `pair-*` | look 4, second odd thing: an eclipsing pair that slowly fades | the fading is real; its cause is not settled |
+| `fading-pair.md`, `pair-*` | look 4, second odd thing: an eclipsing pair that slowly fades | the fading is clear in ZTF, not yet confirmed by a second telescope; its cause is not settled |
 | `red-stars.md`, `red-*` | look 10, second odd thing: two faint red stars with too much green light, and two brighter ones found later | the first two are not settled, for the first noise is enough; the other two are likely pairs of a red and a white dwarf |
 | `slow-stars.md`, `slow-*` | look 2, third odd thing, and look 6, first: two stars that change slowly | see the pages of looks 2 and 6, and `FINDINGS.md` |
 | `blue-star.md`, `blue-*` | look 28, third odd thing: a blue star | an ordinary white dwarf does not fit; the kind is not settled |
