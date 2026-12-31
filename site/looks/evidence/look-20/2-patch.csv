@@ -1,0 +1,4 @@
+what,frequency_ghz,peak_mjy_per_beam,noise_mjy,total_mjy,error_of_total_mjy,length_arcsec,width_arcsec,direction_deg
+RACS-low2 list,0.8875,0.90,0.18,2.15,0.61,30,17,171
+RACS-low picture,0.8875,1.04,0.21,,,,,
+RACS-mid picture,1.3675,0.49,0.14,,,,,

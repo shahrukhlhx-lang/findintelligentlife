@@ -1,0 +1,7 @@
+what,frequency_ghz,sharpness_arcsec,peak_mjy_per_beam,noise_mjy,total_mjy,error_of_total_mjy
+RACS-low1 list,0.8875,25.0,2.29,0.27,3.80,1.04
+RACS-low2 list,0.8875,12.5,2.50,0.18,3.05,0.42
+"RACS-mid list, blurred to 25 arcsec",1.3675,25.0,1.81,0.31,2.31,0.67
+RACS-high list,1.6555,9.4,1.18,0.20,1.63,0.47
+"RACS-mid picture, sharp; not in its list",1.3675,9.0,0.93,0.17,,
+"limit of the sharp RACS-mid list, 5 times the noise",1.3675,9.0,0.86,,,

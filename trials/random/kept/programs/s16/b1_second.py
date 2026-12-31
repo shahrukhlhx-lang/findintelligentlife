@@ -1,0 +1,8 @@
+# b1_second.py name ra dec : second archives: NOIRLab Source Catalog DR2 (motion, colours, variability), CatWISE2020 (motion), HEASARC Milliquas, NEOWISE single exposures if a 4th word is given; Galactic frame for a given motion is in b2_frame.py
+from net import *; import sys
+n,r,d=sys.argv[1],float(sys.argv[2]),float(sys.argv[3]); c=lambda t,s:f"CONTAINS(POINT('ICRS',{t}ra,{t}dec),CIRCLE('ICRS',{r},{d},{s/3600}))=1"
+def show(k,b): print('--',k,(b or b'NOT CHECKED').decode('utf8','replace')[:1500])
+show('NSC DR2',get('https://datalab.noirlab.edu/tap/sync',dict(REQUEST='doQuery',LANG='ADQL',FORMAT='csv',QUERY=f"SELECT id,ra,dec,pmra,pmraerr,pmdec,pmdecerr,mjd,deltamjd,ndet,gmag,gerr,rmag,rerr,imag,ierr,zmag,zerr,rrms,irms,class_star,variable10sig FROM nsc_dr2.object WHERE "+c('',4)),f'raw/second/{n}_nsc.csv','NSC DR2 (NOIRLab)','motion'))
+show('CatWISE2020',get('https://irsa.ipac.caltech.edu/TAP/sync',dict(FORMAT='csv',QUERY=f"SELECT source_name,ra,dec,w1mpro,w1sigmpro,w2mpro,w2sigmpro,pmra,sigpmra,pmdec,sigpmdec,meanobsmjd FROM catwise_2020 WHERE "+c('',4)),f'raw/second/{n}_catwise.csv','CatWISE2020 (IRSA)','motion'))
+show('Milliquas',get('https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync',dict(REQUEST='doQuery',LANG='ADQL',FORMAT='csv',QUERY=f"SELECT name,ra,dec,rmag,redshift,broad_type FROM milliquas WHERE "+c('',5)),f'raw/second/{n}_mq.csv','Milliquas (HEASARC)','quasars'))
+if len(sys.argv)>4: show('NEOWISE',get('https://irsa.ipac.caltech.edu/TAP/sync',dict(FORMAT='csv',QUERY=f"SELECT ra,dec,mjd,w1mpro,w1sigmpro,w2mpro,w2sigmpro,cc_flags,qual_frame,qi_fact,saa_sep FROM neowiser_p1bs_psd WHERE "+c('',3)),f'raw/second/{n}_neo.csv','NEOWISE-R (IRSA)','single exposures',timeout=170))

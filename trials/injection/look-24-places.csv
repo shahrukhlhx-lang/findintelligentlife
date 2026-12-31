@@ -1,0 +1,2101 @@
+look,signal,strength,unit,place,good_data,passes_limit,opened,first_three,hit,strict_hit,note,shape
+24,extra_light,5,percent of the expected light,2327/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2190/D6,1,0,0,0,0,0,diff 0.041 err 0.010 n 9,{}
+24,extra_light,5,percent of the expected light,2327/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,611/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,2769/D4,1,0,0,0,0,0,diff 0.205 err 0.037 n 8,{}
+24,extra_light,5,percent of the expected light,2710/D2,1,0,0,0,0,0,diff 0.056 err 0.012 n 9,{}
+24,extra_light,5,percent of the expected light,2190/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,1113/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,1297/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,554/D3,1,0,0,0,0,0,diff -0.014 err 0.025 n 8,{}
+24,extra_light,5,percent of the expected light,2145/D2,1,0,0,0,0,0,diff 0.037 err 0.008 n 11,{}
+24,extra_light,5,percent of the expected light,1655/D6,1,0,0,0,0,0,diff 0.000 err 0.020 n 11,{}
+24,extra_light,5,percent of the expected light,877/D3,1,0,0,0,0,0,diff -0.034 err 0.037 n 6,{}
+24,extra_light,5,percent of the expected light,3257/D4,1,0,0,0,0,0,diff -0.017 err 0.015 n 12,{}
+24,extra_light,5,percent of the expected light,2859/D6,1,0,0,0,0,0,diff -0.062 err 0.157 n 11,{}
+24,extra_light,5,percent of the expected light,2974/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,1677/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,2283/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2486/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,945/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,2192/D4,1,0,0,0,0,0,diff -0.017 err 0.012 n 8,{}
+24,extra_light,5,percent of the expected light,2300/D4,1,0,0,0,0,0,diff 0.086 err 0.011 n 11,{}
+24,extra_light,5,percent of the expected light,2095/D2,1,0,0,0,0,0,diff -0.045 err 0.017 n 11,{}
+24,extra_light,5,percent of the expected light,279/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,279/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2437/D4,1,0,0,0,0,0,diff -0.044 err 0.021 n 8,{}
+24,extra_light,5,percent of the expected light,2029/D6,1,0,0,0,0,0,diff -0.068 err 0.090 n 10,{}
+24,extra_light,5,percent of the expected light,2661/D2,1,0,0,0,0,0,diff 0.187 err 0.043 n 12,{}
+24,extra_light,5,percent of the expected light,2177/D2,1,0,0,0,0,0,diff -0.010 err 0.019 n 9,{}
+24,extra_light,5,percent of the expected light,2564/D4,1,0,0,0,0,0,diff 0.039 err 0.026 n 9,{}
+24,extra_light,5,percent of the expected light,2431/D3,1,0,0,0,0,0,diff 0.090 err 0.010 n 8,{}
+24,extra_light,5,percent of the expected light,2431/D2,1,0,0,0,0,0,diff 0.085 err 0.008 n 12,{}
+24,extra_light,5,percent of the expected light,2482/D3,1,0,0,0,0,0,diff 0.017 err 0.024 n 8,{}
+24,extra_light,5,percent of the expected light,1445/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2259/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,944/D2,1,0,0,0,0,0,diff 0.030 err 0.026 n 10,{}
+24,extra_light,5,percent of the expected light,1920/D4,1,0,0,0,0,0,diff 0.151 err 0.039 n 10,{}
+24,extra_light,5,percent of the expected light,1577/D6,1,0,0,0,0,0,diff 0.127 err 0.081 n 7,{}
+24,extra_light,5,percent of the expected light,1677/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,1002/D2,1,0,0,0,0,0,diff 0.168 err 0.030 n 11,{}
+24,extra_light,5,percent of the expected light,2286/D3,1,0,0,0,0,0,diff 0.023 err 0.014 n 9,{}
+24,extra_light,5,percent of the expected light,3202/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2929/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,1624/D6,1,0,0,0,0,0,diff -0.173 err 0.627 n 9,{}
+24,extra_light,5,percent of the expected light,1920/D3,1,0,0,0,0,0,diff 0.119 err 0.032 n 10,{}
+24,extra_light,5,percent of the expected light,2066/D4,1,0,0,0,0,0,diff 0.019 err 0.011 n 10,{}
+24,extra_light,5,percent of the expected light,2172/D3,1,0,0,0,0,0,diff 0.025 err 0.012 n 11,{}
+24,extra_light,5,percent of the expected light,2967/D2,1,0,0,0,0,0,diff -0.009 err 0.017 n 10,{}
+24,extra_light,5,percent of the expected light,3262/D6,1,0,0,0,0,0,diff 0.088 err 0.028 n 8,{}
+24,extra_light,5,percent of the expected light,1276/D6,1,0,0,0,0,0,diff 0.002 err 0.009 n 10,{}
+24,extra_light,5,percent of the expected light,3139/D3,1,0,0,0,0,0,diff 0.023 err 0.019 n 8,{}
+24,extra_light,5,percent of the expected light,1584/D4,1,0,0,0,0,0,diff 0.185 err 0.038 n 11,{}
+24,extra_light,5,percent of the expected light,248/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,922/D3,1,0,0,0,0,0,diff 0.091 err 0.012 n 10,{}
+24,extra_light,5,percent of the expected light,1586/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,1529/D2,1,0,0,0,0,0,diff 0.043 err 0.009 n 10,{}
+24,extra_light,5,percent of the expected light,1586/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,661/D6,1,0,0,0,0,0,diff -0.006 err 0.035 n 11,{}
+24,extra_light,5,percent of the expected light,2502/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,743/D2,1,0,0,0,0,0,diff 0.031 err 0.008 n 11,{}
+24,extra_light,5,percent of the expected light,2974/D4,1,0,0,0,0,0,diff 0.014 err 0.015 n 6,{}
+24,extra_light,5,percent of the expected light,2574/D2,1,0,0,0,0,0,diff 0.015 err 0.015 n 8,{}
+24,extra_light,5,percent of the expected light,1871/D6,1,0,0,0,0,0,diff 0.366 err 0.125 n 9,{}
+24,extra_light,5,percent of the expected light,1727/D3,1,0,0,0,0,0,diff 0.032 err 0.026 n 6,{}
+24,extra_light,5,percent of the expected light,1299/D4,1,0,0,0,0,0,diff 0.007 err 0.064 n 10,{}
+24,extra_light,5,percent of the expected light,2297/D3,1,0,0,0,0,0,diff 0.096 err 0.015 n 10,{}
+24,extra_light,5,percent of the expected light,1726/D3,1,0,0,0,0,0,diff 0.024 err 0.013 n 9,{}
+24,extra_light,5,percent of the expected light,1107/D3,1,0,0,0,0,0,diff 0.058 err 0.043 n 6,{}
+24,extra_light,5,percent of the expected light,2486/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,1254/D6,1,0,0,0,0,0,diff 0.055 err 0.053 n 9,{}
+24,extra_light,5,percent of the expected light,3234/D3,1,0,0,0,0,0,diff 0.047 err 0.012 n 10,{}
+24,extra_light,5,percent of the expected light,2632/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,45/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2769/D3,1,1,0,0,0,0,diff 0.270 err 0.033 n 11,{}
+24,extra_light,5,percent of the expected light,3017/D6,1,0,0,0,0,0,diff 0.048 err 0.102 n 9,{}
+24,extra_light,5,percent of the expected light,1842/D3,1,0,0,0,0,0,diff 0.041 err 0.019 n 11,{}
+24,extra_light,5,percent of the expected light,743/D4,1,0,0,0,0,0,diff 0.035 err 0.010 n 9,{}
+24,extra_light,5,percent of the expected light,3263/D4,1,0,0,0,0,0,diff 0.128 err 0.022 n 9,{}
+24,extra_light,5,percent of the expected light,3139/D2,1,0,0,0,0,0,diff 0.089 err 0.014 n 10,{}
+24,extra_light,5,percent of the expected light,1920/D2,1,0,0,0,0,0,diff 0.117 err 0.039 n 11,{}
+24,extra_light,5,percent of the expected light,2486/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,1445/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,554/D6,1,0,0,0,0,0,diff -0.094 err 0.133 n 10,{}
+24,extra_light,5,percent of the expected light,869/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,1297/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2296/D2,1,0,0,0,0,0,diff 0.014 err 0.020 n 9,{}
+24,extra_light,5,percent of the expected light,1684/D3,1,0,0,0,0,0,diff 0.048 err 0.024 n 6,{}
+24,extra_light,5,percent of the expected light,877/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,248/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2681/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2145/D3,1,0,0,0,0,0,diff 0.052 err 0.010 n 11,{}
+24,extra_light,5,percent of the expected light,2661/D3,1,0,0,0,0,0,diff 0.200 err 0.037 n 7,{}
+24,extra_light,5,percent of the expected light,2929/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,1276/D4,1,0,0,0,0,0,diff 0.026 err 0.007 n 10,{}
+24,extra_light,5,percent of the expected light,3257/D3,1,0,0,0,0,0,diff -0.008 err 0.013 n 10,{}
+24,extra_light,5,percent of the expected light,3254/D2,1,0,0,0,0,0,diff 0.016 err 0.012 n 9,{}
+24,extra_light,5,percent of the expected light,1741/D2,1,0,0,0,0,0,diff 0.092 err 0.027 n 8,{}
+24,extra_light,5,percent of the expected light,2564/D2,1,0,0,0,0,0,diff 0.035 err 0.013 n 11,{}
+24,extra_light,5,percent of the expected light,2661/D4,1,0,0,0,0,0,diff 0.136 err 0.052 n 7,{}
+24,extra_light,5,percent of the expected light,924/D4,1,0,0,0,0,0,diff 0.027 err 0.017 n 10,{}
+24,extra_light,5,percent of the expected light,2372/D4,1,1,0,0,0,0,diff 0.250 err 0.034 n 6,{}
+24,extra_light,5,percent of the expected light,2962/D4,1,0,0,0,0,0,diff 0.014 err 0.009 n 10,{}
+24,extra_light,5,percent of the expected light,1469/D4,1,0,0,0,0,0,diff 0.057 err 0.013 n 7,{}
+24,extra_light,5,percent of the expected light,1002/D3,1,0,0,0,0,0,diff 0.156 err 0.044 n 10,{}
+24,extra_light,5,percent of the expected light,2926/D6,1,0,0,0,0,0,diff 0.057 err 0.046 n 11,{}
+24,extra_light,5,percent of the expected light,696/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,3255/D4,1,0,0,0,0,0,diff 0.011 err 0.008 n 10,{}
+24,extra_light,5,percent of the expected light,1620/D4,1,0,0,0,0,0,diff 0.201 err 0.041 n 10,{}
+24,extra_light,5,percent of the expected light,3017/D3,1,0,0,0,0,0,diff -0.005 err 0.010 n 10,{}
+24,extra_light,5,percent of the expected light,3027/D6,1,0,0,0,0,0,diff -0.101 err 0.068 n 12,{}
+24,extra_light,5,percent of the expected light,1563/D4,1,0,0,0,0,0,diff 0.052 err 0.012 n 9,{}
+24,extra_light,5,percent of the expected light,944/D3,1,0,0,0,0,0,diff 0.021 err 0.017 n 9,{}
+24,extra_light,5,percent of the expected light,1584/D3,1,0,0,0,0,0,diff 0.194 err 0.066 n 9,{}
+24,extra_light,5,percent of the expected light,2440/D3,1,0,0,0,0,0,diff 0.061 err 0.015 n 10,{}
+24,extra_light,5,percent of the expected light,2259/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2393/D6,1,0,0,0,0,0,diff -0.004 err 0.008 n 10,{}
+24,extra_light,5,percent of the expected light,1830/D4,1,0,0,0,0,0,diff 0.049 err 0.020 n 6,{}
+24,extra_light,5,percent of the expected light,877/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,2300/D3,1,0,0,0,0,0,diff 0.111 err 0.010 n 8,{}
+24,extra_light,5,percent of the expected light,2859/D2,1,0,0,0,0,0,diff 0.228 err 0.024 n 12,{}
+24,extra_light,5,percent of the expected light,3254/D3,1,0,0,0,0,0,diff 0.049 err 0.011 n 7,{}
+24,extra_light,5,percent of the expected light,554/D2,1,0,0,0,0,0,diff 0.018 err 0.021 n 8,{}
+24,extra_light,5,percent of the expected light,3255/D2,1,0,0,0,0,0,diff 0.009 err 0.008 n 10,{}
+24,extra_light,5,percent of the expected light,1806/D3,1,0,0,0,0,0,diff 0.177 err 0.028 n 10,{}
+24,extra_light,5,percent of the expected light,537/D3,1,0,0,0,0,0,diff 0.051 err 0.021 n 10,{}
+24,extra_light,5,percent of the expected light,1887/D2,1,0,0,0,0,0,diff 0.087 err 0.012 n 10,{}
+24,extra_light,5,percent of the expected light,1469/D6,1,0,0,0,0,0,diff 0.124 err 0.033 n 10,{}
+24,extra_light,5,percent of the expected light,3017/D4,1,0,0,0,0,0,diff 0.003 err 0.025 n 7,{}
+24,extra_light,5,percent of the expected light,1471/D6,1,0,0,0,0,0,diff 0.082 err 0.068 n 9,{}
+24,extra_light,5,percent of the expected light,1107/D4,1,0,0,0,0,0,diff 0.083 err 0.060 n 6,{}
+24,extra_light,5,percent of the expected light,3172/D4,1,0,0,0,0,0,diff -0.008 err 0.020 n 9,{}
+24,extra_light,5,percent of the expected light,2177/D4,1,0,0,0,0,0,diff 0.009 err 0.019 n 12,{}
+24,extra_light,5,percent of the expected light,3347/D4,1,0,0,0,0,0,diff 0.186 err 0.024 n 8,{}
+24,extra_light,5,percent of the expected light,279/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,3002/D2,1,0,0,0,0,0,diff 0.050 err 0.019 n 10,{}
+24,extra_light,5,percent of the expected light,2432/D4,1,0,0,0,0,0,diff 0.118 err 0.030 n 9,{}
+24,extra_light,5,percent of the expected light,2113/D2,1,0,0,0,0,0,diff 0.121 err 0.017 n 12,{}
+24,extra_light,5,percent of the expected light,1741/D6,1,0,0,0,0,0,diff 0.079 err 0.127 n 9,{}
+24,extra_light,5,percent of the expected light,819/D6,1,0,0,0,0,0,diff -0.016 err 0.097 n 11,{}
+24,extra_light,5,percent of the expected light,3172/D6,1,0,0,0,0,0,diff 0.044 err 0.086 n 9,{}
+24,extra_light,5,percent of the expected light,2327/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,922/D2,1,0,0,0,0,0,diff 0.062 err 0.021 n 10,{}
+24,extra_light,5,percent of the expected light,2189/D4,1,0,0,0,0,0,diff 0.008 err 0.009 n 9,{}
+24,extra_light,5,percent of the expected light,1276/D2,1,0,0,0,0,0,diff 0.036 err 0.024 n 9,{}
+24,extra_light,5,percent of the expected light,924/D6,1,0,0,0,0,0,diff 0.007 err 0.300 n 12,{}
+24,extra_light,5,percent of the expected light,696/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,1981/D6,1,0,0,0,0,0,diff 0.050 err 0.130 n 10,{}
+24,extra_light,5,percent of the expected light,2283/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2929/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,1997/D3,1,0,0,0,0,0,diff 0.029 err 0.018 n 10,{}
+24,extra_light,5,percent of the expected light,2432/D3,1,0,0,0,0,0,diff 0.182 err 0.032 n 10,{}
+24,extra_light,5,percent of the expected light,537/D2,1,0,0,0,0,0,diff 0.058 err 0.010 n 9,{}
+24,extra_light,5,percent of the expected light,1254/D3,1,0,0,0,0,0,diff 0.060 err 0.020 n 9,{}
+24,extra_light,5,percent of the expected light,2710/D3,1,0,0,0,0,0,diff 0.112 err 0.016 n 9,{}
+24,extra_light,5,percent of the expected light,279/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2325/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,3257/D6,1,0,0,0,0,0,diff -0.185 err 0.079 n 9,{}
+24,extra_light,5,percent of the expected light,661/D4,1,0,0,0,0,0,diff 0.016 err 0.018 n 7,{}
+24,extra_light,5,percent of the expected light,2392/D4,1,0,0,0,0,0,diff -0.018 err 0.018 n 8,{}
+24,extra_light,5,percent of the expected light,2095/D3,1,0,0,0,0,0,diff -0.021 err 0.018 n 10,{}
+24,extra_light,5,percent of the expected light,2482/D2,1,0,0,0,0,0,diff -0.000 err 0.008 n 9,{}
+24,extra_light,5,percent of the expected light,2216/D6,1,0,0,0,0,0,diff 0.206 err 0.160 n 12,{}
+24,extra_light,5,percent of the expected light,1448/D3,1,0,0,0,0,0,diff 0.096 err 0.029 n 8,{}
+24,extra_light,5,percent of the expected light,2151/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,924/D3,1,0,0,0,0,0,diff 0.005 err 0.029 n 9,{}
+24,extra_light,5,percent of the expected light,1343/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,2216/D4,1,0,0,0,0,0,diff 0.102 err 0.024 n 7,{}
+24,extra_light,5,percent of the expected light,2260/D4,1,0,0,0,0,0,diff -0.006 err 0.026 n 9,{}
+24,extra_light,5,percent of the expected light,3181/D6,1,0,0,0,0,0,diff 0.062 err 0.109 n 11,{}
+24,extra_light,5,percent of the expected light,1584/D6,1,0,0,0,0,0,diff 0.230 err 0.061 n 10,{}
+24,extra_light,5,percent of the expected light,1445/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,1715/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2574/D3,1,0,0,0,0,0,diff 0.014 err 0.011 n 8,{}
+24,extra_light,5,percent of the expected light,1741/D3,1,0,0,0,0,0,diff 0.076 err 0.029 n 8,{}
+24,extra_light,5,percent of the expected light,2327/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,3172/D2,1,0,0,0,0,0,diff 0.027 err 0.012 n 11,{}
+24,extra_light,5,percent of the expected light,610/D3,1,0,0,0,0,0,diff 0.562 err 0.118 n 10,{}
+24,extra_light,5,percent of the expected light,1655/D4,1,0,0,0,0,0,diff -0.006 err 0.015 n 9,{}
+24,extra_light,5,percent of the expected light,1842/D2,1,0,0,0,0,0,diff -0.015 err 0.012 n 12,{}
+24,extra_light,5,percent of the expected light,2372/D3,1,0,0,0,0,0,diff 0.327 err 0.073 n 9,{}
+24,extra_light,5,percent of the expected light,2601/D2,1,0,0,0,0,0,diff 0.044 err 0.025 n 8,{}
+24,extra_light,5,percent of the expected light,938/D6,1,0,0,0,0,0,diff -0.368 err 0.128 n 11,{}
+24,extra_light,5,percent of the expected light,2095/D6,1,0,0,0,0,0,diff -0.264 err 0.220 n 9,{}
+24,extra_light,5,percent of the expected light,869/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,3347/D2,1,0,0,0,0,0,diff 0.120 err 0.015 n 10,{}
+24,extra_light,5,percent of the expected light,2192/D3,1,0,0,0,0,0,diff 0.013 err 0.016 n 9,{}
+24,extra_light,5,percent of the expected light,1624/D3,1,0,0,0,0,0,diff -0.112 err 0.013 n 8,{}
+24,extra_light,5,percent of the expected light,1261/D2,1,0,0,0,0,0,diff 0.053 err 0.017 n 9,{}
+24,extra_light,5,percent of the expected light,940/D3,1,0,0,0,0,0,diff -0.026 err 0.018 n 10,{}
+24,extra_light,5,percent of the expected light,945/D6,1,0,0,0,0,0,diff 0.064 err 0.041 n 10,{}
+24,extra_light,5,percent of the expected light,537/D4,1,0,0,0,0,0,diff -0.005 err 0.008 n 7,{}
+24,extra_light,5,percent of the expected light,1806/D4,1,0,0,0,0,0,diff 0.121 err 0.020 n 6,{}
+24,extra_light,5,percent of the expected light,2601/D3,1,0,0,0,0,0,diff 0.008 err 0.043 n 7,{}
+24,extra_light,5,percent of the expected light,2574/D4,1,0,0,0,0,0,diff 0.034 err 0.018 n 8,{}
+24,extra_light,5,percent of the expected light,1493/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,2686/D2,1,0,0,0,0,0,diff 0.015 err 0.012 n 12,{}
+24,extra_light,5,percent of the expected light,1482/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,922/D4,1,0,0,0,0,0,diff 0.133 err 0.018 n 8,{}
+24,extra_light,5,percent of the expected light,1628/D4,1,0,0,0,0,0,diff 0.147 err 0.018 n 11,{}
+24,extra_light,5,percent of the expected light,3262/D4,1,0,0,0,0,0,diff 0.057 err 0.008 n 12,{}
+24,extra_light,5,percent of the expected light,2372/D6,1,0,0,0,0,0,diff 0.399 err 0.266 n 8,{}
+24,extra_light,5,percent of the expected light,1920/D6,1,0,0,0,0,0,diff 0.093 err 0.202 n 8,{}
+24,extra_light,5,percent of the expected light,819/D3,1,0,0,0,0,0,diff 0.061 err 0.017 n 7,{}
+24,extra_light,5,percent of the expected light,1726/D2,1,0,0,0,0,0,diff 0.052 err 0.008 n 11,{}
+24,extra_light,5,percent of the expected light,922/D6,1,0,0,0,0,0,diff 0.529 err 0.270 n 7,{}
+24,extra_light,5,percent of the expected light,1563/D2,1,0,0,0,0,0,diff 0.059 err 0.006 n 10,{}
+24,extra_light,5,percent of the expected light,2296/D4,1,0,0,0,0,0,diff -0.005 err 0.047 n 7,{}
+24,extra_light,5,percent of the expected light,3262/D2,1,0,0,0,0,0,diff 0.013 err 0.009 n 6,{}
+24,extra_light,5,percent of the expected light,944/D4,1,0,0,0,0,0,diff 0.040 err 0.011 n 10,{}
+24,extra_light,5,percent of the expected light,2392/D6,1,0,0,0,0,0,diff -0.023 err 0.042 n 12,{}
+24,extra_light,5,percent of the expected light,2967/D4,1,0,0,0,0,0,diff -0.024 err 0.023 n 9,{}
+24,extra_light,5,percent of the expected light,1586/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,1715/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,1348/D4,1,0,0,0,0,0,diff 2.285 err 0.931 n 12,{}
+24,extra_light,5,percent of the expected light,2286/D2,1,0,0,0,0,0,diff 0.038 err 0.011 n 11,{}
+24,extra_light,5,percent of the expected light,1343/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,2545/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2564/D3,1,0,0,0,0,0,diff 0.055 err 0.027 n 10,{}
+24,extra_light,5,percent of the expected light,2967/D3,1,0,0,0,0,0,diff -0.021 err 0.020 n 12,{}
+24,extra_light,5,percent of the expected light,1997/D6,1,0,0,0,0,0,diff -0.046 err 0.034 n 9,{}
+24,extra_light,5,percent of the expected light,2926/D2,1,0,0,0,0,0,diff 0.048 err 0.012 n 10,{}
+24,extra_light,5,percent of the expected light,2791/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,938/D3,1,0,0,0,0,0,diff -0.053 err 0.026 n 11,{}
+24,extra_light,5,percent of the expected light,1002/D4,1,0,0,0,0,0,diff 0.141 err 0.039 n 8,{}
+24,extra_light,5,percent of the expected light,45/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,1113/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,537/D6,1,0,0,0,0,0,diff 0.010 err 0.021 n 7,{}
+24,extra_light,5,percent of the expected light,2545/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2545/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2437/D6,1,0,0,0,0,0,diff 0.058 err 0.084 n 7,{}
+24,extra_light,5,percent of the expected light,3262/D3,1,0,0,0,0,0,diff 0.041 err 0.009 n 8,{}
+24,extra_light,5,percent of the expected light,696/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2190/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,2325/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2172/D2,1,0,0,0,0,0,diff 0.020 err 0.010 n 9,{}
+24,extra_light,5,percent of the expected light,1107/D6,1,0,0,0,0,0,diff 0.333 err 0.155 n 6,{}
+24,extra_light,5,percent of the expected light,1563/D6,1,0,0,0,0,0,diff -0.004 err 0.042 n 11,{}
+24,extra_light,5,percent of the expected light,3002/D4,1,0,0,0,0,0,diff 0.093 err 0.020 n 8,{}
+24,extra_light,5,percent of the expected light,2392/D2,1,0,0,0,0,0,diff -0.011 err 0.010 n 11,{}
+24,extra_light,5,percent of the expected light,1529/D3,1,0,0,0,0,0,diff 0.001 err 0.010 n 7,{}
+24,extra_light,5,percent of the expected light,2151/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,3202/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,1997/D4,1,0,0,0,0,0,diff 0.005 err 0.010 n 6,{}
+24,extra_light,5,percent of the expected light,2189/D3,1,0,0,0,0,0,diff 0.019 err 0.015 n 10,{}
+24,extra_light,5,percent of the expected light,2634/D6,1,0,0,0,0,0,diff 0.023 err 0.047 n 7,{}
+24,extra_light,5,percent of the expected light,944/D6,1,0,0,0,0,0,diff -0.011 err 0.026 n 8,{}
+24,extra_light,5,percent of the expected light,1726/D6,1,0,0,0,0,0,diff 0.007 err 0.035 n 10,{}
+24,extra_light,5,percent of the expected light,1577/D4,1,0,0,0,0,0,diff 0.192 err 0.029 n 10,{}
+24,extra_light,5,percent of the expected light,2962/D6,1,0,0,0,0,0,diff 0.022 err 0.009 n 7,{}
+24,extra_light,5,percent of the expected light,2393/D3,1,1,0,0,0,0,diff 0.255 err 0.019 n 10,{}
+24,extra_light,5,percent of the expected light,2283/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,661/D2,1,0,0,0,0,0,diff 0.056 err 0.015 n 11,{}
+24,extra_light,5,percent of the expected light,248/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2689/D6,1,0,0,0,0,0,diff -0.008 err 0.140 n 9,{}
+24,extra_light,5,percent of the expected light,554/D4,1,0,0,0,0,0,diff -0.054 err 0.020 n 9,{}
+24,extra_light,5,percent of the expected light,2681/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,1887/D3,1,0,0,0,0,0,diff 0.117 err 0.017 n 12,{}
+24,extra_light,5,percent of the expected light,1276/D3,1,0,0,0,0,0,diff 0.033 err 0.010 n 6,{}
+24,extra_light,5,percent of the expected light,2929/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,1493/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,1715/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,1655/D3,1,0,0,0,0,0,diff 0.013 err 0.014 n 10,{}
+24,extra_light,5,percent of the expected light,2296/D6,1,0,0,0,0,0,diff 0.323 err 0.143 n 9,{}
+24,extra_light,5,percent of the expected light,1261/D3,1,0,0,0,0,0,diff 0.044 err 0.015 n 9,{}
+24,extra_light,5,percent of the expected light,2178/D2,1,0,0,0,0,0,diff 0.015 err 0.012 n 9,{}
+24,extra_light,5,percent of the expected light,1529/D4,1,0,0,0,0,0,diff 0.035 err 0.012 n 10,{}
+24,extra_light,5,percent of the expected light,1297/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,1577/D3,1,0,0,0,0,0,diff 0.094 err 0.057 n 8,{}
+24,extra_light,5,percent of the expected light,1348/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,3257/D2,1,0,0,0,0,0,diff -0.045 err 0.019 n 8,{}
+24,extra_light,5,percent of the expected light,3263/D6,1,0,0,0,0,0,diff 0.171 err 0.070 n 10,{}
+24,extra_light,5,percent of the expected light,2710/D6,1,0,0,0,0,0,diff 0.214 err 0.201 n 9,{}
+24,extra_light,5,percent of the expected light,940/D4,1,0,0,0,0,0,diff 0.013 err 0.052 n 8,{}
+24,extra_light,5,percent of the expected light,1493/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,945/D3,1,0,0,0,0,0,diff 0.126 err 0.029 n 10,{}
+24,extra_light,5,percent of the expected light,2632/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,1343/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,5,percent of the expected light,2393/D4,1,0,0,0,0,0,diff 0.056 err 0.023 n 8,{}
+24,extra_light,5,percent of the expected light,1448/D6,1,0,0,0,0,0,diff 0.277 err 0.186 n 10,{}
+24,extra_light,5,percent of the expected light,1469/D3,1,0,0,0,0,0,diff 0.043 err 0.009 n 9,{}
+24,extra_light,5,percent of the expected light,2962/D3,1,0,0,0,0,0,diff 0.036 err 0.014 n 11,{}
+24,extra_light,5,percent of the expected light,2325/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,5,percent of the expected light,2029/D2,1,0,0,0,0,0,diff 0.024 err 0.006 n 10,{}
+24,extra_light,5,percent of the expected light,2297/D4,1,0,0,0,0,0,diff 0.082 err 0.020 n 12,{}
+24,extra_light,5,percent of the expected light,2949/D3,1,0,0,0,0,0,diff 0.049 err 0.015 n 10,{}
+24,extra_light,5,percent of the expected light,2216/D3,1,0,0,0,0,0,diff 0.073 err 0.014 n 9,{}
+24,extra_light,5,percent of the expected light,1299/D3,1,0,0,0,0,0,diff -0.012 err 0.010 n 8,{}
+24,extra_light,5,percent of the expected light,3254/D4,1,0,0,0,0,0,diff 0.057 err 0.010 n 9,{}
+24,extra_light,5,percent of the expected light,1448/D4,1,0,0,0,0,0,diff 0.224 err 0.025 n 10,{}
+24,extra_light,5,percent of the expected light,2686/D3,1,0,0,0,0,0,diff 0.013 err 0.009 n 9,{}
+24,extra_light,5,percent of the expected light,3263/D3,1,0,0,0,0,0,diff 0.135 err 0.021 n 9,{}
+24,extra_light,5,percent of the expected light,1348/D3,1,0,0,0,0,0,diff 1.567 err 0.457 n 6,{}
+24,extra_light,5,percent of the expected light,1842/D4,1,0,0,0,0,0,diff -0.021 err 0.014 n 7,{}
+24,extra_light,5,percent of the expected light,1620/D2,1,0,0,0,0,0,diff 0.116 err 0.029 n 9,{}
+24,extra_light,5,percent of the expected light,1997/D2,1,0,0,0,0,0,diff 0.008 err 0.018 n 9,{}
+24,extra_light,5,percent of the expected light,109/D4,1,0,0,0,0,0,diff 0.038 err 0.010 n 8,{}
+24,extra_light,5,percent of the expected light,3234/D6,1,0,0,0,0,0,diff -0.134 err 0.114 n 10,{}
+24,extra_light,5,percent of the expected light,2300/D6,1,0,0,0,0,0,diff 0.081 err 0.067 n 10,{}
+24,extra_light,5,percent of the expected light,1981/D4,1,0,0,0,0,0,diff 0.008 err 0.017 n 8,{}
+24,extra_light,5,percent of the expected light,1448/D2,1,0,0,0,0,0,diff 0.061 err 0.022 n 8,{}
+24,extra_light,10,percent of the expected light,2327/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2190/D6,1,0,0,0,0,0,diff 0.088 err 0.010 n 9,{}
+24,extra_light,10,percent of the expected light,2327/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,611/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,2769/D4,1,1,0,0,0,0,diff 0.259 err 0.038 n 8,{}
+24,extra_light,10,percent of the expected light,2710/D2,1,0,0,0,0,0,diff 0.105 err 0.013 n 9,{}
+24,extra_light,10,percent of the expected light,2190/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,1113/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,1297/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,554/D3,1,0,0,0,0,0,diff 0.033 err 0.025 n 8,{}
+24,extra_light,10,percent of the expected light,2145/D2,1,0,0,0,0,0,diff 0.087 err 0.008 n 11,{}
+24,extra_light,10,percent of the expected light,1655/D6,1,0,0,0,0,0,diff 0.047 err 0.017 n 11,{}
+24,extra_light,10,percent of the expected light,877/D3,1,0,0,0,0,0,diff 0.015 err 0.036 n 6,{}
+24,extra_light,10,percent of the expected light,3257/D4,1,0,0,0,0,0,diff 0.028 err 0.016 n 12,{}
+24,extra_light,10,percent of the expected light,2859/D6,1,0,0,0,0,0,diff -0.013 err 0.157 n 11,{}
+24,extra_light,10,percent of the expected light,2974/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,1677/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,2283/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2486/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,945/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,2192/D4,1,0,0,0,0,0,diff 0.034 err 0.013 n 8,{}
+24,extra_light,10,percent of the expected light,2300/D4,1,0,0,0,0,0,diff 0.135 err 0.010 n 11,{}
+24,extra_light,10,percent of the expected light,2095/D2,1,0,0,0,0,0,diff 0.004 err 0.017 n 11,{}
+24,extra_light,10,percent of the expected light,279/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,279/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2437/D4,1,0,0,0,0,0,diff 0.003 err 0.020 n 8,{}
+24,extra_light,10,percent of the expected light,2029/D6,1,0,0,0,0,0,diff -0.018 err 0.090 n 10,{}
+24,extra_light,10,percent of the expected light,2661/D2,1,0,0,0,0,0,diff 0.227 err 0.043 n 12,{}
+24,extra_light,10,percent of the expected light,2177/D2,1,0,0,0,0,0,diff 0.039 err 0.019 n 9,{}
+24,extra_light,10,percent of the expected light,2564/D4,1,0,0,0,0,0,diff 0.091 err 0.026 n 9,{}
+24,extra_light,10,percent of the expected light,2431/D3,1,0,0,0,0,0,diff 0.139 err 0.010 n 8,{}
+24,extra_light,10,percent of the expected light,2431/D2,1,0,0,0,0,0,diff 0.136 err 0.007 n 12,{}
+24,extra_light,10,percent of the expected light,2482/D3,1,0,0,0,0,0,diff 0.066 err 0.025 n 8,{}
+24,extra_light,10,percent of the expected light,1445/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2259/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,944/D2,1,0,0,0,0,0,diff 0.075 err 0.026 n 10,{}
+24,extra_light,10,percent of the expected light,1920/D4,1,0,0,0,0,0,diff 0.198 err 0.039 n 10,{}
+24,extra_light,10,percent of the expected light,1577/D6,1,0,0,0,0,0,diff 0.174 err 0.082 n 7,{}
+24,extra_light,10,percent of the expected light,1677/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,1002/D2,1,0,0,0,0,0,diff 0.221 err 0.031 n 11,{}
+24,extra_light,10,percent of the expected light,2286/D3,1,0,0,0,0,0,diff 0.071 err 0.015 n 9,{}
+24,extra_light,10,percent of the expected light,3202/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2929/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,1624/D6,1,0,0,0,0,0,diff -0.124 err 0.627 n 9,{}
+24,extra_light,10,percent of the expected light,1920/D3,1,0,0,0,0,0,diff 0.166 err 0.032 n 10,{}
+24,extra_light,10,percent of the expected light,2066/D4,1,0,0,0,0,0,diff 0.069 err 0.012 n 10,{}
+24,extra_light,10,percent of the expected light,2172/D3,1,0,0,0,0,0,diff 0.074 err 0.012 n 11,{}
+24,extra_light,10,percent of the expected light,2967/D2,1,0,0,0,0,0,diff 0.039 err 0.017 n 10,{}
+24,extra_light,10,percent of the expected light,3262/D6,1,0,0,0,0,0,diff 0.132 err 0.027 n 8,{}
+24,extra_light,10,percent of the expected light,1276/D6,1,0,0,0,0,0,diff 0.049 err 0.008 n 10,{}
+24,extra_light,10,percent of the expected light,3139/D3,1,0,0,0,0,0,diff 0.071 err 0.019 n 8,{}
+24,extra_light,10,percent of the expected light,1584/D4,1,0,0,0,0,0,diff 0.234 err 0.038 n 11,{}
+24,extra_light,10,percent of the expected light,248/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,922/D3,1,0,0,0,0,0,diff 0.141 err 0.012 n 10,{}
+24,extra_light,10,percent of the expected light,1586/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,1529/D2,1,0,0,0,0,0,diff 0.092 err 0.009 n 10,{}
+24,extra_light,10,percent of the expected light,1586/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,661/D6,1,0,0,0,0,0,diff 0.042 err 0.035 n 11,{}
+24,extra_light,10,percent of the expected light,2502/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,743/D2,1,0,0,0,0,0,diff 0.080 err 0.008 n 11,{}
+24,extra_light,10,percent of the expected light,2974/D4,1,0,0,0,0,0,diff 0.062 err 0.015 n 6,{}
+24,extra_light,10,percent of the expected light,2574/D2,1,0,0,0,0,0,diff 0.061 err 0.015 n 8,{}
+24,extra_light,10,percent of the expected light,1871/D6,1,0,0,0,0,0,diff 0.416 err 0.125 n 9,{}
+24,extra_light,10,percent of the expected light,1727/D3,1,0,0,0,0,0,diff 0.079 err 0.026 n 6,{}
+24,extra_light,10,percent of the expected light,1299/D4,1,0,0,0,0,0,diff 0.053 err 0.064 n 10,{}
+24,extra_light,10,percent of the expected light,2297/D3,1,0,0,0,0,0,diff 0.145 err 0.015 n 10,{}
+24,extra_light,10,percent of the expected light,1726/D3,1,0,0,0,0,0,diff 0.072 err 0.013 n 9,{}
+24,extra_light,10,percent of the expected light,1107/D3,1,0,0,0,0,0,diff 0.106 err 0.044 n 6,{}
+24,extra_light,10,percent of the expected light,2486/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,1254/D6,1,0,0,0,0,0,diff 0.103 err 0.053 n 9,{}
+24,extra_light,10,percent of the expected light,3234/D3,1,0,0,0,0,0,diff 0.094 err 0.013 n 10,{}
+24,extra_light,10,percent of the expected light,2632/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,45/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2769/D3,1,1,0,0,0,0,diff 0.320 err 0.033 n 11,{}
+24,extra_light,10,percent of the expected light,3017/D6,1,0,0,0,0,0,diff 0.098 err 0.102 n 9,{}
+24,extra_light,10,percent of the expected light,1842/D3,1,0,0,0,0,0,diff 0.090 err 0.019 n 11,{}
+24,extra_light,10,percent of the expected light,743/D4,1,0,0,0,0,0,diff 0.084 err 0.010 n 9,{}
+24,extra_light,10,percent of the expected light,3263/D4,1,0,0,0,0,0,diff 0.178 err 0.022 n 9,{}
+24,extra_light,10,percent of the expected light,3139/D2,1,0,0,0,0,0,diff 0.138 err 0.014 n 10,{}
+24,extra_light,10,percent of the expected light,1920/D2,1,0,0,0,0,0,diff 0.164 err 0.039 n 11,{}
+24,extra_light,10,percent of the expected light,2486/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,1445/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,554/D6,1,0,0,0,0,0,diff -0.044 err 0.133 n 10,{}
+24,extra_light,10,percent of the expected light,869/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,1297/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2296/D2,1,0,0,0,0,0,diff 0.064 err 0.020 n 9,{}
+24,extra_light,10,percent of the expected light,1684/D3,1,0,0,0,0,0,diff 0.096 err 0.024 n 6,{}
+24,extra_light,10,percent of the expected light,877/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,248/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2681/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2145/D3,1,0,0,0,0,0,diff 0.101 err 0.010 n 11,{}
+24,extra_light,10,percent of the expected light,2661/D3,1,0,0,0,0,0,diff 0.249 err 0.038 n 7,{}
+24,extra_light,10,percent of the expected light,2929/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,1276/D4,1,0,0,0,0,0,diff 0.074 err 0.006 n 10,{}
+24,extra_light,10,percent of the expected light,3257/D3,1,0,0,0,0,0,diff 0.037 err 0.013 n 10,{}
+24,extra_light,10,percent of the expected light,3254/D2,1,0,0,0,0,0,diff 0.065 err 0.012 n 9,{}
+24,extra_light,10,percent of the expected light,1741/D2,1,0,0,0,0,0,diff 0.143 err 0.027 n 8,{}
+24,extra_light,10,percent of the expected light,2564/D2,1,0,0,0,0,0,diff 0.081 err 0.014 n 11,{}
+24,extra_light,10,percent of the expected light,2661/D4,1,0,0,0,0,0,diff 0.185 err 0.053 n 7,{}
+24,extra_light,10,percent of the expected light,924/D4,1,0,0,0,0,0,diff 0.076 err 0.017 n 10,{}
+24,extra_light,10,percent of the expected light,2372/D4,1,1,0,0,0,0,diff 0.300 err 0.035 n 6,{}
+24,extra_light,10,percent of the expected light,2962/D4,1,0,0,0,0,0,diff 0.058 err 0.008 n 10,{}
+24,extra_light,10,percent of the expected light,1469/D4,1,0,0,0,0,0,diff 0.105 err 0.013 n 7,{}
+24,extra_light,10,percent of the expected light,1002/D3,1,0,0,0,0,0,diff 0.209 err 0.045 n 10,{}
+24,extra_light,10,percent of the expected light,2926/D6,1,0,0,0,0,0,diff 0.105 err 0.046 n 11,{}
+24,extra_light,10,percent of the expected light,696/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,3255/D4,1,0,0,0,0,0,diff 0.060 err 0.008 n 10,{}
+24,extra_light,10,percent of the expected light,1620/D4,1,1,0,0,0,0,diff 0.257 err 0.042 n 10,{}
+24,extra_light,10,percent of the expected light,3017/D3,1,0,0,0,0,0,diff 0.044 err 0.010 n 10,{}
+24,extra_light,10,percent of the expected light,3027/D6,1,0,0,0,0,0,diff -0.051 err 0.068 n 12,{}
+24,extra_light,10,percent of the expected light,1563/D4,1,0,0,0,0,0,diff 0.098 err 0.012 n 9,{}
+24,extra_light,10,percent of the expected light,944/D3,1,0,0,0,0,0,diff 0.069 err 0.017 n 9,{}
+24,extra_light,10,percent of the expected light,1584/D3,1,0,0,0,0,0,diff 0.251 err 0.067 n 9,{}
+24,extra_light,10,percent of the expected light,2440/D3,1,0,0,0,0,0,diff 0.104 err 0.015 n 10,{}
+24,extra_light,10,percent of the expected light,2259/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2393/D6,1,0,0,0,0,0,diff 0.043 err 0.008 n 10,{}
+24,extra_light,10,percent of the expected light,1830/D4,1,0,0,0,0,0,diff 0.081 err 0.017 n 6,{}
+24,extra_light,10,percent of the expected light,877/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,2300/D3,1,0,0,0,0,0,diff 0.160 err 0.010 n 8,{}
+24,extra_light,10,percent of the expected light,2859/D2,1,1,0,0,0,0,diff 0.280 err 0.024 n 12,{}
+24,extra_light,10,percent of the expected light,3254/D3,1,0,0,0,0,0,diff 0.098 err 0.012 n 7,{}
+24,extra_light,10,percent of the expected light,554/D2,1,0,0,0,0,0,diff 0.059 err 0.023 n 8,{}
+24,extra_light,10,percent of the expected light,3255/D2,1,0,0,0,0,0,diff 0.059 err 0.007 n 10,{}
+24,extra_light,10,percent of the expected light,1806/D3,1,0,0,0,0,0,diff 0.225 err 0.028 n 10,{}
+24,extra_light,10,percent of the expected light,537/D3,1,0,0,0,0,0,diff 0.098 err 0.021 n 10,{}
+24,extra_light,10,percent of the expected light,1887/D2,1,0,0,0,0,0,diff 0.137 err 0.012 n 10,{}
+24,extra_light,10,percent of the expected light,1469/D6,1,0,0,0,0,0,diff 0.170 err 0.033 n 10,{}
+24,extra_light,10,percent of the expected light,3017/D4,1,0,0,0,0,0,diff 0.049 err 0.025 n 7,{}
+24,extra_light,10,percent of the expected light,1471/D6,1,0,0,0,0,0,diff 0.132 err 0.068 n 9,{}
+24,extra_light,10,percent of the expected light,1107/D4,1,0,0,0,0,0,diff 0.126 err 0.060 n 6,{}
+24,extra_light,10,percent of the expected light,3172/D4,1,0,0,0,0,0,diff 0.034 err 0.019 n 9,{}
+24,extra_light,10,percent of the expected light,2177/D4,1,0,0,0,0,0,diff 0.058 err 0.019 n 12,{}
+24,extra_light,10,percent of the expected light,3347/D4,1,0,0,0,0,0,diff 0.248 err 0.026 n 8,{}
+24,extra_light,10,percent of the expected light,279/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,3002/D2,1,0,0,0,0,0,diff 0.100 err 0.020 n 10,{}
+24,extra_light,10,percent of the expected light,2432/D4,1,0,0,0,0,0,diff 0.164 err 0.031 n 9,{}
+24,extra_light,10,percent of the expected light,2113/D2,1,0,0,0,0,0,diff 0.171 err 0.017 n 12,{}
+24,extra_light,10,percent of the expected light,1741/D6,1,0,0,0,0,0,diff 0.129 err 0.127 n 9,{}
+24,extra_light,10,percent of the expected light,819/D6,1,0,0,0,0,0,diff 0.033 err 0.097 n 11,{}
+24,extra_light,10,percent of the expected light,3172/D6,1,0,0,0,0,0,diff 0.094 err 0.086 n 9,{}
+24,extra_light,10,percent of the expected light,2327/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,922/D2,1,0,0,0,0,0,diff 0.112 err 0.022 n 10,{}
+24,extra_light,10,percent of the expected light,2189/D4,1,0,0,0,0,0,diff 0.057 err 0.009 n 9,{}
+24,extra_light,10,percent of the expected light,1276/D2,1,0,0,0,0,0,diff 0.085 err 0.024 n 9,{}
+24,extra_light,10,percent of the expected light,924/D6,1,0,0,0,0,0,diff 0.057 err 0.300 n 12,{}
+24,extra_light,10,percent of the expected light,696/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,1981/D6,1,0,0,0,0,0,diff 0.099 err 0.130 n 10,{}
+24,extra_light,10,percent of the expected light,2283/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2929/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,1997/D3,1,0,0,0,0,0,diff 0.077 err 0.018 n 10,{}
+24,extra_light,10,percent of the expected light,2432/D3,1,0,0,0,0,0,diff 0.244 err 0.033 n 10,{}
+24,extra_light,10,percent of the expected light,537/D2,1,0,0,0,0,0,diff 0.106 err 0.009 n 9,{}
+24,extra_light,10,percent of the expected light,1254/D3,1,0,0,0,0,0,diff 0.109 err 0.020 n 9,{}
+24,extra_light,10,percent of the expected light,2710/D3,1,0,0,0,0,0,diff 0.161 err 0.016 n 9,{}
+24,extra_light,10,percent of the expected light,279/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2325/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,3257/D6,1,0,0,0,0,0,diff -0.135 err 0.079 n 9,{}
+24,extra_light,10,percent of the expected light,661/D4,1,0,0,0,0,0,diff 0.065 err 0.019 n 7,{}
+24,extra_light,10,percent of the expected light,2392/D4,1,0,0,0,0,0,diff 0.030 err 0.018 n 8,{}
+24,extra_light,10,percent of the expected light,2095/D3,1,0,0,0,0,0,diff 0.026 err 0.018 n 10,{}
+24,extra_light,10,percent of the expected light,2482/D2,1,0,0,0,0,0,diff 0.049 err 0.009 n 9,{}
+24,extra_light,10,percent of the expected light,2216/D6,1,0,0,0,0,0,diff 0.255 err 0.160 n 12,{}
+24,extra_light,10,percent of the expected light,1448/D3,1,0,0,0,0,0,diff 0.145 err 0.029 n 8,{}
+24,extra_light,10,percent of the expected light,2151/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,924/D3,1,0,0,0,0,0,diff 0.054 err 0.031 n 9,{}
+24,extra_light,10,percent of the expected light,1343/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,2216/D4,1,0,0,0,0,0,diff 0.152 err 0.024 n 7,{}
+24,extra_light,10,percent of the expected light,2260/D4,1,0,0,0,0,0,diff 0.044 err 0.026 n 9,{}
+24,extra_light,10,percent of the expected light,3181/D6,1,0,0,0,0,0,diff 0.110 err 0.110 n 11,{}
+24,extra_light,10,percent of the expected light,1584/D6,1,0,0,0,0,0,diff 0.271 err 0.062 n 10,{}
+24,extra_light,10,percent of the expected light,1445/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,1715/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2574/D3,1,0,0,0,0,0,diff 0.062 err 0.011 n 8,{}
+24,extra_light,10,percent of the expected light,1741/D3,1,0,0,0,0,0,diff 0.123 err 0.028 n 8,{}
+24,extra_light,10,percent of the expected light,2327/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,3172/D2,1,0,0,0,0,0,diff 0.076 err 0.012 n 11,{}
+24,extra_light,10,percent of the expected light,610/D3,1,0,0,0,0,0,diff 0.612 err 0.118 n 10,{}
+24,extra_light,10,percent of the expected light,1655/D4,1,0,0,0,0,0,diff 0.043 err 0.015 n 9,{}
+24,extra_light,10,percent of the expected light,1842/D2,1,0,0,0,0,0,diff 0.032 err 0.012 n 12,{}
+24,extra_light,10,percent of the expected light,2372/D3,1,0,0,0,0,0,diff 0.376 err 0.072 n 9,{}
+24,extra_light,10,percent of the expected light,2601/D2,1,0,0,0,0,0,diff 0.092 err 0.026 n 8,{}
+24,extra_light,10,percent of the expected light,938/D6,1,0,0,0,0,0,diff -0.318 err 0.128 n 11,{}
+24,extra_light,10,percent of the expected light,2095/D6,1,0,0,0,0,0,diff -0.214 err 0.220 n 9,{}
+24,extra_light,10,percent of the expected light,869/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,3347/D2,1,0,0,0,0,0,diff 0.168 err 0.015 n 10,{}
+24,extra_light,10,percent of the expected light,2192/D3,1,0,0,0,0,0,diff 0.062 err 0.016 n 9,{}
+24,extra_light,10,percent of the expected light,1624/D3,1,0,0,0,0,0,diff -0.063 err 0.013 n 8,{}
+24,extra_light,10,percent of the expected light,1261/D2,1,0,0,0,0,0,diff 0.101 err 0.017 n 9,{}
+24,extra_light,10,percent of the expected light,940/D3,1,0,0,0,0,0,diff 0.019 err 0.017 n 10,{}
+24,extra_light,10,percent of the expected light,945/D6,1,0,0,0,0,0,diff 0.083 err 0.040 n 10,{}
+24,extra_light,10,percent of the expected light,537/D4,1,0,0,0,0,0,diff 0.043 err 0.009 n 7,{}
+24,extra_light,10,percent of the expected light,1806/D4,1,0,0,0,0,0,diff 0.170 err 0.020 n 6,{}
+24,extra_light,10,percent of the expected light,2601/D3,1,0,0,0,0,0,diff 0.055 err 0.043 n 7,{}
+24,extra_light,10,percent of the expected light,2574/D4,1,0,0,0,0,0,diff 0.082 err 0.017 n 8,{}
+24,extra_light,10,percent of the expected light,1493/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,2686/D2,1,0,0,0,0,0,diff 0.060 err 0.012 n 12,{}
+24,extra_light,10,percent of the expected light,1482/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,922/D4,1,0,0,0,0,0,diff 0.180 err 0.018 n 8,{}
+24,extra_light,10,percent of the expected light,1628/D4,1,0,0,0,0,0,diff 0.194 err 0.018 n 11,{}
+24,extra_light,10,percent of the expected light,3262/D4,1,0,0,0,0,0,diff 0.104 err 0.008 n 12,{}
+24,extra_light,10,percent of the expected light,2372/D6,1,0,0,0,0,0,diff 0.448 err 0.266 n 8,{}
+24,extra_light,10,percent of the expected light,1920/D6,1,0,0,0,0,0,diff 0.143 err 0.202 n 8,{}
+24,extra_light,10,percent of the expected light,819/D3,1,0,0,0,0,0,diff 0.110 err 0.017 n 7,{}
+24,extra_light,10,percent of the expected light,1726/D2,1,0,0,0,0,0,diff 0.100 err 0.008 n 11,{}
+24,extra_light,10,percent of the expected light,922/D6,1,0,0,0,0,0,diff 0.579 err 0.270 n 7,{}
+24,extra_light,10,percent of the expected light,1563/D2,1,0,0,0,0,0,diff 0.109 err 0.007 n 10,{}
+24,extra_light,10,percent of the expected light,2296/D4,1,0,0,0,0,0,diff 0.042 err 0.047 n 7,{}
+24,extra_light,10,percent of the expected light,3262/D2,1,0,0,0,0,0,diff 0.062 err 0.010 n 6,{}
+24,extra_light,10,percent of the expected light,944/D4,1,0,0,0,0,0,diff 0.089 err 0.012 n 10,{}
+24,extra_light,10,percent of the expected light,2392/D6,1,0,0,0,0,0,diff 0.027 err 0.042 n 12,{}
+24,extra_light,10,percent of the expected light,2967/D4,1,0,0,0,0,0,diff 0.024 err 0.024 n 9,{}
+24,extra_light,10,percent of the expected light,1586/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,1715/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,1348/D4,1,0,0,0,0,0,diff 2.335 err 0.931 n 12,{}
+24,extra_light,10,percent of the expected light,2286/D2,1,0,0,0,0,0,diff 0.086 err 0.011 n 11,{}
+24,extra_light,10,percent of the expected light,1343/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,2545/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2564/D3,1,0,0,0,0,0,diff 0.096 err 0.027 n 10,{}
+24,extra_light,10,percent of the expected light,2967/D3,1,0,0,0,0,0,diff 0.027 err 0.021 n 12,{}
+24,extra_light,10,percent of the expected light,1997/D6,1,0,0,0,0,0,diff 0.001 err 0.034 n 9,{}
+24,extra_light,10,percent of the expected light,2926/D2,1,0,0,0,0,0,diff 0.097 err 0.011 n 10,{}
+24,extra_light,10,percent of the expected light,2791/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,938/D3,1,0,0,0,0,0,diff -0.003 err 0.026 n 11,{}
+24,extra_light,10,percent of the expected light,1002/D4,1,0,0,0,0,0,diff 0.191 err 0.039 n 8,{}
+24,extra_light,10,percent of the expected light,45/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,1113/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,537/D6,1,0,0,0,0,0,diff 0.056 err 0.015 n 7,{}
+24,extra_light,10,percent of the expected light,2545/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2545/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2437/D6,1,0,0,0,0,0,diff 0.108 err 0.084 n 7,{}
+24,extra_light,10,percent of the expected light,3262/D3,1,0,0,0,0,0,diff 0.090 err 0.010 n 8,{}
+24,extra_light,10,percent of the expected light,696/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2190/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,2325/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2172/D2,1,0,0,0,0,0,diff 0.068 err 0.010 n 9,{}
+24,extra_light,10,percent of the expected light,1107/D6,1,0,0,0,0,0,diff 0.384 err 0.155 n 6,{}
+24,extra_light,10,percent of the expected light,1563/D6,1,0,0,0,0,0,diff 0.044 err 0.042 n 11,{}
+24,extra_light,10,percent of the expected light,3002/D4,1,0,0,0,0,0,diff 0.144 err 0.020 n 8,{}
+24,extra_light,10,percent of the expected light,2392/D2,1,0,0,0,0,0,diff 0.037 err 0.011 n 11,{}
+24,extra_light,10,percent of the expected light,1529/D3,1,0,0,0,0,0,diff 0.048 err 0.010 n 7,{}
+24,extra_light,10,percent of the expected light,2151/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,3202/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,1997/D4,1,0,0,0,0,0,diff 0.054 err 0.009 n 6,{}
+24,extra_light,10,percent of the expected light,2189/D3,1,0,0,0,0,0,diff 0.068 err 0.015 n 10,{}
+24,extra_light,10,percent of the expected light,2634/D6,1,0,0,0,0,0,diff 0.056 err 0.047 n 7,{}
+24,extra_light,10,percent of the expected light,944/D6,1,0,0,0,0,0,diff 0.034 err 0.020 n 8,{}
+24,extra_light,10,percent of the expected light,1726/D6,1,0,0,0,0,0,diff 0.058 err 0.035 n 10,{}
+24,extra_light,10,percent of the expected light,1577/D4,1,0,0,0,0,0,diff 0.245 err 0.028 n 10,{}
+24,extra_light,10,percent of the expected light,2962/D6,1,0,0,0,0,0,diff 0.069 err 0.008 n 7,{}
+24,extra_light,10,percent of the expected light,2393/D3,1,1,0,0,0,0,diff 0.305 err 0.020 n 10,{}
+24,extra_light,10,percent of the expected light,2283/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,661/D2,1,0,0,0,0,0,diff 0.106 err 0.015 n 11,{}
+24,extra_light,10,percent of the expected light,248/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2689/D6,1,0,0,0,0,0,diff 0.041 err 0.140 n 9,{}
+24,extra_light,10,percent of the expected light,554/D4,1,0,0,0,0,0,diff -0.007 err 0.021 n 9,{}
+24,extra_light,10,percent of the expected light,2681/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,1887/D3,1,0,0,0,0,0,diff 0.168 err 0.017 n 12,{}
+24,extra_light,10,percent of the expected light,1276/D3,1,0,0,0,0,0,diff 0.082 err 0.011 n 6,{}
+24,extra_light,10,percent of the expected light,2929/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,1493/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,1715/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,1655/D3,1,0,0,0,0,0,diff 0.061 err 0.014 n 10,{}
+24,extra_light,10,percent of the expected light,2296/D6,1,0,0,0,0,0,diff 0.373 err 0.143 n 9,{}
+24,extra_light,10,percent of the expected light,1261/D3,1,0,0,0,0,0,diff 0.093 err 0.015 n 9,{}
+24,extra_light,10,percent of the expected light,2178/D2,1,0,0,0,0,0,diff 0.060 err 0.012 n 9,{}
+24,extra_light,10,percent of the expected light,1529/D4,1,0,0,0,0,0,diff 0.084 err 0.011 n 10,{}
+24,extra_light,10,percent of the expected light,1297/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,1577/D3,1,0,0,0,0,0,diff 0.143 err 0.057 n 8,{}
+24,extra_light,10,percent of the expected light,1348/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,3257/D2,1,0,0,0,0,0,diff -0.003 err 0.019 n 8,{}
+24,extra_light,10,percent of the expected light,3263/D6,1,0,0,0,0,0,diff 0.215 err 0.069 n 10,{}
+24,extra_light,10,percent of the expected light,2710/D6,1,0,0,0,0,0,diff 0.264 err 0.201 n 9,{}
+24,extra_light,10,percent of the expected light,940/D4,1,0,0,0,0,0,diff 0.063 err 0.052 n 8,{}
+24,extra_light,10,percent of the expected light,1493/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,945/D3,1,0,0,0,0,0,diff 0.175 err 0.029 n 10,{}
+24,extra_light,10,percent of the expected light,2632/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,1343/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,10,percent of the expected light,2393/D4,1,0,0,0,0,0,diff 0.104 err 0.022 n 8,{}
+24,extra_light,10,percent of the expected light,1448/D6,1,0,0,0,0,0,diff 0.327 err 0.186 n 10,{}
+24,extra_light,10,percent of the expected light,1469/D3,1,0,0,0,0,0,diff 0.092 err 0.009 n 9,{}
+24,extra_light,10,percent of the expected light,2962/D3,1,0,0,0,0,0,diff 0.083 err 0.014 n 11,{}
+24,extra_light,10,percent of the expected light,2325/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,10,percent of the expected light,2029/D2,1,0,0,0,0,0,diff 0.070 err 0.007 n 10,{}
+24,extra_light,10,percent of the expected light,2297/D4,1,0,0,0,0,0,diff 0.133 err 0.020 n 12,{}
+24,extra_light,10,percent of the expected light,2949/D3,1,0,0,0,0,0,diff 0.097 err 0.015 n 10,{}
+24,extra_light,10,percent of the expected light,2216/D3,1,0,0,0,0,0,diff 0.120 err 0.014 n 9,{}
+24,extra_light,10,percent of the expected light,1299/D3,1,0,0,0,0,0,diff 0.038 err 0.010 n 8,{}
+24,extra_light,10,percent of the expected light,3254/D4,1,0,0,0,0,0,diff 0.106 err 0.009 n 9,{}
+24,extra_light,10,percent of the expected light,1448/D4,1,1,0,0,0,0,diff 0.276 err 0.025 n 10,{}
+24,extra_light,10,percent of the expected light,2686/D3,1,0,0,0,0,0,diff 0.060 err 0.010 n 9,{}
+24,extra_light,10,percent of the expected light,3263/D3,1,0,0,0,0,0,diff 0.184 err 0.021 n 9,{}
+24,extra_light,10,percent of the expected light,1348/D3,1,0,0,0,0,0,diff 1.617 err 0.457 n 6,{}
+24,extra_light,10,percent of the expected light,1842/D4,1,0,0,0,0,0,diff 0.030 err 0.016 n 7,{}
+24,extra_light,10,percent of the expected light,1620/D2,1,0,0,0,0,0,diff 0.164 err 0.031 n 9,{}
+24,extra_light,10,percent of the expected light,1997/D2,1,0,0,0,0,0,diff 0.057 err 0.019 n 9,{}
+24,extra_light,10,percent of the expected light,109/D4,1,0,0,0,0,0,diff 0.087 err 0.009 n 8,{}
+24,extra_light,10,percent of the expected light,3234/D6,1,0,0,0,0,0,diff -0.084 err 0.114 n 10,{}
+24,extra_light,10,percent of the expected light,2300/D6,1,0,0,0,0,0,diff 0.131 err 0.067 n 10,{}
+24,extra_light,10,percent of the expected light,1981/D4,1,0,0,0,0,0,diff 0.057 err 0.016 n 8,{}
+24,extra_light,10,percent of the expected light,1448/D2,1,0,0,0,0,0,diff 0.110 err 0.022 n 8,{}
+24,extra_light,20,percent of the expected light,2327/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2190/D6,1,0,0,0,0,0,diff 0.180 err 0.011 n 9,{}
+24,extra_light,20,percent of the expected light,2327/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,611/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,2769/D4,1,1,0,0,0,0,diff 0.362 err 0.037 n 8,{}
+24,extra_light,20,percent of the expected light,2710/D2,1,0,0,0,0,0,diff 0.203 err 0.013 n 9,{}
+24,extra_light,20,percent of the expected light,2190/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,1113/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,1297/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,554/D3,1,0,0,0,0,0,diff 0.128 err 0.027 n 8,{}
+24,extra_light,20,percent of the expected light,2145/D2,1,0,0,0,0,0,diff 0.186 err 0.009 n 11,{}
+24,extra_light,20,percent of the expected light,1655/D6,1,0,0,0,0,0,diff 0.127 err 0.015 n 11,{}
+24,extra_light,20,percent of the expected light,877/D3,1,0,0,0,0,0,diff 0.114 err 0.037 n 6,{}
+24,extra_light,20,percent of the expected light,3257/D4,1,0,0,0,0,0,diff 0.121 err 0.017 n 12,{}
+24,extra_light,20,percent of the expected light,2859/D6,1,0,0,0,0,0,diff 0.088 err 0.157 n 11,{}
+24,extra_light,20,percent of the expected light,2974/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,1677/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,2283/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2486/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,945/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,2192/D4,1,0,0,0,0,0,diff 0.130 err 0.013 n 8,{}
+24,extra_light,20,percent of the expected light,2300/D4,1,0,0,0,0,0,diff 0.233 err 0.011 n 11,{}
+24,extra_light,20,percent of the expected light,2095/D2,1,0,0,0,0,0,diff 0.102 err 0.017 n 11,{}
+24,extra_light,20,percent of the expected light,279/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,279/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2437/D4,1,0,0,0,0,0,diff 0.101 err 0.021 n 8,{}
+24,extra_light,20,percent of the expected light,2029/D6,1,0,0,0,0,0,diff 0.082 err 0.090 n 10,{}
+24,extra_light,20,percent of the expected light,2661/D2,1,1,0,0,0,0,diff 0.343 err 0.043 n 12,{}
+24,extra_light,20,percent of the expected light,2177/D2,1,0,0,0,0,0,diff 0.135 err 0.019 n 9,{}
+24,extra_light,20,percent of the expected light,2564/D4,1,0,0,0,0,0,diff 0.185 err 0.034 n 9,{}
+24,extra_light,20,percent of the expected light,2431/D3,1,0,0,0,0,0,diff 0.239 err 0.011 n 8,{}
+24,extra_light,20,percent of the expected light,2431/D2,1,0,0,0,0,0,diff 0.238 err 0.008 n 12,{}
+24,extra_light,20,percent of the expected light,2482/D3,1,0,0,0,0,0,diff 0.163 err 0.025 n 8,{}
+24,extra_light,20,percent of the expected light,1445/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2259/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,944/D2,1,0,0,0,0,0,diff 0.171 err 0.027 n 10,{}
+24,extra_light,20,percent of the expected light,1920/D4,1,1,0,0,0,0,diff 0.277 err 0.043 n 10,{}
+24,extra_light,20,percent of the expected light,1577/D6,1,0,0,0,0,0,diff 0.265 err 0.083 n 7,{}
+24,extra_light,20,percent of the expected light,1677/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,1002/D2,1,1,0,0,0,0,diff 0.322 err 0.031 n 11,{}
+24,extra_light,20,percent of the expected light,2286/D3,1,0,0,0,0,0,diff 0.168 err 0.017 n 9,{}
+24,extra_light,20,percent of the expected light,3202/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2929/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,1624/D6,1,0,0,0,0,0,diff -0.024 err 0.627 n 9,{}
+24,extra_light,20,percent of the expected light,1920/D3,1,1,0,0,0,0,diff 0.278 err 0.035 n 10,{}
+24,extra_light,20,percent of the expected light,2066/D4,1,0,0,0,0,0,diff 0.147 err 0.012 n 10,{}
+24,extra_light,20,percent of the expected light,2172/D3,1,0,0,0,0,0,diff 0.172 err 0.013 n 11,{}
+24,extra_light,20,percent of the expected light,2967/D2,1,0,0,0,0,0,diff 0.138 err 0.017 n 10,{}
+24,extra_light,20,percent of the expected light,3262/D6,1,0,0,0,0,0,diff 0.225 err 0.027 n 8,{}
+24,extra_light,20,percent of the expected light,1276/D6,1,0,0,0,0,0,diff 0.138 err 0.009 n 10,{}
+24,extra_light,20,percent of the expected light,3139/D3,1,0,0,0,0,0,diff 0.168 err 0.019 n 8,{}
+24,extra_light,20,percent of the expected light,1584/D4,1,1,0,0,0,0,diff 0.332 err 0.038 n 11,{}
+24,extra_light,20,percent of the expected light,248/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,922/D3,1,0,0,0,0,0,diff 0.239 err 0.012 n 10,{}
+24,extra_light,20,percent of the expected light,1586/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,1529/D2,1,0,0,0,0,0,diff 0.191 err 0.010 n 10,{}
+24,extra_light,20,percent of the expected light,1586/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,661/D6,1,0,0,0,0,0,diff 0.137 err 0.036 n 11,{}
+24,extra_light,20,percent of the expected light,2502/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,743/D2,1,0,0,0,0,0,diff 0.177 err 0.009 n 11,{}
+24,extra_light,20,percent of the expected light,2974/D4,1,0,0,0,0,0,diff 0.160 err 0.018 n 6,{}
+24,extra_light,20,percent of the expected light,2574/D2,1,0,0,0,0,0,diff 0.160 err 0.017 n 8,{}
+24,extra_light,20,percent of the expected light,1871/D6,1,0,0,0,0,0,diff 0.516 err 0.125 n 9,{}
+24,extra_light,20,percent of the expected light,1727/D3,1,0,0,0,0,0,diff 0.176 err 0.026 n 6,{}
+24,extra_light,20,percent of the expected light,1299/D4,1,0,0,0,0,0,diff 0.152 err 0.064 n 10,{}
+24,extra_light,20,percent of the expected light,2297/D3,1,0,0,0,0,0,diff 0.248 err 0.017 n 10,{}
+24,extra_light,20,percent of the expected light,1726/D3,1,0,0,0,0,0,diff 0.167 err 0.015 n 9,{}
+24,extra_light,20,percent of the expected light,1107/D3,1,0,0,0,0,0,diff 0.212 err 0.050 n 6,{}
+24,extra_light,20,percent of the expected light,2486/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,1254/D6,1,0,0,0,0,0,diff 0.186 err 0.054 n 9,{}
+24,extra_light,20,percent of the expected light,3234/D3,1,0,0,0,0,0,diff 0.187 err 0.015 n 10,{}
+24,extra_light,20,percent of the expected light,2632/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,45/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2769/D3,1,1,1,0,1,0,diff 0.421 err 0.032 n 11,{}
+24,extra_light,20,percent of the expected light,3017/D6,1,0,0,0,0,0,diff 0.198 err 0.102 n 9,{}
+24,extra_light,20,percent of the expected light,1842/D3,1,0,0,0,0,0,diff 0.187 err 0.020 n 11,{}
+24,extra_light,20,percent of the expected light,743/D4,1,0,0,0,0,0,diff 0.180 err 0.011 n 9,{}
+24,extra_light,20,percent of the expected light,3263/D4,1,1,0,0,0,0,diff 0.280 err 0.022 n 9,{}
+24,extra_light,20,percent of the expected light,3139/D2,1,0,0,0,0,0,diff 0.241 err 0.015 n 10,{}
+24,extra_light,20,percent of the expected light,1920/D2,1,1,0,0,0,0,diff 0.274 err 0.039 n 11,{}
+24,extra_light,20,percent of the expected light,2486/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,1445/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,554/D6,1,0,0,0,0,0,diff 0.056 err 0.133 n 10,{}
+24,extra_light,20,percent of the expected light,869/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,1297/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2296/D2,1,0,0,0,0,0,diff 0.162 err 0.021 n 9,{}
+24,extra_light,20,percent of the expected light,1684/D3,1,0,0,0,0,0,diff 0.193 err 0.025 n 6,{}
+24,extra_light,20,percent of the expected light,877/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,248/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2681/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2145/D3,1,0,0,0,0,0,diff 0.198 err 0.011 n 11,{}
+24,extra_light,20,percent of the expected light,2661/D3,1,1,0,0,0,0,diff 0.364 err 0.038 n 7,{}
+24,extra_light,20,percent of the expected light,2929/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,1276/D4,1,0,0,0,0,0,diff 0.172 err 0.007 n 10,{}
+24,extra_light,20,percent of the expected light,3257/D3,1,0,0,0,0,0,diff 0.130 err 0.014 n 10,{}
+24,extra_light,20,percent of the expected light,3254/D2,1,0,0,0,0,0,diff 0.164 err 0.013 n 9,{}
+24,extra_light,20,percent of the expected light,1741/D2,1,0,0,0,0,0,diff 0.244 err 0.027 n 8,{}
+24,extra_light,20,percent of the expected light,2564/D2,1,0,0,0,0,0,diff 0.174 err 0.018 n 11,{}
+24,extra_light,20,percent of the expected light,2661/D4,1,0,0,0,0,0,diff 0.296 err 0.053 n 7,{}
+24,extra_light,20,percent of the expected light,924/D4,1,0,0,0,0,0,diff 0.166 err 0.017 n 10,{}
+24,extra_light,20,percent of the expected light,2372/D4,1,1,1,0,1,0,diff 0.405 err 0.032 n 6,{}
+24,extra_light,20,percent of the expected light,2962/D4,1,0,0,0,0,0,diff 0.161 err 0.009 n 10,{}
+24,extra_light,20,percent of the expected light,1469/D4,1,0,0,0,0,0,diff 0.202 err 0.014 n 7,{}
+24,extra_light,20,percent of the expected light,1002/D3,1,1,0,0,0,0,diff 0.316 err 0.045 n 10,{}
+24,extra_light,20,percent of the expected light,2926/D6,1,0,0,0,0,0,diff 0.185 err 0.048 n 11,{}
+24,extra_light,20,percent of the expected light,696/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,3255/D4,1,0,0,0,0,0,diff 0.159 err 0.009 n 10,{}
+24,extra_light,20,percent of the expected light,1620/D4,1,1,0,0,0,0,diff 0.370 err 0.044 n 10,{}
+24,extra_light,20,percent of the expected light,3017/D3,1,0,0,0,0,0,diff 0.142 err 0.010 n 10,{}
+24,extra_light,20,percent of the expected light,3027/D6,1,0,0,0,0,0,diff 0.049 err 0.068 n 12,{}
+24,extra_light,20,percent of the expected light,1563/D4,1,0,0,0,0,0,diff 0.197 err 0.013 n 9,{}
+24,extra_light,20,percent of the expected light,944/D3,1,0,0,0,0,0,diff 0.171 err 0.018 n 9,{}
+24,extra_light,20,percent of the expected light,1584/D3,1,0,0,0,0,0,diff 0.351 err 0.067 n 9,{}
+24,extra_light,20,percent of the expected light,2440/D3,1,0,0,0,0,0,diff 0.204 err 0.015 n 10,{}
+24,extra_light,20,percent of the expected light,2259/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2393/D6,1,0,0,0,0,0,diff 0.136 err 0.008 n 10,{}
+24,extra_light,20,percent of the expected light,1830/D4,1,0,0,0,0,0,diff 0.189 err 0.021 n 6,{}
+24,extra_light,20,percent of the expected light,877/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,2300/D3,1,1,0,0,0,0,diff 0.266 err 0.012 n 8,{}
+24,extra_light,20,percent of the expected light,2859/D2,1,1,0,0,0,0,diff 0.384 err 0.023 n 12,{}
+24,extra_light,20,percent of the expected light,3254/D3,1,0,0,0,0,0,diff 0.197 err 0.012 n 7,{}
+24,extra_light,20,percent of the expected light,554/D2,1,0,0,0,0,0,diff 0.157 err 0.026 n 8,{}
+24,extra_light,20,percent of the expected light,3255/D2,1,0,0,0,0,0,diff 0.157 err 0.008 n 10,{}
+24,extra_light,20,percent of the expected light,1806/D3,1,1,0,0,0,0,diff 0.337 err 0.028 n 10,{}
+24,extra_light,20,percent of the expected light,537/D3,1,0,0,0,0,0,diff 0.193 err 0.022 n 10,{}
+24,extra_light,20,percent of the expected light,1887/D2,1,0,0,0,0,0,diff 0.237 err 0.013 n 10,{}
+24,extra_light,20,percent of the expected light,1469/D6,1,1,0,0,0,0,diff 0.257 err 0.032 n 10,{}
+24,extra_light,20,percent of the expected light,3017/D4,1,0,0,0,0,0,diff 0.147 err 0.027 n 7,{}
+24,extra_light,20,percent of the expected light,1471/D6,1,0,0,0,0,0,diff 0.232 err 0.068 n 9,{}
+24,extra_light,20,percent of the expected light,1107/D4,1,0,0,0,0,0,diff 0.233 err 0.067 n 6,{}
+24,extra_light,20,percent of the expected light,3172/D4,1,0,0,0,0,0,diff 0.133 err 0.020 n 9,{}
+24,extra_light,20,percent of the expected light,2177/D4,1,0,0,0,0,0,diff 0.156 err 0.020 n 12,{}
+24,extra_light,20,percent of the expected light,3347/D4,1,1,0,0,0,0,diff 0.348 err 0.026 n 8,{}
+24,extra_light,20,percent of the expected light,279/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,3002/D2,1,0,0,0,0,0,diff 0.195 err 0.020 n 10,{}
+24,extra_light,20,percent of the expected light,2432/D4,1,1,0,0,0,0,diff 0.283 err 0.036 n 9,{}
+24,extra_light,20,percent of the expected light,2113/D2,1,1,0,0,0,0,diff 0.275 err 0.017 n 12,{}
+24,extra_light,20,percent of the expected light,1741/D6,1,0,0,0,0,0,diff 0.228 err 0.127 n 9,{}
+24,extra_light,20,percent of the expected light,819/D6,1,0,0,0,0,0,diff 0.134 err 0.097 n 11,{}
+24,extra_light,20,percent of the expected light,3172/D6,1,0,0,0,0,0,diff 0.194 err 0.086 n 9,{}
+24,extra_light,20,percent of the expected light,2327/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,922/D2,1,0,0,0,0,0,diff 0.210 err 0.023 n 10,{}
+24,extra_light,20,percent of the expected light,2189/D4,1,0,0,0,0,0,diff 0.154 err 0.009 n 9,{}
+24,extra_light,20,percent of the expected light,1276/D2,1,0,0,0,0,0,diff 0.182 err 0.025 n 9,{}
+24,extra_light,20,percent of the expected light,924/D6,1,0,0,0,0,0,diff 0.157 err 0.300 n 12,{}
+24,extra_light,20,percent of the expected light,696/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,1981/D6,1,0,0,0,0,0,diff 0.200 err 0.130 n 10,{}
+24,extra_light,20,percent of the expected light,2283/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2929/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,1997/D3,1,0,0,0,0,0,diff 0.175 err 0.020 n 10,{}
+24,extra_light,20,percent of the expected light,2432/D3,1,1,0,0,0,0,diff 0.345 err 0.033 n 10,{}
+24,extra_light,20,percent of the expected light,537/D2,1,0,0,0,0,0,diff 0.209 err 0.012 n 9,{}
+24,extra_light,20,percent of the expected light,1254/D3,1,0,0,0,0,0,diff 0.211 err 0.020 n 9,{}
+24,extra_light,20,percent of the expected light,2710/D3,1,1,0,0,0,0,diff 0.266 err 0.018 n 9,{}
+24,extra_light,20,percent of the expected light,279/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2325/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,3257/D6,1,0,0,0,0,0,diff -0.035 err 0.079 n 9,{}
+24,extra_light,20,percent of the expected light,661/D4,1,0,0,0,0,0,diff 0.161 err 0.021 n 7,{}
+24,extra_light,20,percent of the expected light,2392/D4,1,0,0,0,0,0,diff 0.125 err 0.017 n 8,{}
+24,extra_light,20,percent of the expected light,2095/D3,1,0,0,0,0,0,diff 0.123 err 0.018 n 10,{}
+24,extra_light,20,percent of the expected light,2482/D2,1,0,0,0,0,0,diff 0.147 err 0.009 n 9,{}
+24,extra_light,20,percent of the expected light,2216/D6,1,0,0,0,0,0,diff 0.356 err 0.160 n 12,{}
+24,extra_light,20,percent of the expected light,1448/D3,1,0,0,0,0,0,diff 0.248 err 0.030 n 8,{}
+24,extra_light,20,percent of the expected light,2151/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,924/D3,1,0,0,0,0,0,diff 0.152 err 0.032 n 9,{}
+24,extra_light,20,percent of the expected light,1343/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,2216/D4,1,1,0,0,0,0,diff 0.250 err 0.025 n 7,{}
+24,extra_light,20,percent of the expected light,2260/D4,1,0,0,0,0,0,diff 0.143 err 0.026 n 9,{}
+24,extra_light,20,percent of the expected light,3181/D6,1,0,0,0,0,0,diff 0.205 err 0.111 n 11,{}
+24,extra_light,20,percent of the expected light,1584/D6,1,0,0,0,0,0,diff 0.376 err 0.063 n 10,{}
+24,extra_light,20,percent of the expected light,1445/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,1715/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2574/D3,1,0,0,0,0,0,diff 0.158 err 0.011 n 8,{}
+24,extra_light,20,percent of the expected light,1741/D3,1,0,0,0,0,0,diff 0.228 err 0.028 n 8,{}
+24,extra_light,20,percent of the expected light,2327/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,3172/D2,1,0,0,0,0,0,diff 0.178 err 0.013 n 11,{}
+24,extra_light,20,percent of the expected light,610/D3,1,1,1,0,1,0,diff 0.712 err 0.117 n 10,{}
+24,extra_light,20,percent of the expected light,1655/D4,1,0,0,0,0,0,diff 0.140 err 0.016 n 9,{}
+24,extra_light,20,percent of the expected light,1842/D2,1,0,0,0,0,0,diff 0.130 err 0.012 n 12,{}
+24,extra_light,20,percent of the expected light,2372/D3,1,1,1,0,1,0,diff 0.479 err 0.072 n 9,{}
+24,extra_light,20,percent of the expected light,2601/D2,1,0,0,0,0,0,diff 0.187 err 0.029 n 8,{}
+24,extra_light,20,percent of the expected light,938/D6,1,0,0,0,0,0,diff -0.218 err 0.128 n 11,{}
+24,extra_light,20,percent of the expected light,2095/D6,1,0,0,0,0,0,diff -0.114 err 0.220 n 9,{}
+24,extra_light,20,percent of the expected light,869/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,3347/D2,1,1,0,0,0,0,diff 0.279 err 0.016 n 10,{}
+24,extra_light,20,percent of the expected light,2192/D3,1,0,0,0,0,0,diff 0.161 err 0.017 n 9,{}
+24,extra_light,20,percent of the expected light,1624/D3,1,0,0,0,0,0,diff 0.040 err 0.013 n 8,{}
+24,extra_light,20,percent of the expected light,1261/D2,1,0,0,0,0,0,diff 0.197 err 0.018 n 9,{}
+24,extra_light,20,percent of the expected light,940/D3,1,0,0,0,0,0,diff 0.116 err 0.017 n 10,{}
+24,extra_light,20,percent of the expected light,945/D6,1,0,0,0,0,0,diff 0.175 err 0.040 n 10,{}
+24,extra_light,20,percent of the expected light,537/D4,1,0,0,0,0,0,diff 0.139 err 0.012 n 7,{}
+24,extra_light,20,percent of the expected light,1806/D4,1,1,0,0,0,0,diff 0.274 err 0.020 n 6,{}
+24,extra_light,20,percent of the expected light,2601/D3,1,0,0,0,0,0,diff 0.148 err 0.048 n 7,{}
+24,extra_light,20,percent of the expected light,2574/D4,1,0,0,0,0,0,diff 0.180 err 0.018 n 8,{}
+24,extra_light,20,percent of the expected light,1493/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,2686/D2,1,0,0,0,0,0,diff 0.158 err 0.012 n 12,{}
+24,extra_light,20,percent of the expected light,1482/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,922/D4,1,1,0,0,0,0,diff 0.288 err 0.018 n 8,{}
+24,extra_light,20,percent of the expected light,1628/D4,1,1,0,0,0,0,diff 0.305 err 0.019 n 11,{}
+24,extra_light,20,percent of the expected light,3262/D4,1,0,0,0,0,0,diff 0.204 err 0.007 n 12,{}
+24,extra_light,20,percent of the expected light,2372/D6,1,0,0,0,0,0,diff 0.548 err 0.266 n 8,{}
+24,extra_light,20,percent of the expected light,1920/D6,1,0,0,0,0,0,diff 0.242 err 0.202 n 8,{}
+24,extra_light,20,percent of the expected light,819/D3,1,0,0,0,0,0,diff 0.209 err 0.018 n 7,{}
+24,extra_light,20,percent of the expected light,1726/D2,1,0,0,0,0,0,diff 0.192 err 0.008 n 11,{}
+24,extra_light,20,percent of the expected light,922/D6,1,0,0,0,0,0,diff 0.679 err 0.269 n 7,{}
+24,extra_light,20,percent of the expected light,1563/D2,1,0,0,0,0,0,diff 0.210 err 0.008 n 10,{}
+24,extra_light,20,percent of the expected light,2296/D4,1,0,0,0,0,0,diff 0.138 err 0.046 n 7,{}
+24,extra_light,20,percent of the expected light,3262/D2,1,0,0,0,0,0,diff 0.159 err 0.010 n 6,{}
+24,extra_light,20,percent of the expected light,944/D4,1,0,0,0,0,0,diff 0.173 err 0.012 n 10,{}
+24,extra_light,20,percent of the expected light,2392/D6,1,0,0,0,0,0,diff 0.126 err 0.042 n 12,{}
+24,extra_light,20,percent of the expected light,2967/D4,1,0,0,0,0,0,diff 0.114 err 0.023 n 9,{}
+24,extra_light,20,percent of the expected light,1586/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,1715/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,1348/D4,1,0,0,0,0,0,diff 2.435 err 0.931 n 12,{}
+24,extra_light,20,percent of the expected light,2286/D2,1,0,0,0,0,0,diff 0.179 err 0.012 n 11,{}
+24,extra_light,20,percent of the expected light,1343/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,2545/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2564/D3,1,0,0,0,0,0,diff 0.192 err 0.029 n 10,{}
+24,extra_light,20,percent of the expected light,2967/D3,1,0,0,0,0,0,diff 0.124 err 0.021 n 12,{}
+24,extra_light,20,percent of the expected light,1997/D6,1,0,0,0,0,0,diff 0.094 err 0.034 n 9,{}
+24,extra_light,20,percent of the expected light,2926/D2,1,0,0,0,0,0,diff 0.195 err 0.011 n 10,{}
+24,extra_light,20,percent of the expected light,2791/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,938/D3,1,0,0,0,0,0,diff 0.093 err 0.025 n 11,{}
+24,extra_light,20,percent of the expected light,1002/D4,1,1,0,0,0,0,diff 0.295 err 0.040 n 8,{}
+24,extra_light,20,percent of the expected light,45/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,1113/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,537/D6,1,0,0,0,0,0,diff 0.144 err 0.014 n 7,{}
+24,extra_light,20,percent of the expected light,2545/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2545/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2437/D6,1,0,0,0,0,0,diff 0.208 err 0.084 n 7,{}
+24,extra_light,20,percent of the expected light,3262/D3,1,0,0,0,0,0,diff 0.186 err 0.010 n 8,{}
+24,extra_light,20,percent of the expected light,696/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2190/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,2325/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2172/D2,1,0,0,0,0,0,diff 0.165 err 0.012 n 9,{}
+24,extra_light,20,percent of the expected light,1107/D6,1,0,0,0,0,0,diff 0.484 err 0.155 n 6,{}
+24,extra_light,20,percent of the expected light,1563/D6,1,0,0,0,0,0,diff 0.141 err 0.042 n 11,{}
+24,extra_light,20,percent of the expected light,3002/D4,1,0,0,0,0,0,diff 0.243 err 0.022 n 8,{}
+24,extra_light,20,percent of the expected light,2392/D2,1,0,0,0,0,0,diff 0.134 err 0.011 n 11,{}
+24,extra_light,20,percent of the expected light,1529/D3,1,0,0,0,0,0,diff 0.147 err 0.012 n 7,{}
+24,extra_light,20,percent of the expected light,2151/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,3202/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,1997/D4,1,0,0,0,0,0,diff 0.152 err 0.011 n 6,{}
+24,extra_light,20,percent of the expected light,2189/D3,1,0,0,0,0,0,diff 0.165 err 0.016 n 10,{}
+24,extra_light,20,percent of the expected light,2634/D6,1,0,0,0,0,0,diff 0.151 err 0.046 n 7,{}
+24,extra_light,20,percent of the expected light,944/D6,1,0,0,0,0,0,diff 0.093 err 0.013 n 8,{}
+24,extra_light,20,percent of the expected light,1726/D6,1,0,0,0,0,0,diff 0.148 err 0.037 n 10,{}
+24,extra_light,20,percent of the expected light,1577/D4,1,1,0,0,0,0,diff 0.344 err 0.028 n 10,{}
+24,extra_light,20,percent of the expected light,2962/D6,1,0,0,0,0,0,diff 0.164 err 0.010 n 7,{}
+24,extra_light,20,percent of the expected light,2393/D3,1,1,1,0,1,0,diff 0.406 err 0.020 n 10,{}
+24,extra_light,20,percent of the expected light,2283/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,661/D2,1,0,0,0,0,0,diff 0.201 err 0.016 n 11,{}
+24,extra_light,20,percent of the expected light,248/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2689/D6,1,0,0,0,0,0,diff 0.141 err 0.140 n 9,{}
+24,extra_light,20,percent of the expected light,554/D4,1,0,0,0,0,0,diff 0.084 err 0.021 n 9,{}
+24,extra_light,20,percent of the expected light,2681/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,1887/D3,1,1,0,0,0,0,diff 0.267 err 0.019 n 12,{}
+24,extra_light,20,percent of the expected light,1276/D3,1,0,0,0,0,0,diff 0.176 err 0.011 n 6,{}
+24,extra_light,20,percent of the expected light,2929/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,1493/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,1715/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,1655/D3,1,0,0,0,0,0,diff 0.158 err 0.014 n 10,{}
+24,extra_light,20,percent of the expected light,2296/D6,1,0,0,0,0,0,diff 0.473 err 0.143 n 9,{}
+24,extra_light,20,percent of the expected light,1261/D3,1,0,0,0,0,0,diff 0.193 err 0.016 n 9,{}
+24,extra_light,20,percent of the expected light,2178/D2,1,0,0,0,0,0,diff 0.163 err 0.013 n 9,{}
+24,extra_light,20,percent of the expected light,1529/D4,1,0,0,0,0,0,diff 0.184 err 0.012 n 10,{}
+24,extra_light,20,percent of the expected light,1297/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,1577/D3,1,0,0,0,0,0,diff 0.247 err 0.057 n 8,{}
+24,extra_light,20,percent of the expected light,1348/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,3257/D2,1,0,0,0,0,0,diff 0.089 err 0.019 n 8,{}
+24,extra_light,20,percent of the expected light,3263/D6,1,0,0,0,0,0,diff 0.312 err 0.068 n 10,{}
+24,extra_light,20,percent of the expected light,2710/D6,1,0,0,0,0,0,diff 0.363 err 0.201 n 9,{}
+24,extra_light,20,percent of the expected light,940/D4,1,0,0,0,0,0,diff 0.163 err 0.052 n 8,{}
+24,extra_light,20,percent of the expected light,1493/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,945/D3,1,1,0,0,0,0,diff 0.276 err 0.030 n 10,{}
+24,extra_light,20,percent of the expected light,2632/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,1343/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,20,percent of the expected light,2393/D4,1,0,0,0,0,0,diff 0.196 err 0.023 n 8,{}
+24,extra_light,20,percent of the expected light,1448/D6,1,0,0,0,0,0,diff 0.427 err 0.186 n 10,{}
+24,extra_light,20,percent of the expected light,1469/D3,1,0,0,0,0,0,diff 0.189 err 0.009 n 9,{}
+24,extra_light,20,percent of the expected light,2962/D3,1,0,0,0,0,0,diff 0.180 err 0.014 n 11,{}
+24,extra_light,20,percent of the expected light,2325/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,20,percent of the expected light,2029/D2,1,0,0,0,0,0,diff 0.166 err 0.007 n 10,{}
+24,extra_light,20,percent of the expected light,2297/D4,1,0,0,0,0,0,diff 0.218 err 0.021 n 12,{}
+24,extra_light,20,percent of the expected light,2949/D3,1,0,0,0,0,0,diff 0.192 err 0.017 n 10,{}
+24,extra_light,20,percent of the expected light,2216/D3,1,0,0,0,0,0,diff 0.224 err 0.014 n 9,{}
+24,extra_light,20,percent of the expected light,1299/D3,1,0,0,0,0,0,diff 0.131 err 0.010 n 8,{}
+24,extra_light,20,percent of the expected light,3254/D4,1,0,0,0,0,0,diff 0.204 err 0.009 n 9,{}
+24,extra_light,20,percent of the expected light,1448/D4,1,1,0,0,0,0,diff 0.379 err 0.026 n 10,{}
+24,extra_light,20,percent of the expected light,2686/D3,1,0,0,0,0,0,diff 0.159 err 0.011 n 9,{}
+24,extra_light,20,percent of the expected light,3263/D3,1,1,0,0,0,0,diff 0.287 err 0.022 n 9,{}
+24,extra_light,20,percent of the expected light,1348/D3,1,0,0,0,0,0,diff 1.717 err 0.457 n 6,{}
+24,extra_light,20,percent of the expected light,1842/D4,1,0,0,0,0,0,diff 0.125 err 0.016 n 7,{}
+24,extra_light,20,percent of the expected light,1620/D2,1,1,0,0,0,0,diff 0.270 err 0.032 n 9,{}
+24,extra_light,20,percent of the expected light,1997/D2,1,0,0,0,0,0,diff 0.155 err 0.020 n 9,{}
+24,extra_light,20,percent of the expected light,109/D4,1,0,0,0,0,0,diff 0.185 err 0.009 n 8,{}
+24,extra_light,20,percent of the expected light,3234/D6,1,0,0,0,0,0,diff 0.016 err 0.114 n 10,{}
+24,extra_light,20,percent of the expected light,2300/D6,1,0,0,0,0,0,diff 0.226 err 0.069 n 10,{}
+24,extra_light,20,percent of the expected light,1981/D4,1,0,0,0,0,0,diff 0.150 err 0.022 n 8,{}
+24,extra_light,20,percent of the expected light,1448/D2,1,0,0,0,0,0,diff 0.209 err 0.023 n 8,{}
+24,extra_light,30,percent of the expected light,2327/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2190/D6,1,1,0,0,0,0,diff 0.273 err 0.015 n 9,{}
+24,extra_light,30,percent of the expected light,2327/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,611/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,2769/D4,1,1,1,0,1,0,diff 0.463 err 0.037 n 8,{}
+24,extra_light,30,percent of the expected light,2710/D2,1,1,0,0,0,0,diff 0.307 err 0.012 n 9,{}
+24,extra_light,30,percent of the expected light,2190/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,1113/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,1297/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,554/D3,1,0,0,0,0,0,diff 0.227 err 0.028 n 8,{}
+24,extra_light,30,percent of the expected light,2145/D2,1,1,0,0,0,0,diff 0.288 err 0.009 n 11,{}
+24,extra_light,30,percent of the expected light,1655/D6,1,0,0,0,0,0,diff 0.219 err 0.021 n 11,{}
+24,extra_light,30,percent of the expected light,877/D3,1,0,0,0,0,0,diff 0.216 err 0.038 n 6,{}
+24,extra_light,30,percent of the expected light,3257/D4,1,0,0,0,0,0,diff 0.215 err 0.017 n 12,{}
+24,extra_light,30,percent of the expected light,2859/D6,1,0,0,0,0,0,diff 0.188 err 0.157 n 11,{}
+24,extra_light,30,percent of the expected light,2974/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,1677/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,2283/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2486/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,945/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,2192/D4,1,0,0,0,0,0,diff 0.230 err 0.014 n 8,{}
+24,extra_light,30,percent of the expected light,2300/D4,1,1,0,0,0,0,diff 0.333 err 0.014 n 11,{}
+24,extra_light,30,percent of the expected light,2095/D2,1,0,0,0,0,0,diff 0.200 err 0.017 n 11,{}
+24,extra_light,30,percent of the expected light,279/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,279/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2437/D4,1,0,0,0,0,0,diff 0.200 err 0.022 n 8,{}
+24,extra_light,30,percent of the expected light,2029/D6,1,0,0,0,0,0,diff 0.182 err 0.089 n 10,{}
+24,extra_light,30,percent of the expected light,2661/D2,1,1,1,0,1,0,diff 0.444 err 0.042 n 12,{}
+24,extra_light,30,percent of the expected light,2177/D2,1,0,0,0,0,0,diff 0.239 err 0.019 n 9,{}
+24,extra_light,30,percent of the expected light,2564/D4,1,1,0,0,0,0,diff 0.279 err 0.034 n 9,{}
+24,extra_light,30,percent of the expected light,2431/D3,1,1,0,0,0,0,diff 0.342 err 0.013 n 8,{}
+24,extra_light,30,percent of the expected light,2431/D2,1,1,0,0,0,0,diff 0.339 err 0.008 n 12,{}
+24,extra_light,30,percent of the expected light,2482/D3,1,1,0,0,0,0,diff 0.263 err 0.026 n 8,{}
+24,extra_light,30,percent of the expected light,1445/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2259/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,944/D2,1,1,0,0,0,0,diff 0.277 err 0.028 n 10,{}
+24,extra_light,30,percent of the expected light,1920/D4,1,1,1,0,1,0,diff 0.411 err 0.042 n 10,{}
+24,extra_light,30,percent of the expected light,1577/D6,1,0,0,0,0,0,diff 0.359 err 0.084 n 7,{}
+24,extra_light,30,percent of the expected light,1677/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,1002/D2,1,1,1,0,1,0,diff 0.422 err 0.030 n 11,{}
+24,extra_light,30,percent of the expected light,2286/D3,1,1,0,0,0,0,diff 0.263 err 0.018 n 9,{}
+24,extra_light,30,percent of the expected light,3202/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2929/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,1624/D6,1,0,0,0,0,0,diff 0.076 err 0.627 n 9,{}
+24,extra_light,30,percent of the expected light,1920/D3,1,1,0,0,0,0,diff 0.385 err 0.036 n 10,{}
+24,extra_light,30,percent of the expected light,2066/D4,1,0,0,0,0,0,diff 0.244 err 0.013 n 10,{}
+24,extra_light,30,percent of the expected light,2172/D3,1,1,0,0,0,0,diff 0.270 err 0.014 n 11,{}
+24,extra_light,30,percent of the expected light,2967/D2,1,0,0,0,0,0,diff 0.240 err 0.019 n 10,{}
+24,extra_light,30,percent of the expected light,3262/D6,1,1,0,0,0,0,diff 0.325 err 0.028 n 8,{}
+24,extra_light,30,percent of the expected light,1276/D6,1,0,0,0,0,0,diff 0.239 err 0.009 n 10,{}
+24,extra_light,30,percent of the expected light,3139/D3,1,1,0,0,0,0,diff 0.268 err 0.020 n 8,{}
+24,extra_light,30,percent of the expected light,1584/D4,1,1,1,0,1,0,diff 0.439 err 0.038 n 11,{}
+24,extra_light,30,percent of the expected light,248/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,922/D3,1,1,0,0,0,0,diff 0.339 err 0.012 n 10,{}
+24,extra_light,30,percent of the expected light,1586/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,1529/D2,1,1,0,0,0,0,diff 0.296 err 0.010 n 10,{}
+24,extra_light,30,percent of the expected light,1586/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,661/D6,1,0,0,0,0,0,diff 0.233 err 0.037 n 11,{}
+24,extra_light,30,percent of the expected light,2502/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,743/D2,1,1,0,0,0,0,diff 0.280 err 0.009 n 11,{}
+24,extra_light,30,percent of the expected light,2974/D4,1,1,0,0,0,0,diff 0.262 err 0.018 n 6,{}
+24,extra_light,30,percent of the expected light,2574/D2,1,1,0,0,0,0,diff 0.258 err 0.018 n 8,{}
+24,extra_light,30,percent of the expected light,1871/D6,1,0,0,0,0,0,diff 0.616 err 0.125 n 9,{}
+24,extra_light,30,percent of the expected light,1727/D3,1,1,0,0,0,0,diff 0.285 err 0.023 n 6,{}
+24,extra_light,30,percent of the expected light,1299/D4,1,0,0,0,0,0,diff 0.239 err 0.063 n 10,{}
+24,extra_light,30,percent of the expected light,2297/D3,1,1,0,0,0,0,diff 0.350 err 0.017 n 10,{}
+24,extra_light,30,percent of the expected light,1726/D3,1,1,0,0,0,0,diff 0.275 err 0.016 n 9,{}
+24,extra_light,30,percent of the expected light,1107/D3,1,0,0,0,0,0,diff 0.312 err 0.052 n 6,{}
+24,extra_light,30,percent of the expected light,2486/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,1254/D6,1,0,0,0,0,0,diff 0.281 err 0.055 n 9,{}
+24,extra_light,30,percent of the expected light,3234/D3,1,1,0,0,0,0,diff 0.300 err 0.015 n 10,{}
+24,extra_light,30,percent of the expected light,2632/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,45/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2769/D3,1,1,1,0,1,0,diff 0.521 err 0.032 n 11,{}
+24,extra_light,30,percent of the expected light,3017/D6,1,0,0,0,0,0,diff 0.298 err 0.102 n 9,{}
+24,extra_light,30,percent of the expected light,1842/D3,1,1,0,0,0,0,diff 0.290 err 0.020 n 11,{}
+24,extra_light,30,percent of the expected light,743/D4,1,1,0,0,0,0,diff 0.284 err 0.012 n 9,{}
+24,extra_light,30,percent of the expected light,3263/D4,1,1,0,0,0,0,diff 0.381 err 0.022 n 9,{}
+24,extra_light,30,percent of the expected light,3139/D2,1,1,0,0,0,0,diff 0.341 err 0.015 n 10,{}
+24,extra_light,30,percent of the expected light,1920/D2,1,1,0,0,0,0,diff 0.375 err 0.038 n 11,{}
+24,extra_light,30,percent of the expected light,2486/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,1445/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,554/D6,1,0,0,0,0,0,diff 0.156 err 0.133 n 10,{}
+24,extra_light,30,percent of the expected light,869/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,1297/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2296/D2,1,1,0,0,0,0,diff 0.264 err 0.021 n 9,{}
+24,extra_light,30,percent of the expected light,1684/D3,1,1,0,0,0,0,diff 0.299 err 0.026 n 6,{}
+24,extra_light,30,percent of the expected light,877/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,248/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2681/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2145/D3,1,1,0,0,0,0,diff 0.300 err 0.012 n 11,{}
+24,extra_light,30,percent of the expected light,2661/D3,1,1,1,0,1,0,diff 0.465 err 0.038 n 7,{}
+24,extra_light,30,percent of the expected light,2929/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,1276/D4,1,1,0,0,0,0,diff 0.269 err 0.007 n 10,{}
+24,extra_light,30,percent of the expected light,3257/D3,1,0,0,0,0,0,diff 0.230 err 0.016 n 10,{}
+24,extra_light,30,percent of the expected light,3254/D2,1,1,0,0,0,0,diff 0.266 err 0.013 n 9,{}
+24,extra_light,30,percent of the expected light,1741/D2,1,1,0,0,0,0,diff 0.344 err 0.027 n 8,{}
+24,extra_light,30,percent of the expected light,2564/D2,1,1,0,0,0,0,diff 0.286 err 0.017 n 11,{}
+24,extra_light,30,percent of the expected light,2661/D4,1,1,1,0,1,0,diff 0.404 err 0.051 n 7,{}
+24,extra_light,30,percent of the expected light,924/D4,1,1,0,0,0,0,diff 0.266 err 0.017 n 10,{}
+24,extra_light,30,percent of the expected light,2372/D4,1,1,1,0,1,0,diff 0.506 err 0.031 n 6,{}
+24,extra_light,30,percent of the expected light,2962/D4,1,1,0,0,0,0,diff 0.254 err 0.010 n 10,{}
+24,extra_light,30,percent of the expected light,1469/D4,1,1,0,0,0,0,diff 0.309 err 0.015 n 7,{}
+24,extra_light,30,percent of the expected light,1002/D3,1,1,1,0,1,0,diff 0.417 err 0.045 n 10,{}
+24,extra_light,30,percent of the expected light,2926/D6,1,0,0,0,0,0,diff 0.279 err 0.049 n 11,{}
+24,extra_light,30,percent of the expected light,696/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,3255/D4,1,1,0,0,0,0,diff 0.259 err 0.009 n 10,{}
+24,extra_light,30,percent of the expected light,1620/D4,1,1,1,0,1,0,diff 0.471 err 0.042 n 10,{}
+24,extra_light,30,percent of the expected light,3017/D3,1,0,0,0,0,0,diff 0.245 err 0.011 n 10,{}
+24,extra_light,30,percent of the expected light,3027/D6,1,0,0,0,0,0,diff 0.149 err 0.068 n 12,{}
+24,extra_light,30,percent of the expected light,1563/D4,1,1,0,0,0,0,diff 0.296 err 0.014 n 9,{}
+24,extra_light,30,percent of the expected light,944/D3,1,1,0,0,0,0,diff 0.271 err 0.019 n 9,{}
+24,extra_light,30,percent of the expected light,1584/D3,1,1,1,0,1,0,diff 0.451 err 0.066 n 9,{}
+24,extra_light,30,percent of the expected light,2440/D3,1,1,0,0,0,0,diff 0.302 err 0.016 n 10,{}
+24,extra_light,30,percent of the expected light,2259/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2393/D6,1,0,0,0,0,0,diff 0.231 err 0.011 n 10,{}
+24,extra_light,30,percent of the expected light,1830/D4,1,1,0,0,0,0,diff 0.300 err 0.028 n 6,{}
+24,extra_light,30,percent of the expected light,877/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,2300/D3,1,1,0,0,0,0,diff 0.369 err 0.012 n 8,{}
+24,extra_light,30,percent of the expected light,2859/D2,1,1,1,0,1,0,diff 0.484 err 0.023 n 12,{}
+24,extra_light,30,percent of the expected light,3254/D3,1,1,0,0,0,0,diff 0.295 err 0.012 n 7,{}
+24,extra_light,30,percent of the expected light,554/D2,1,1,0,0,0,0,diff 0.259 err 0.026 n 8,{}
+24,extra_light,30,percent of the expected light,3255/D2,1,1,0,0,0,0,diff 0.259 err 0.009 n 10,{}
+24,extra_light,30,percent of the expected light,1806/D3,1,1,1,0,1,0,diff 0.438 err 0.027 n 10,{}
+24,extra_light,30,percent of the expected light,537/D3,1,1,0,0,0,0,diff 0.302 err 0.023 n 10,{}
+24,extra_light,30,percent of the expected light,1887/D2,1,1,0,0,0,0,diff 0.345 err 0.013 n 10,{}
+24,extra_light,30,percent of the expected light,1469/D6,1,1,0,0,0,0,diff 0.361 err 0.032 n 10,{}
+24,extra_light,30,percent of the expected light,3017/D4,1,0,0,0,0,0,diff 0.246 err 0.027 n 7,{}
+24,extra_light,30,percent of the expected light,1471/D6,1,0,0,0,0,0,diff 0.333 err 0.068 n 9,{}
+24,extra_light,30,percent of the expected light,1107/D4,1,0,0,0,0,0,diff 0.343 err 0.069 n 6,{}
+24,extra_light,30,percent of the expected light,3172/D4,1,0,0,0,0,0,diff 0.226 err 0.022 n 9,{}
+24,extra_light,30,percent of the expected light,2177/D4,1,1,0,0,0,0,diff 0.259 err 0.022 n 12,{}
+24,extra_light,30,percent of the expected light,3347/D4,1,1,1,0,1,0,diff 0.448 err 0.025 n 8,{}
+24,extra_light,30,percent of the expected light,279/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,3002/D2,1,1,0,0,0,0,diff 0.301 err 0.021 n 10,{}
+24,extra_light,30,percent of the expected light,2432/D4,1,1,0,0,0,0,diff 0.384 err 0.038 n 9,{}
+24,extra_light,30,percent of the expected light,2113/D2,1,1,0,0,0,0,diff 0.375 err 0.017 n 12,{}
+24,extra_light,30,percent of the expected light,1741/D6,1,0,0,0,0,0,diff 0.328 err 0.127 n 9,{}
+24,extra_light,30,percent of the expected light,819/D6,1,0,0,0,0,0,diff 0.234 err 0.097 n 11,{}
+24,extra_light,30,percent of the expected light,3172/D6,1,0,0,0,0,0,diff 0.294 err 0.086 n 9,{}
+24,extra_light,30,percent of the expected light,2327/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,922/D2,1,1,0,0,0,0,diff 0.313 err 0.023 n 10,{}
+24,extra_light,30,percent of the expected light,2189/D4,1,1,0,0,0,0,diff 0.253 err 0.010 n 9,{}
+24,extra_light,30,percent of the expected light,1276/D2,1,1,0,0,0,0,diff 0.285 err 0.025 n 9,{}
+24,extra_light,30,percent of the expected light,924/D6,1,0,0,0,0,0,diff 0.257 err 0.300 n 12,{}
+24,extra_light,30,percent of the expected light,696/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,1981/D6,1,0,0,0,0,0,diff 0.299 err 0.130 n 10,{}
+24,extra_light,30,percent of the expected light,2283/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2929/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,1997/D3,1,1,0,0,0,0,diff 0.276 err 0.020 n 10,{}
+24,extra_light,30,percent of the expected light,2432/D3,1,1,1,0,1,0,diff 0.446 err 0.032 n 10,{}
+24,extra_light,30,percent of the expected light,537/D2,1,1,0,0,0,0,diff 0.299 err 0.011 n 9,{}
+24,extra_light,30,percent of the expected light,1254/D3,1,1,0,0,0,0,diff 0.311 err 0.020 n 9,{}
+24,extra_light,30,percent of the expected light,2710/D3,1,1,0,0,0,0,diff 0.366 err 0.017 n 9,{}
+24,extra_light,30,percent of the expected light,279/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2325/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,3257/D6,1,0,0,0,0,0,diff 0.065 err 0.079 n 9,{}
+24,extra_light,30,percent of the expected light,661/D4,1,1,0,0,0,0,diff 0.269 err 0.021 n 7,{}
+24,extra_light,30,percent of the expected light,2392/D4,1,0,0,0,0,0,diff 0.227 err 0.019 n 8,{}
+24,extra_light,30,percent of the expected light,2095/D3,1,0,0,0,0,0,diff 0.222 err 0.018 n 10,{}
+24,extra_light,30,percent of the expected light,2482/D2,1,1,0,0,0,0,diff 0.251 err 0.008 n 9,{}
+24,extra_light,30,percent of the expected light,2216/D6,1,0,0,0,0,0,diff 0.456 err 0.160 n 12,{}
+24,extra_light,30,percent of the expected light,1448/D3,1,1,0,0,0,0,diff 0.348 err 0.030 n 8,{}
+24,extra_light,30,percent of the expected light,2151/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,924/D3,1,1,0,0,0,0,diff 0.255 err 0.032 n 9,{}
+24,extra_light,30,percent of the expected light,1343/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,2216/D4,1,1,0,0,0,0,diff 0.354 err 0.024 n 7,{}
+24,extra_light,30,percent of the expected light,2260/D4,1,0,0,0,0,0,diff 0.241 err 0.027 n 9,{}
+24,extra_light,30,percent of the expected light,3181/D6,1,0,0,0,0,0,diff 0.311 err 0.110 n 11,{}
+24,extra_light,30,percent of the expected light,1584/D6,1,1,1,0,1,0,diff 0.473 err 0.065 n 10,{}
+24,extra_light,30,percent of the expected light,1445/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,1715/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2574/D3,1,1,0,0,0,0,diff 0.257 err 0.011 n 8,{}
+24,extra_light,30,percent of the expected light,1741/D3,1,1,0,0,0,0,diff 0.330 err 0.028 n 8,{}
+24,extra_light,30,percent of the expected light,2327/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,3172/D2,1,1,0,0,0,0,diff 0.278 err 0.014 n 11,{}
+24,extra_light,30,percent of the expected light,610/D3,1,1,1,0,1,0,diff 0.812 err 0.117 n 10,{}
+24,extra_light,30,percent of the expected light,1655/D4,1,0,0,0,0,0,diff 0.225 err 0.019 n 9,{}
+24,extra_light,30,percent of the expected light,1842/D2,1,0,0,0,0,0,diff 0.232 err 0.012 n 12,{}
+24,extra_light,30,percent of the expected light,2372/D3,1,1,1,0,1,0,diff 0.580 err 0.073 n 9,{}
+24,extra_light,30,percent of the expected light,2601/D2,1,1,0,0,0,0,diff 0.297 err 0.033 n 8,{}
+24,extra_light,30,percent of the expected light,938/D6,1,0,0,0,0,0,diff -0.117 err 0.128 n 11,{}
+24,extra_light,30,percent of the expected light,2095/D6,1,0,0,0,0,0,diff -0.014 err 0.220 n 9,{}
+24,extra_light,30,percent of the expected light,869/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,3347/D2,1,1,0,0,0,0,diff 0.378 err 0.015 n 10,{}
+24,extra_light,30,percent of the expected light,2192/D3,1,1,0,0,0,0,diff 0.259 err 0.017 n 9,{}
+24,extra_light,30,percent of the expected light,1624/D3,1,0,0,0,0,0,diff 0.133 err 0.013 n 8,{}
+24,extra_light,30,percent of the expected light,1261/D2,1,1,0,0,0,0,diff 0.313 err 0.018 n 9,{}
+24,extra_light,30,percent of the expected light,940/D3,1,0,0,0,0,0,diff 0.216 err 0.018 n 10,{}
+24,extra_light,30,percent of the expected light,945/D6,1,1,0,0,0,0,diff 0.276 err 0.042 n 10,{}
+24,extra_light,30,percent of the expected light,537/D4,1,0,0,0,0,0,diff 0.234 err 0.015 n 7,{}
+24,extra_light,30,percent of the expected light,1806/D4,1,1,0,0,0,0,diff 0.381 err 0.020 n 6,{}
+24,extra_light,30,percent of the expected light,2601/D3,1,0,0,0,0,0,diff 0.257 err 0.048 n 7,{}
+24,extra_light,30,percent of the expected light,2574/D4,1,1,0,0,0,0,diff 0.285 err 0.020 n 8,{}
+24,extra_light,30,percent of the expected light,1493/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,2686/D2,1,1,0,0,0,0,diff 0.261 err 0.013 n 12,{}
+24,extra_light,30,percent of the expected light,1482/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,922/D4,1,1,0,0,0,0,diff 0.389 err 0.018 n 8,{}
+24,extra_light,30,percent of the expected light,1628/D4,1,1,1,0,1,0,diff 0.405 err 0.018 n 11,{}
+24,extra_light,30,percent of the expected light,3262/D4,1,1,0,0,0,0,diff 0.303 err 0.008 n 12,{}
+24,extra_light,30,percent of the expected light,2372/D6,1,0,0,0,0,0,diff 0.648 err 0.266 n 8,{}
+24,extra_light,30,percent of the expected light,1920/D6,1,0,0,0,0,0,diff 0.343 err 0.202 n 8,{}
+24,extra_light,30,percent of the expected light,819/D3,1,1,0,0,0,0,diff 0.313 err 0.017 n 7,{}
+24,extra_light,30,percent of the expected light,1726/D2,1,1,0,0,0,0,diff 0.291 err 0.008 n 11,{}
+24,extra_light,30,percent of the expected light,922/D6,1,0,0,0,0,0,diff 0.778 err 0.270 n 7,{}
+24,extra_light,30,percent of the expected light,1563/D2,1,1,0,0,0,0,diff 0.310 err 0.008 n 10,{}
+24,extra_light,30,percent of the expected light,2296/D4,1,0,0,0,0,0,diff 0.245 err 0.047 n 7,{}
+24,extra_light,30,percent of the expected light,3262/D2,1,1,0,0,0,0,diff 0.257 err 0.013 n 6,{}
+24,extra_light,30,percent of the expected light,944/D4,1,1,0,0,0,0,diff 0.270 err 0.014 n 10,{}
+24,extra_light,30,percent of the expected light,2392/D6,1,0,0,0,0,0,diff 0.223 err 0.042 n 12,{}
+24,extra_light,30,percent of the expected light,2967/D4,1,0,0,0,0,0,diff 0.219 err 0.028 n 9,{}
+24,extra_light,30,percent of the expected light,1586/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,1715/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,1348/D4,1,0,0,0,0,0,diff 2.535 err 0.931 n 12,{}
+24,extra_light,30,percent of the expected light,2286/D2,1,1,0,0,0,0,diff 0.289 err 0.014 n 11,{}
+24,extra_light,30,percent of the expected light,1343/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,2545/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2564/D3,1,1,0,0,0,0,diff 0.287 err 0.029 n 10,{}
+24,extra_light,30,percent of the expected light,2967/D3,1,0,0,0,0,0,diff 0.227 err 0.022 n 12,{}
+24,extra_light,30,percent of the expected light,1997/D6,1,0,0,0,0,0,diff 0.159 err 0.033 n 9,{}
+24,extra_light,30,percent of the expected light,2926/D2,1,1,0,0,0,0,diff 0.299 err 0.011 n 10,{}
+24,extra_light,30,percent of the expected light,2791/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,938/D3,1,0,0,0,0,0,diff 0.195 err 0.027 n 11,{}
+24,extra_light,30,percent of the expected light,1002/D4,1,1,0,0,0,0,diff 0.395 err 0.040 n 8,{}
+24,extra_light,30,percent of the expected light,45/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,1113/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,537/D6,1,0,0,0,0,0,diff 0.229 err 0.013 n 7,{}
+24,extra_light,30,percent of the expected light,2545/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2545/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2437/D6,1,0,0,0,0,0,diff 0.308 err 0.084 n 7,{}
+24,extra_light,30,percent of the expected light,3262/D3,1,1,0,0,0,0,diff 0.292 err 0.010 n 8,{}
+24,extra_light,30,percent of the expected light,696/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2190/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,2325/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2172/D2,1,1,0,0,0,0,diff 0.268 err 0.012 n 9,{}
+24,extra_light,30,percent of the expected light,1107/D6,1,0,0,0,0,0,diff 0.583 err 0.155 n 6,{}
+24,extra_light,30,percent of the expected light,1563/D6,1,0,0,0,0,0,diff 0.237 err 0.042 n 11,{}
+24,extra_light,30,percent of the expected light,3002/D4,1,1,0,0,0,0,diff 0.342 err 0.023 n 8,{}
+24,extra_light,30,percent of the expected light,2392/D2,1,0,0,0,0,0,diff 0.238 err 0.012 n 11,{}
+24,extra_light,30,percent of the expected light,1529/D3,1,0,0,0,0,0,diff 0.248 err 0.012 n 7,{}
+24,extra_light,30,percent of the expected light,2151/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,3202/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,1997/D4,1,1,0,0,0,0,diff 0.252 err 0.012 n 6,{}
+24,extra_light,30,percent of the expected light,2189/D3,1,1,0,0,0,0,diff 0.262 err 0.016 n 10,{}
+24,extra_light,30,percent of the expected light,2634/D6,1,0,0,0,0,0,diff 0.256 err 0.046 n 7,{}
+24,extra_light,30,percent of the expected light,944/D6,1,0,0,0,0,0,diff 0.179 err 0.032 n 8,{}
+24,extra_light,30,percent of the expected light,1726/D6,1,1,0,0,0,0,diff 0.261 err 0.039 n 10,{}
+24,extra_light,30,percent of the expected light,1577/D4,1,1,1,0,1,0,diff 0.445 err 0.028 n 10,{}
+24,extra_light,30,percent of the expected light,2962/D6,1,1,0,0,0,0,diff 0.258 err 0.013 n 7,{}
+24,extra_light,30,percent of the expected light,2393/D3,1,1,1,0,1,0,diff 0.507 err 0.021 n 10,{}
+24,extra_light,30,percent of the expected light,2283/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,661/D2,1,1,0,0,0,0,diff 0.308 err 0.016 n 11,{}
+24,extra_light,30,percent of the expected light,248/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2689/D6,1,0,0,0,0,0,diff 0.241 err 0.140 n 9,{}
+24,extra_light,30,percent of the expected light,554/D4,1,0,0,0,0,0,diff 0.177 err 0.024 n 9,{}
+24,extra_light,30,percent of the expected light,2681/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,1887/D3,1,1,0,0,0,0,diff 0.369 err 0.019 n 12,{}
+24,extra_light,30,percent of the expected light,1276/D3,1,1,0,0,0,0,diff 0.281 err 0.010 n 6,{}
+24,extra_light,30,percent of the expected light,2929/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,1493/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,1715/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,1655/D3,1,1,0,0,0,0,diff 0.260 err 0.015 n 10,{}
+24,extra_light,30,percent of the expected light,2296/D6,1,0,0,0,0,0,diff 0.574 err 0.143 n 9,{}
+24,extra_light,30,percent of the expected light,1261/D3,1,1,0,0,0,0,diff 0.292 err 0.016 n 9,{}
+24,extra_light,30,percent of the expected light,2178/D2,1,1,0,0,0,0,diff 0.266 err 0.013 n 9,{}
+24,extra_light,30,percent of the expected light,1529/D4,1,1,0,0,0,0,diff 0.282 err 0.012 n 10,{}
+24,extra_light,30,percent of the expected light,1297/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,1577/D3,1,1,0,0,0,0,diff 0.347 err 0.057 n 8,{}
+24,extra_light,30,percent of the expected light,1348/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,3257/D2,1,0,0,0,0,0,diff 0.187 err 0.021 n 8,{}
+24,extra_light,30,percent of the expected light,3263/D6,1,0,0,0,0,0,diff 0.413 err 0.071 n 10,{}
+24,extra_light,30,percent of the expected light,2710/D6,1,0,0,0,0,0,diff 0.463 err 0.201 n 9,{}
+24,extra_light,30,percent of the expected light,940/D4,1,0,0,0,0,0,diff 0.265 err 0.053 n 8,{}
+24,extra_light,30,percent of the expected light,1493/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,945/D3,1,1,0,0,0,0,diff 0.381 err 0.031 n 10,{}
+24,extra_light,30,percent of the expected light,2632/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,1343/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,30,percent of the expected light,2393/D4,1,1,0,0,0,0,diff 0.300 err 0.027 n 8,{}
+24,extra_light,30,percent of the expected light,1448/D6,1,0,0,0,0,0,diff 0.526 err 0.186 n 10,{}
+24,extra_light,30,percent of the expected light,1469/D3,1,1,0,0,0,0,diff 0.296 err 0.009 n 9,{}
+24,extra_light,30,percent of the expected light,2962/D3,1,1,0,0,0,0,diff 0.287 err 0.016 n 11,{}
+24,extra_light,30,percent of the expected light,2325/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,30,percent of the expected light,2029/D2,1,1,0,0,0,0,diff 0.271 err 0.008 n 10,{}
+24,extra_light,30,percent of the expected light,2297/D4,1,1,0,0,0,0,diff 0.315 err 0.023 n 12,{}
+24,extra_light,30,percent of the expected light,2949/D3,1,1,0,0,0,0,diff 0.303 err 0.018 n 10,{}
+24,extra_light,30,percent of the expected light,2216/D3,1,1,0,0,0,0,diff 0.324 err 0.014 n 9,{}
+24,extra_light,30,percent of the expected light,1299/D3,1,0,0,0,0,0,diff 0.228 err 0.010 n 8,{}
+24,extra_light,30,percent of the expected light,3254/D4,1,1,0,0,0,0,diff 0.312 err 0.009 n 9,{}
+24,extra_light,30,percent of the expected light,1448/D4,1,1,1,0,1,0,diff 0.479 err 0.025 n 10,{}
+24,extra_light,30,percent of the expected light,2686/D3,1,1,0,0,0,0,diff 0.263 err 0.012 n 9,{}
+24,extra_light,30,percent of the expected light,3263/D3,1,1,0,0,0,0,diff 0.392 err 0.022 n 9,{}
+24,extra_light,30,percent of the expected light,1348/D3,1,0,0,0,0,0,diff 1.817 err 0.457 n 6,{}
+24,extra_light,30,percent of the expected light,1842/D4,1,0,0,0,0,0,diff 0.225 err 0.018 n 7,{}
+24,extra_light,30,percent of the expected light,1620/D2,1,1,0,0,0,0,diff 0.370 err 0.031 n 9,{}
+24,extra_light,30,percent of the expected light,1997/D2,1,1,0,0,0,0,diff 0.258 err 0.021 n 9,{}
+24,extra_light,30,percent of the expected light,109/D4,1,1,0,0,0,0,diff 0.287 err 0.011 n 8,{}
+24,extra_light,30,percent of the expected light,3234/D6,1,0,0,0,0,0,diff 0.117 err 0.114 n 10,{}
+24,extra_light,30,percent of the expected light,2300/D6,1,0,0,0,0,0,diff 0.324 err 0.071 n 10,{}
+24,extra_light,30,percent of the expected light,1981/D4,1,0,0,0,0,0,diff 0.246 err 0.026 n 8,{}
+24,extra_light,30,percent of the expected light,1448/D2,1,1,0,0,0,0,diff 0.314 err 0.022 n 8,{}
+24,extra_light,50,percent of the expected light,2327/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2190/D6,1,1,1,0,1,0,diff 0.491 err 0.018 n 9,{}
+24,extra_light,50,percent of the expected light,2327/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,611/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,2769/D4,1,1,1,0,1,0,diff 0.663 err 0.037 n 8,{}
+24,extra_light,50,percent of the expected light,2710/D2,1,1,1,0,1,0,diff 0.507 err 0.013 n 9,{}
+24,extra_light,50,percent of the expected light,2190/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,1113/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,1297/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,554/D3,1,1,1,0,1,0,diff 0.435 err 0.027 n 8,{}
+24,extra_light,50,percent of the expected light,2145/D2,1,1,1,0,1,0,diff 0.488 err 0.008 n 11,{}
+24,extra_light,50,percent of the expected light,1655/D6,1,1,1,0,1,0,diff 0.449 err 0.024 n 11,{}
+24,extra_light,50,percent of the expected light,877/D3,1,1,1,0,1,0,diff 0.418 err 0.037 n 6,{}
+24,extra_light,50,percent of the expected light,3257/D4,1,1,1,0,1,0,diff 0.426 err 0.016 n 12,{}
+24,extra_light,50,percent of the expected light,2859/D6,1,0,0,0,0,0,diff 0.388 err 0.157 n 11,{}
+24,extra_light,50,percent of the expected light,2974/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,1677/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,2283/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2486/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,945/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,2192/D4,1,1,1,0,1,0,diff 0.434 err 0.014 n 8,{}
+24,extra_light,50,percent of the expected light,2300/D4,1,1,1,0,1,0,diff 0.538 err 0.012 n 11,{}
+24,extra_light,50,percent of the expected light,2095/D2,1,1,1,0,1,0,diff 0.403 err 0.018 n 11,{}
+24,extra_light,50,percent of the expected light,279/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,279/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2437/D4,1,1,0,0,0,0,diff 0.402 err 0.021 n 8,{}
+24,extra_light,50,percent of the expected light,2029/D6,1,0,0,0,0,0,diff 0.382 err 0.090 n 10,{}
+24,extra_light,50,percent of the expected light,2661/D2,1,1,1,0,1,0,diff 0.645 err 0.042 n 12,{}
+24,extra_light,50,percent of the expected light,2177/D2,1,1,1,0,1,0,diff 0.439 err 0.019 n 9,{}
+24,extra_light,50,percent of the expected light,2564/D4,1,1,1,0,1,0,diff 0.491 err 0.033 n 9,{}
+24,extra_light,50,percent of the expected light,2431/D3,1,1,1,0,1,0,diff 0.542 err 0.012 n 8,{}
+24,extra_light,50,percent of the expected light,2431/D2,1,1,1,0,1,0,diff 0.539 err 0.009 n 12,{}
+24,extra_light,50,percent of the expected light,2482/D3,1,1,1,0,1,0,diff 0.468 err 0.026 n 8,{}
+24,extra_light,50,percent of the expected light,1445/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2259/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,944/D2,1,1,1,0,1,0,diff 0.477 err 0.027 n 10,{}
+24,extra_light,50,percent of the expected light,1920/D4,1,1,1,0,1,0,diff 0.612 err 0.038 n 10,{}
+24,extra_light,50,percent of the expected light,1577/D6,1,1,1,0,1,0,diff 0.603 err 0.083 n 7,{}
+24,extra_light,50,percent of the expected light,1677/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,1002/D2,1,1,1,0,1,0,diff 0.622 err 0.030 n 11,{}
+24,extra_light,50,percent of the expected light,2286/D3,1,1,1,0,1,0,diff 0.473 err 0.019 n 9,{}
+24,extra_light,50,percent of the expected light,3202/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2929/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,1624/D6,1,0,0,0,0,0,diff 0.276 err 0.627 n 9,{}
+24,extra_light,50,percent of the expected light,1920/D3,1,1,1,0,1,0,diff 0.588 err 0.035 n 10,{}
+24,extra_light,50,percent of the expected light,2066/D4,1,1,1,0,1,0,diff 0.473 err 0.012 n 10,{}
+24,extra_light,50,percent of the expected light,2172/D3,1,1,1,0,1,0,diff 0.476 err 0.015 n 11,{}
+24,extra_light,50,percent of the expected light,2967/D2,1,1,1,0,1,0,diff 0.440 err 0.018 n 10,{}
+24,extra_light,50,percent of the expected light,3262/D6,1,1,1,0,1,0,diff 0.525 err 0.028 n 8,{}
+24,extra_light,50,percent of the expected light,1276/D6,1,1,1,0,1,0,diff 0.444 err 0.012 n 10,{}
+24,extra_light,50,percent of the expected light,3139/D3,1,1,1,0,1,0,diff 0.473 err 0.020 n 8,{}
+24,extra_light,50,percent of the expected light,1584/D4,1,1,1,0,1,0,diff 0.640 err 0.038 n 11,{}
+24,extra_light,50,percent of the expected light,248/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,922/D3,1,1,1,0,1,0,diff 0.541 err 0.012 n 10,{}
+24,extra_light,50,percent of the expected light,1586/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,1529/D2,1,1,1,0,1,0,diff 0.495 err 0.009 n 10,{}
+24,extra_light,50,percent of the expected light,1586/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,661/D6,1,1,1,0,1,0,diff 0.443 err 0.036 n 11,{}
+24,extra_light,50,percent of the expected light,2502/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,743/D2,1,1,1,0,1,0,diff 0.479 err 0.008 n 11,{}
+24,extra_light,50,percent of the expected light,2974/D4,1,1,1,0,1,0,diff 0.464 err 0.017 n 6,{}
+24,extra_light,50,percent of the expected light,2574/D2,1,1,1,0,1,0,diff 0.466 err 0.016 n 8,{}
+24,extra_light,50,percent of the expected light,1871/D6,1,1,1,0,1,0,diff 0.816 err 0.125 n 9,{}
+24,extra_light,50,percent of the expected light,1727/D3,1,1,1,0,1,0,diff 0.485 err 0.028 n 6,{}
+24,extra_light,50,percent of the expected light,1299/D4,1,1,1,0,1,0,diff 0.453 err 0.064 n 10,{}
+24,extra_light,50,percent of the expected light,2297/D3,1,1,1,0,1,0,diff 0.551 err 0.017 n 10,{}
+24,extra_light,50,percent of the expected light,1726/D3,1,1,1,0,1,0,diff 0.475 err 0.015 n 9,{}
+24,extra_light,50,percent of the expected light,1107/D3,1,1,1,0,1,0,diff 0.512 err 0.051 n 6,{}
+24,extra_light,50,percent of the expected light,2486/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,1254/D6,1,1,1,0,1,0,diff 0.507 err 0.055 n 9,{}
+24,extra_light,50,percent of the expected light,3234/D3,1,1,1,0,1,0,diff 0.500 err 0.014 n 10,{}
+24,extra_light,50,percent of the expected light,2632/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,45/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2769/D3,1,1,1,0,1,0,diff 0.722 err 0.032 n 11,{}
+24,extra_light,50,percent of the expected light,3017/D6,1,0,0,0,0,0,diff 0.498 err 0.102 n 9,{}
+24,extra_light,50,percent of the expected light,1842/D3,1,1,1,0,1,0,diff 0.489 err 0.020 n 11,{}
+24,extra_light,50,percent of the expected light,743/D4,1,1,1,0,1,0,diff 0.484 err 0.011 n 9,{}
+24,extra_light,50,percent of the expected light,3263/D4,1,1,1,0,1,0,diff 0.582 err 0.022 n 9,{}
+24,extra_light,50,percent of the expected light,3139/D2,1,1,1,0,1,0,diff 0.541 err 0.015 n 10,{}
+24,extra_light,50,percent of the expected light,1920/D2,1,1,1,0,1,0,diff 0.576 err 0.038 n 11,{}
+24,extra_light,50,percent of the expected light,2486/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,1445/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,554/D6,1,0,0,0,0,0,diff 0.356 err 0.133 n 10,{}
+24,extra_light,50,percent of the expected light,869/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,1297/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2296/D2,1,1,1,0,1,0,diff 0.464 err 0.021 n 9,{}
+24,extra_light,50,percent of the expected light,1684/D3,1,1,1,0,1,0,diff 0.499 err 0.025 n 6,{}
+24,extra_light,50,percent of the expected light,877/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,248/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2681/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2145/D3,1,1,1,0,1,0,diff 0.504 err 0.011 n 11,{}
+24,extra_light,50,percent of the expected light,2661/D3,1,1,1,0,1,0,diff 0.666 err 0.036 n 7,{}
+24,extra_light,50,percent of the expected light,2929/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,1276/D4,1,1,1,0,1,0,diff 0.476 err 0.008 n 10,{}
+24,extra_light,50,percent of the expected light,3257/D3,1,1,1,0,1,0,diff 0.438 err 0.015 n 10,{}
+24,extra_light,50,percent of the expected light,3254/D2,1,1,1,0,1,0,diff 0.466 err 0.012 n 9,{}
+24,extra_light,50,percent of the expected light,1741/D2,1,1,1,0,1,0,diff 0.545 err 0.027 n 8,{}
+24,extra_light,50,percent of the expected light,2564/D2,1,1,1,0,1,0,diff 0.489 err 0.016 n 11,{}
+24,extra_light,50,percent of the expected light,2661/D4,1,1,1,0,1,0,diff 0.591 err 0.051 n 7,{}
+24,extra_light,50,percent of the expected light,924/D4,1,1,1,0,1,0,diff 0.477 err 0.017 n 10,{}
+24,extra_light,50,percent of the expected light,2372/D4,1,1,1,0,1,0,diff 0.707 err 0.031 n 6,{}
+24,extra_light,50,percent of the expected light,2962/D4,1,1,1,0,1,0,diff 0.464 err 0.009 n 10,{}
+24,extra_light,50,percent of the expected light,1469/D4,1,1,1,0,1,0,diff 0.514 err 0.015 n 7,{}
+24,extra_light,50,percent of the expected light,1002/D3,1,1,1,0,1,0,diff 0.617 err 0.043 n 10,{}
+24,extra_light,50,percent of the expected light,2926/D6,1,1,1,0,1,0,diff 0.509 err 0.050 n 11,{}
+24,extra_light,50,percent of the expected light,696/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,3255/D4,1,1,1,0,1,0,diff 0.461 err 0.009 n 10,{}
+24,extra_light,50,percent of the expected light,1620/D4,1,1,1,0,1,0,diff 0.673 err 0.042 n 10,{}
+24,extra_light,50,percent of the expected light,3017/D3,1,1,1,0,1,0,diff 0.444 err 0.010 n 10,{}
+24,extra_light,50,percent of the expected light,3027/D6,1,0,0,0,0,0,diff 0.349 err 0.068 n 12,{}
+24,extra_light,50,percent of the expected light,1563/D4,1,1,1,0,1,0,diff 0.503 err 0.013 n 9,{}
+24,extra_light,50,percent of the expected light,944/D3,1,1,1,0,1,0,diff 0.471 err 0.021 n 9,{}
+24,extra_light,50,percent of the expected light,1584/D3,1,1,1,0,1,0,diff 0.652 err 0.066 n 9,{}
+24,extra_light,50,percent of the expected light,2440/D3,1,1,1,0,1,0,diff 0.505 err 0.016 n 10,{}
+24,extra_light,50,percent of the expected light,2259/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2393/D6,1,1,1,0,1,0,diff 0.435 err 0.014 n 10,{}
+24,extra_light,50,percent of the expected light,1830/D4,1,1,1,0,1,0,diff 0.501 err 0.026 n 6,{}
+24,extra_light,50,percent of the expected light,877/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,2300/D3,1,1,1,0,1,0,diff 0.570 err 0.012 n 8,{}
+24,extra_light,50,percent of the expected light,2859/D2,1,1,1,0,1,0,diff 0.684 err 0.023 n 12,{}
+24,extra_light,50,percent of the expected light,3254/D3,1,1,1,0,1,0,diff 0.499 err 0.012 n 7,{}
+24,extra_light,50,percent of the expected light,554/D2,1,1,1,0,1,0,diff 0.471 err 0.023 n 8,{}
+24,extra_light,50,percent of the expected light,3255/D2,1,1,1,0,1,0,diff 0.459 err 0.008 n 10,{}
+24,extra_light,50,percent of the expected light,1806/D3,1,1,1,0,1,0,diff 0.640 err 0.027 n 10,{}
+24,extra_light,50,percent of the expected light,537/D3,1,1,1,0,1,0,diff 0.504 err 0.023 n 10,{}
+24,extra_light,50,percent of the expected light,1887/D2,1,1,1,0,1,0,diff 0.545 err 0.013 n 10,{}
+24,extra_light,50,percent of the expected light,1469/D6,1,1,1,0,1,0,diff 0.584 err 0.033 n 10,{}
+24,extra_light,50,percent of the expected light,3017/D4,1,1,1,0,1,0,diff 0.449 err 0.026 n 7,{}
+24,extra_light,50,percent of the expected light,1471/D6,1,1,1,0,1,0,diff 0.532 err 0.068 n 9,{}
+24,extra_light,50,percent of the expected light,1107/D4,1,1,1,0,1,0,diff 0.556 err 0.067 n 6,{}
+24,extra_light,50,percent of the expected light,3172/D4,1,1,1,0,1,0,diff 0.434 err 0.020 n 9,{}
+24,extra_light,50,percent of the expected light,2177/D4,1,1,1,0,1,0,diff 0.459 err 0.021 n 12,{}
+24,extra_light,50,percent of the expected light,3347/D4,1,1,1,0,1,0,diff 0.660 err 0.026 n 8,{}
+24,extra_light,50,percent of the expected light,279/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,3002/D2,1,1,1,0,1,0,diff 0.501 err 0.020 n 10,{}
+24,extra_light,50,percent of the expected light,2432/D4,1,1,1,0,1,0,diff 0.585 err 0.038 n 9,{}
+24,extra_light,50,percent of the expected light,2113/D2,1,1,1,0,1,0,diff 0.575 err 0.017 n 12,{}
+24,extra_light,50,percent of the expected light,1741/D6,1,0,0,0,0,0,diff 0.529 err 0.127 n 9,{}
+24,extra_light,50,percent of the expected light,819/D6,1,0,0,0,0,0,diff 0.433 err 0.097 n 11,{}
+24,extra_light,50,percent of the expected light,3172/D6,1,0,0,0,0,0,diff 0.494 err 0.086 n 9,{}
+24,extra_light,50,percent of the expected light,2327/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,922/D2,1,1,1,0,1,0,diff 0.512 err 0.022 n 10,{}
+24,extra_light,50,percent of the expected light,2189/D4,1,1,1,0,1,0,diff 0.458 err 0.010 n 9,{}
+24,extra_light,50,percent of the expected light,1276/D2,1,1,1,0,1,0,diff 0.484 err 0.025 n 9,{}
+24,extra_light,50,percent of the expected light,924/D6,1,0,0,0,0,0,diff 0.457 err 0.300 n 12,{}
+24,extra_light,50,percent of the expected light,696/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,1981/D6,1,0,0,0,0,0,diff 0.500 err 0.130 n 10,{}
+24,extra_light,50,percent of the expected light,2283/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2929/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,1997/D3,1,1,1,0,1,0,diff 0.479 err 0.019 n 10,{}
+24,extra_light,50,percent of the expected light,2432/D3,1,1,1,0,1,0,diff 0.648 err 0.032 n 10,{}
+24,extra_light,50,percent of the expected light,537/D2,1,1,1,0,1,0,diff 0.510 err 0.011 n 9,{}
+24,extra_light,50,percent of the expected light,1254/D3,1,1,1,0,1,0,diff 0.511 err 0.020 n 9,{}
+24,extra_light,50,percent of the expected light,2710/D3,1,1,1,0,1,0,diff 0.567 err 0.017 n 9,{}
+24,extra_light,50,percent of the expected light,279/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2325/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,3257/D6,1,0,0,0,0,0,diff 0.265 err 0.079 n 9,{}
+24,extra_light,50,percent of the expected light,661/D4,1,1,1,0,1,0,diff 0.469 err 0.021 n 7,{}
+24,extra_light,50,percent of the expected light,2392/D4,1,1,1,0,1,0,diff 0.429 err 0.018 n 8,{}
+24,extra_light,50,percent of the expected light,2095/D3,1,1,1,0,1,0,diff 0.418 err 0.018 n 10,{}
+24,extra_light,50,percent of the expected light,2482/D2,1,1,1,0,1,0,diff 0.453 err 0.008 n 9,{}
+24,extra_light,50,percent of the expected light,2216/D6,1,0,0,0,0,0,diff 0.655 err 0.160 n 12,{}
+24,extra_light,50,percent of the expected light,1448/D3,1,1,1,0,1,0,diff 0.548 err 0.030 n 8,{}
+24,extra_light,50,percent of the expected light,2151/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,924/D3,1,1,1,0,1,0,diff 0.455 err 0.031 n 9,{}
+24,extra_light,50,percent of the expected light,1343/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,2216/D4,1,1,1,0,1,0,diff 0.554 err 0.025 n 7,{}
+24,extra_light,50,percent of the expected light,2260/D4,1,1,1,0,1,0,diff 0.444 err 0.028 n 9,{}
+24,extra_light,50,percent of the expected light,3181/D6,1,0,0,0,0,0,diff 0.515 err 0.109 n 11,{}
+24,extra_light,50,percent of the expected light,1584/D6,1,1,1,0,1,0,diff 0.688 err 0.062 n 10,{}
+24,extra_light,50,percent of the expected light,1445/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,1715/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2574/D3,1,1,1,0,1,0,diff 0.462 err 0.011 n 8,{}
+24,extra_light,50,percent of the expected light,1741/D3,1,1,1,0,1,0,diff 0.530 err 0.030 n 8,{}
+24,extra_light,50,percent of the expected light,2327/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,3172/D2,1,1,1,0,1,0,diff 0.478 err 0.013 n 11,{}
+24,extra_light,50,percent of the expected light,610/D3,1,1,1,1,1,1,diff 1.012 err 0.117 n 10,{}
+24,extra_light,50,percent of the expected light,1655/D4,1,1,1,0,1,0,diff 0.430 err 0.018 n 9,{}
+24,extra_light,50,percent of the expected light,1842/D2,1,1,1,0,1,0,diff 0.432 err 0.012 n 12,{}
+24,extra_light,50,percent of the expected light,2372/D3,1,1,1,0,1,0,diff 0.783 err 0.072 n 9,{}
+24,extra_light,50,percent of the expected light,2601/D2,1,1,1,0,1,0,diff 0.497 err 0.029 n 8,{}
+24,extra_light,50,percent of the expected light,938/D6,1,0,0,0,0,0,diff 0.082 err 0.128 n 11,{}
+24,extra_light,50,percent of the expected light,2095/D6,1,0,0,0,0,0,diff 0.187 err 0.220 n 9,{}
+24,extra_light,50,percent of the expected light,869/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,3347/D2,1,1,1,0,1,0,diff 0.578 err 0.015 n 10,{}
+24,extra_light,50,percent of the expected light,2192/D3,1,1,1,0,1,0,diff 0.463 err 0.017 n 9,{}
+24,extra_light,50,percent of the expected light,1624/D3,1,1,0,0,0,0,diff 0.335 err 0.013 n 8,{}
+24,extra_light,50,percent of the expected light,1261/D2,1,1,1,0,1,0,diff 0.513 err 0.018 n 9,{}
+24,extra_light,50,percent of the expected light,940/D3,1,1,1,0,1,0,diff 0.417 err 0.018 n 10,{}
+24,extra_light,50,percent of the expected light,945/D6,1,1,1,0,1,0,diff 0.515 err 0.042 n 10,{}
+24,extra_light,50,percent of the expected light,537/D4,1,1,1,0,1,0,diff 0.444 err 0.017 n 7,{}
+24,extra_light,50,percent of the expected light,1806/D4,1,1,1,0,1,0,diff 0.575 err 0.020 n 6,{}
+24,extra_light,50,percent of the expected light,2601/D3,1,1,1,0,1,0,diff 0.457 err 0.047 n 7,{}
+24,extra_light,50,percent of the expected light,2574/D4,1,1,1,0,1,0,diff 0.484 err 0.019 n 8,{}
+24,extra_light,50,percent of the expected light,1493/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,2686/D2,1,1,1,0,1,0,diff 0.466 err 0.012 n 12,{}
+24,extra_light,50,percent of the expected light,1482/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,922/D4,1,1,1,0,1,0,diff 0.590 err 0.018 n 8,{}
+24,extra_light,50,percent of the expected light,1628/D4,1,1,1,0,1,0,diff 0.606 err 0.018 n 11,{}
+24,extra_light,50,percent of the expected light,3262/D4,1,1,1,0,1,0,diff 0.509 err 0.009 n 12,{}
+24,extra_light,50,percent of the expected light,2372/D6,1,0,0,0,0,0,diff 0.848 err 0.266 n 8,{}
+24,extra_light,50,percent of the expected light,1920/D6,1,0,0,0,0,0,diff 0.543 err 0.202 n 8,{}
+24,extra_light,50,percent of the expected light,819/D3,1,1,1,0,1,0,diff 0.512 err 0.017 n 7,{}
+24,extra_light,50,percent of the expected light,1726/D2,1,1,1,0,1,0,diff 0.503 err 0.009 n 11,{}
+24,extra_light,50,percent of the expected light,922/D6,1,0,0,0,0,0,diff 0.979 err 0.269 n 7,{}
+24,extra_light,50,percent of the expected light,1563/D2,1,1,1,0,1,0,diff 0.510 err 0.007 n 10,{}
+24,extra_light,50,percent of the expected light,2296/D4,1,1,1,0,1,0,diff 0.442 err 0.048 n 7,{}
+24,extra_light,50,percent of the expected light,3262/D2,1,1,1,0,1,0,diff 0.465 err 0.010 n 6,{}
+24,extra_light,50,percent of the expected light,944/D4,1,1,1,0,1,0,diff 0.492 err 0.013 n 10,{}
+24,extra_light,50,percent of the expected light,2392/D6,1,1,1,0,1,0,diff 0.409 err 0.044 n 12,{}
+24,extra_light,50,percent of the expected light,2967/D4,1,1,1,0,1,0,diff 0.424 err 0.028 n 9,{}
+24,extra_light,50,percent of the expected light,1586/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,1715/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,1348/D4,1,0,0,0,0,0,diff 2.735 err 0.931 n 12,{}
+24,extra_light,50,percent of the expected light,2286/D2,1,1,1,0,1,0,diff 0.489 err 0.012 n 11,{}
+24,extra_light,50,percent of the expected light,1343/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,2545/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2564/D3,1,1,1,0,1,0,diff 0.500 err 0.030 n 10,{}
+24,extra_light,50,percent of the expected light,2967/D3,1,1,1,0,1,0,diff 0.427 err 0.023 n 12,{}
+24,extra_light,50,percent of the expected light,1997/D6,1,1,0,0,0,0,diff 0.397 err 0.034 n 9,{}
+24,extra_light,50,percent of the expected light,2926/D2,1,1,1,0,1,0,diff 0.500 err 0.012 n 10,{}
+24,extra_light,50,percent of the expected light,2791/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,938/D3,1,1,0,0,0,0,diff 0.394 err 0.029 n 11,{}
+24,extra_light,50,percent of the expected light,1002/D4,1,1,1,0,1,0,diff 0.596 err 0.040 n 8,{}
+24,extra_light,50,percent of the expected light,45/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,1113/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,537/D6,1,1,1,0,1,0,diff 0.453 err 0.023 n 7,{}
+24,extra_light,50,percent of the expected light,2545/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2545/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2437/D6,1,1,1,0,1,0,diff 0.508 err 0.084 n 7,{}
+24,extra_light,50,percent of the expected light,3262/D3,1,1,1,0,1,0,diff 0.492 err 0.011 n 8,{}
+24,extra_light,50,percent of the expected light,696/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2190/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,2325/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2172/D2,1,1,1,0,1,0,diff 0.467 err 0.010 n 9,{}
+24,extra_light,50,percent of the expected light,1107/D6,1,0,0,0,0,0,diff 0.784 err 0.155 n 6,{}
+24,extra_light,50,percent of the expected light,1563/D6,1,1,1,0,1,0,diff 0.436 err 0.041 n 11,{}
+24,extra_light,50,percent of the expected light,3002/D4,1,1,1,0,1,0,diff 0.545 err 0.021 n 8,{}
+24,extra_light,50,percent of the expected light,2392/D2,1,1,1,0,1,0,diff 0.438 err 0.012 n 11,{}
+24,extra_light,50,percent of the expected light,1529/D3,1,1,1,0,1,0,diff 0.451 err 0.010 n 7,{}
+24,extra_light,50,percent of the expected light,2151/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,3202/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,1997/D4,1,1,1,0,1,0,diff 0.455 err 0.010 n 6,{}
+24,extra_light,50,percent of the expected light,2189/D3,1,1,1,0,1,0,diff 0.469 err 0.016 n 10,{}
+24,extra_light,50,percent of the expected light,2634/D6,1,1,1,0,1,0,diff 0.468 err 0.050 n 7,{}
+24,extra_light,50,percent of the expected light,944/D6,1,1,1,0,1,0,diff 0.418 err 0.033 n 8,{}
+24,extra_light,50,percent of the expected light,1726/D6,1,1,1,0,1,0,diff 0.465 err 0.041 n 10,{}
+24,extra_light,50,percent of the expected light,1577/D4,1,1,1,0,1,0,diff 0.646 err 0.028 n 10,{}
+24,extra_light,50,percent of the expected light,2962/D6,1,1,1,0,1,0,diff 0.461 err 0.014 n 7,{}
+24,extra_light,50,percent of the expected light,2393/D3,1,1,1,0,1,0,diff 0.709 err 0.017 n 10,{}
+24,extra_light,50,percent of the expected light,2283/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,661/D2,1,1,1,0,1,0,diff 0.508 err 0.016 n 11,{}
+24,extra_light,50,percent of the expected light,248/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2689/D6,1,0,0,0,0,0,diff 0.441 err 0.140 n 9,{}
+24,extra_light,50,percent of the expected light,554/D4,1,1,0,0,0,0,diff 0.389 err 0.026 n 9,{}
+24,extra_light,50,percent of the expected light,2681/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,1887/D3,1,1,1,0,1,0,diff 0.570 err 0.019 n 12,{}
+24,extra_light,50,percent of the expected light,1276/D3,1,1,1,0,1,0,diff 0.484 err 0.012 n 6,{}
+24,extra_light,50,percent of the expected light,2929/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,1493/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,1715/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,1655/D3,1,1,1,0,1,0,diff 0.463 err 0.015 n 10,{}
+24,extra_light,50,percent of the expected light,2296/D6,1,0,0,0,0,0,diff 0.773 err 0.143 n 9,{}
+24,extra_light,50,percent of the expected light,1261/D3,1,1,1,0,1,0,diff 0.495 err 0.017 n 9,{}
+24,extra_light,50,percent of the expected light,2178/D2,1,1,1,0,1,0,diff 0.465 err 0.013 n 9,{}
+24,extra_light,50,percent of the expected light,1529/D4,1,1,1,0,1,0,diff 0.485 err 0.012 n 10,{}
+24,extra_light,50,percent of the expected light,1297/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,1577/D3,1,1,1,0,1,0,diff 0.547 err 0.056 n 8,{}
+24,extra_light,50,percent of the expected light,1348/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,3257/D2,1,1,0,0,0,0,diff 0.391 err 0.020 n 8,{}
+24,extra_light,50,percent of the expected light,3263/D6,1,1,1,0,1,0,diff 0.608 err 0.071 n 10,{}
+24,extra_light,50,percent of the expected light,2710/D6,1,0,0,0,0,0,diff 0.663 err 0.201 n 9,{}
+24,extra_light,50,percent of the expected light,940/D4,1,1,1,0,1,0,diff 0.463 err 0.053 n 8,{}
+24,extra_light,50,percent of the expected light,1493/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,945/D3,1,1,1,0,1,0,diff 0.581 err 0.030 n 10,{}
+24,extra_light,50,percent of the expected light,2632/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,1343/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,50,percent of the expected light,2393/D4,1,1,1,0,1,0,diff 0.510 err 0.026 n 8,{}
+24,extra_light,50,percent of the expected light,1448/D6,1,0,0,0,0,0,diff 0.727 err 0.186 n 10,{}
+24,extra_light,50,percent of the expected light,1469/D3,1,1,1,0,1,0,diff 0.496 err 0.010 n 9,{}
+24,extra_light,50,percent of the expected light,2962/D3,1,1,1,0,1,0,diff 0.487 err 0.015 n 11,{}
+24,extra_light,50,percent of the expected light,2325/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,50,percent of the expected light,2029/D2,1,1,1,0,1,0,diff 0.475 err 0.007 n 10,{}
+24,extra_light,50,percent of the expected light,2297/D4,1,1,1,0,1,0,diff 0.536 err 0.022 n 12,{}
+24,extra_light,50,percent of the expected light,2949/D3,1,1,1,0,1,0,diff 0.502 err 0.018 n 10,{}
+24,extra_light,50,percent of the expected light,2216/D3,1,1,1,0,1,0,diff 0.524 err 0.014 n 9,{}
+24,extra_light,50,percent of the expected light,1299/D3,1,1,1,0,1,0,diff 0.439 err 0.010 n 8,{}
+24,extra_light,50,percent of the expected light,3254/D4,1,1,1,0,1,0,diff 0.512 err 0.009 n 9,{}
+24,extra_light,50,percent of the expected light,1448/D4,1,1,1,0,1,0,diff 0.679 err 0.026 n 10,{}
+24,extra_light,50,percent of the expected light,2686/D3,1,1,1,0,1,0,diff 0.463 err 0.013 n 9,{}
+24,extra_light,50,percent of the expected light,3263/D3,1,1,1,0,1,0,diff 0.592 err 0.022 n 9,{}
+24,extra_light,50,percent of the expected light,1348/D3,1,0,0,0,0,0,diff 2.017 err 0.457 n 6,{}
+24,extra_light,50,percent of the expected light,1842/D4,1,1,1,0,1,0,diff 0.430 err 0.017 n 7,{}
+24,extra_light,50,percent of the expected light,1620/D2,1,1,1,0,1,0,diff 0.571 err 0.031 n 9,{}
+24,extra_light,50,percent of the expected light,1997/D2,1,1,1,0,1,0,diff 0.459 err 0.020 n 9,{}
+24,extra_light,50,percent of the expected light,109/D4,1,1,1,0,1,0,diff 0.487 err 0.010 n 8,{}
+24,extra_light,50,percent of the expected light,3234/D6,1,0,0,0,0,0,diff 0.317 err 0.114 n 10,{}
+24,extra_light,50,percent of the expected light,2300/D6,1,1,1,0,1,0,diff 0.530 err 0.071 n 10,{}
+24,extra_light,50,percent of the expected light,1981/D4,1,1,1,0,1,0,diff 0.457 err 0.023 n 8,{}
+24,extra_light,50,percent of the expected light,1448/D2,1,1,1,0,1,0,diff 0.514 err 0.022 n 8,{}
+24,extra_light,100,percent of the expected light,2327/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2190/D6,1,1,1,1,1,1,diff 0.994 err 0.012 n 9,{}
+24,extra_light,100,percent of the expected light,2327/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,611/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,2769/D4,1,1,1,1,1,1,diff 1.165 err 0.037 n 8,{}
+24,extra_light,100,percent of the expected light,2710/D2,1,1,1,1,1,1,diff 1.008 err 0.013 n 9,{}
+24,extra_light,100,percent of the expected light,2190/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,1113/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,1297/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,554/D3,1,1,1,1,1,1,diff 0.933 err 0.027 n 8,{}
+24,extra_light,100,percent of the expected light,2145/D2,1,1,1,1,1,1,diff 0.987 err 0.008 n 11,{}
+24,extra_light,100,percent of the expected light,1655/D6,1,1,1,1,1,1,diff 0.948 err 0.023 n 11,{}
+24,extra_light,100,percent of the expected light,877/D3,1,1,1,0,1,0,diff 0.918 err 0.038 n 6,{}
+24,extra_light,100,percent of the expected light,3257/D4,1,1,1,1,1,1,diff 0.926 err 0.018 n 12,{}
+24,extra_light,100,percent of the expected light,2859/D6,1,0,0,0,0,0,diff 0.888 err 0.157 n 11,{}
+24,extra_light,100,percent of the expected light,2974/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,1677/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,2283/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2486/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,945/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,2192/D4,1,1,1,1,1,1,diff 0.934 err 0.014 n 8,{}
+24,extra_light,100,percent of the expected light,2300/D4,1,1,1,1,1,1,diff 1.038 err 0.013 n 11,{}
+24,extra_light,100,percent of the expected light,2095/D2,1,1,1,0,1,0,diff 0.902 err 0.018 n 11,{}
+24,extra_light,100,percent of the expected light,279/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,279/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2437/D4,1,1,1,0,1,0,diff 0.900 err 0.021 n 8,{}
+24,extra_light,100,percent of the expected light,2029/D6,1,1,1,0,1,0,diff 0.882 err 0.092 n 10,{}
+24,extra_light,100,percent of the expected light,2661/D2,1,1,1,1,1,1,diff 1.147 err 0.042 n 12,{}
+24,extra_light,100,percent of the expected light,2177/D2,1,1,1,1,1,1,diff 0.938 err 0.019 n 9,{}
+24,extra_light,100,percent of the expected light,2564/D4,1,1,1,1,1,1,diff 0.991 err 0.029 n 9,{}
+24,extra_light,100,percent of the expected light,2431/D3,1,1,1,1,1,1,diff 1.042 err 0.013 n 8,{}
+24,extra_light,100,percent of the expected light,2431/D2,1,1,1,1,1,1,diff 1.039 err 0.009 n 12,{}
+24,extra_light,100,percent of the expected light,2482/D3,1,1,1,1,1,1,diff 0.967 err 0.027 n 8,{}
+24,extra_light,100,percent of the expected light,1445/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2259/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,944/D2,1,1,1,1,1,1,diff 0.977 err 0.027 n 10,{}
+24,extra_light,100,percent of the expected light,1920/D4,1,1,1,1,1,1,diff 1.115 err 0.039 n 10,{}
+24,extra_light,100,percent of the expected light,1577/D6,1,1,1,1,1,1,diff 1.105 err 0.081 n 7,{}
+24,extra_light,100,percent of the expected light,1677/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,1002/D2,1,1,1,1,1,1,diff 1.123 err 0.030 n 11,{}
+24,extra_light,100,percent of the expected light,2286/D3,1,1,1,1,1,1,diff 0.973 err 0.018 n 9,{}
+24,extra_light,100,percent of the expected light,3202/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2929/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,1624/D6,1,0,0,0,0,0,diff 0.776 err 0.627 n 9,{}
+24,extra_light,100,percent of the expected light,1920/D3,1,1,1,1,1,1,diff 1.093 err 0.036 n 10,{}
+24,extra_light,100,percent of the expected light,2066/D4,1,1,1,1,1,1,diff 0.972 err 0.013 n 10,{}
+24,extra_light,100,percent of the expected light,2172/D3,1,1,1,1,1,1,diff 0.975 err 0.014 n 11,{}
+24,extra_light,100,percent of the expected light,2967/D2,1,1,1,1,1,1,diff 0.939 err 0.018 n 10,{}
+24,extra_light,100,percent of the expected light,3262/D6,1,1,1,1,1,1,diff 1.038 err 0.028 n 8,{}
+24,extra_light,100,percent of the expected light,1276/D6,1,1,1,1,1,1,diff 0.950 err 0.011 n 10,{}
+24,extra_light,100,percent of the expected light,3139/D3,1,1,1,1,1,1,diff 0.967 err 0.019 n 8,{}
+24,extra_light,100,percent of the expected light,1584/D4,1,1,1,1,1,1,diff 1.141 err 0.038 n 11,{}
+24,extra_light,100,percent of the expected light,248/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,922/D3,1,1,1,1,1,1,diff 1.039 err 0.012 n 10,{}
+24,extra_light,100,percent of the expected light,1586/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,1529/D2,1,1,1,1,1,1,diff 0.993 err 0.009 n 10,{}
+24,extra_light,100,percent of the expected light,1586/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,661/D6,1,1,1,1,1,1,diff 0.944 err 0.036 n 11,{}
+24,extra_light,100,percent of the expected light,2502/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,743/D2,1,1,1,1,1,1,diff 0.978 err 0.008 n 11,{}
+24,extra_light,100,percent of the expected light,2974/D4,1,1,1,1,1,1,diff 0.962 err 0.017 n 6,{}
+24,extra_light,100,percent of the expected light,2574/D2,1,1,1,1,1,1,diff 0.964 err 0.016 n 8,{}
+24,extra_light,100,percent of the expected light,1871/D6,1,1,1,1,1,1,diff 1.315 err 0.125 n 9,{}
+24,extra_light,100,percent of the expected light,1727/D3,1,1,1,1,1,1,diff 0.986 err 0.029 n 6,{}
+24,extra_light,100,percent of the expected light,1299/D4,1,1,1,1,1,1,diff 0.953 err 0.064 n 10,{}
+24,extra_light,100,percent of the expected light,2297/D3,1,1,1,1,1,1,diff 1.050 err 0.018 n 10,{}
+24,extra_light,100,percent of the expected light,1726/D3,1,1,1,1,1,1,diff 0.973 err 0.015 n 9,{}
+24,extra_light,100,percent of the expected light,1107/D3,1,1,1,1,1,1,diff 1.013 err 0.053 n 6,{}
+24,extra_light,100,percent of the expected light,2486/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,1254/D6,1,1,1,1,1,1,diff 1.007 err 0.054 n 9,{}
+24,extra_light,100,percent of the expected light,3234/D3,1,1,1,1,1,1,diff 1.000 err 0.015 n 10,{}
+24,extra_light,100,percent of the expected light,2632/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,45/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2769/D3,1,1,1,1,1,1,diff 1.224 err 0.032 n 11,{}
+24,extra_light,100,percent of the expected light,3017/D6,1,1,1,1,1,1,diff 0.999 err 0.102 n 9,{}
+24,extra_light,100,percent of the expected light,1842/D3,1,1,1,1,1,1,diff 0.986 err 0.020 n 11,{}
+24,extra_light,100,percent of the expected light,743/D4,1,1,1,1,1,1,diff 0.983 err 0.011 n 9,{}
+24,extra_light,100,percent of the expected light,3263/D4,1,1,1,1,1,1,diff 1.083 err 0.022 n 9,{}
+24,extra_light,100,percent of the expected light,3139/D2,1,1,1,1,1,1,diff 1.041 err 0.016 n 10,{}
+24,extra_light,100,percent of the expected light,1920/D2,1,1,1,1,1,1,diff 1.078 err 0.039 n 11,{}
+24,extra_light,100,percent of the expected light,2486/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,1445/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,554/D6,1,1,1,0,1,0,diff 0.855 err 0.133 n 10,{}
+24,extra_light,100,percent of the expected light,869/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,1297/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2296/D2,1,1,1,1,1,1,diff 0.964 err 0.021 n 9,{}
+24,extra_light,100,percent of the expected light,1684/D3,1,1,1,1,1,1,diff 0.999 err 0.026 n 6,{}
+24,extra_light,100,percent of the expected light,877/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,248/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2681/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2145/D3,1,1,1,1,1,1,diff 1.004 err 0.012 n 11,{}
+24,extra_light,100,percent of the expected light,2661/D3,1,1,1,1,1,1,diff 1.171 err 0.037 n 7,{}
+24,extra_light,100,percent of the expected light,2929/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,1276/D4,1,1,1,1,1,1,diff 0.976 err 0.008 n 10,{}
+24,extra_light,100,percent of the expected light,3257/D3,1,1,1,1,1,1,diff 0.936 err 0.015 n 10,{}
+24,extra_light,100,percent of the expected light,3254/D2,1,1,1,1,1,1,diff 0.965 err 0.013 n 9,{}
+24,extra_light,100,percent of the expected light,1741/D2,1,1,1,1,1,1,diff 1.045 err 0.027 n 8,{}
+24,extra_light,100,percent of the expected light,2564/D2,1,1,1,1,1,1,diff 0.989 err 0.016 n 11,{}
+24,extra_light,100,percent of the expected light,2661/D4,1,1,1,1,1,1,diff 1.093 err 0.051 n 7,{}
+24,extra_light,100,percent of the expected light,924/D4,1,1,1,1,1,1,diff 0.977 err 0.017 n 10,{}
+24,extra_light,100,percent of the expected light,2372/D4,1,1,1,1,1,1,diff 1.211 err 0.031 n 6,{}
+24,extra_light,100,percent of the expected light,2962/D4,1,1,1,1,1,1,diff 0.964 err 0.009 n 10,{}
+24,extra_light,100,percent of the expected light,1469/D4,1,1,1,1,1,1,diff 1.014 err 0.016 n 7,{}
+24,extra_light,100,percent of the expected light,1002/D3,1,1,1,1,1,1,diff 1.119 err 0.044 n 10,{}
+24,extra_light,100,percent of the expected light,2926/D6,1,1,1,1,1,1,diff 1.009 err 0.050 n 11,{}
+24,extra_light,100,percent of the expected light,696/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,3255/D4,1,1,1,1,1,1,diff 0.961 err 0.009 n 10,{}
+24,extra_light,100,percent of the expected light,1620/D4,1,1,1,1,1,1,diff 1.180 err 0.043 n 10,{}
+24,extra_light,100,percent of the expected light,3017/D3,1,1,1,1,1,1,diff 0.944 err 0.009 n 10,{}
+24,extra_light,100,percent of the expected light,3027/D6,1,1,1,0,1,0,diff 0.849 err 0.068 n 12,{}
+24,extra_light,100,percent of the expected light,1563/D4,1,1,1,1,1,1,diff 1.003 err 0.014 n 9,{}
+24,extra_light,100,percent of the expected light,944/D3,1,1,1,1,1,1,diff 0.971 err 0.019 n 9,{}
+24,extra_light,100,percent of the expected light,1584/D3,1,1,1,1,1,1,diff 1.154 err 0.066 n 9,{}
+24,extra_light,100,percent of the expected light,2440/D3,1,1,1,1,1,1,diff 1.003 err 0.016 n 10,{}
+24,extra_light,100,percent of the expected light,2259/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2393/D6,1,1,1,1,1,1,diff 0.942 err 0.011 n 10,{}
+24,extra_light,100,percent of the expected light,1830/D4,1,1,1,1,1,1,diff 1.000 err 0.029 n 6,{}
+24,extra_light,100,percent of the expected light,877/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,2300/D3,1,1,1,1,1,1,diff 1.070 err 0.012 n 8,{}
+24,extra_light,100,percent of the expected light,2859/D2,1,1,1,1,1,1,diff 1.186 err 0.023 n 12,{}
+24,extra_light,100,percent of the expected light,3254/D3,1,1,1,1,1,1,diff 0.999 err 0.013 n 7,{}
+24,extra_light,100,percent of the expected light,554/D2,1,1,1,1,1,1,diff 0.973 err 0.024 n 8,{}
+24,extra_light,100,percent of the expected light,3255/D2,1,1,1,1,1,1,diff 0.959 err 0.008 n 10,{}
+24,extra_light,100,percent of the expected light,1806/D3,1,1,1,1,1,1,diff 1.144 err 0.027 n 10,{}
+24,extra_light,100,percent of the expected light,537/D3,1,1,1,1,1,1,diff 1.005 err 0.024 n 10,{}
+24,extra_light,100,percent of the expected light,1887/D2,1,1,1,1,1,1,diff 1.045 err 0.013 n 10,{}
+24,extra_light,100,percent of the expected light,1469/D6,1,1,1,1,1,1,diff 1.086 err 0.033 n 10,{}
+24,extra_light,100,percent of the expected light,3017/D4,1,1,1,1,1,1,diff 0.947 err 0.027 n 7,{}
+24,extra_light,100,percent of the expected light,1471/D6,1,1,1,1,1,1,diff 1.032 err 0.069 n 9,{}
+24,extra_light,100,percent of the expected light,1107/D4,1,1,1,1,1,1,diff 1.061 err 0.060 n 6,{}
+24,extra_light,100,percent of the expected light,3172/D4,1,1,1,1,1,1,diff 0.933 err 0.020 n 9,{}
+24,extra_light,100,percent of the expected light,2177/D4,1,1,1,1,1,1,diff 0.959 err 0.021 n 12,{}
+24,extra_light,100,percent of the expected light,3347/D4,1,1,1,1,1,1,diff 1.165 err 0.027 n 8,{}
+24,extra_light,100,percent of the expected light,279/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,3002/D2,1,1,1,1,1,1,diff 1.001 err 0.021 n 10,{}
+24,extra_light,100,percent of the expected light,2432/D4,1,1,1,1,1,1,diff 1.090 err 0.034 n 9,{}
+24,extra_light,100,percent of the expected light,2113/D2,1,1,1,1,1,1,diff 1.077 err 0.018 n 12,{}
+24,extra_light,100,percent of the expected light,1741/D6,1,1,1,1,1,1,diff 1.028 err 0.127 n 9,{}
+24,extra_light,100,percent of the expected light,819/D6,1,1,1,1,1,1,diff 0.933 err 0.097 n 11,{}
+24,extra_light,100,percent of the expected light,3172/D6,1,1,1,1,1,1,diff 0.994 err 0.086 n 9,{}
+24,extra_light,100,percent of the expected light,2327/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,922/D2,1,1,1,1,1,1,diff 1.010 err 0.022 n 10,{}
+24,extra_light,100,percent of the expected light,2189/D4,1,1,1,1,1,1,diff 0.958 err 0.011 n 9,{}
+24,extra_light,100,percent of the expected light,1276/D2,1,1,1,1,1,1,diff 0.983 err 0.025 n 9,{}
+24,extra_light,100,percent of the expected light,924/D6,1,0,0,0,0,0,diff 0.957 err 0.300 n 12,{}
+24,extra_light,100,percent of the expected light,696/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,1981/D6,1,1,1,1,1,1,diff 1.000 err 0.130 n 10,{}
+24,extra_light,100,percent of the expected light,2283/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2929/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,1997/D3,1,1,1,1,1,1,diff 0.979 err 0.019 n 10,{}
+24,extra_light,100,percent of the expected light,2432/D3,1,1,1,1,1,1,diff 1.154 err 0.033 n 10,{}
+24,extra_light,100,percent of the expected light,537/D2,1,1,1,1,1,1,diff 1.010 err 0.011 n 9,{}
+24,extra_light,100,percent of the expected light,1254/D3,1,1,1,1,1,1,diff 1.011 err 0.021 n 9,{}
+24,extra_light,100,percent of the expected light,2710/D3,1,1,1,1,1,1,diff 1.067 err 0.018 n 9,{}
+24,extra_light,100,percent of the expected light,279/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2325/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,3257/D6,1,1,1,0,1,0,diff 0.766 err 0.079 n 9,{}
+24,extra_light,100,percent of the expected light,661/D4,1,1,1,1,1,1,diff 0.966 err 0.022 n 7,{}
+24,extra_light,100,percent of the expected light,2392/D4,1,1,1,1,1,1,diff 0.927 err 0.019 n 8,{}
+24,extra_light,100,percent of the expected light,2095/D3,1,1,1,1,1,1,diff 0.921 err 0.018 n 10,{}
+24,extra_light,100,percent of the expected light,2482/D2,1,1,1,1,1,1,diff 0.956 err 0.009 n 9,{}
+24,extra_light,100,percent of the expected light,2216/D6,1,1,1,1,1,1,diff 1.156 err 0.160 n 12,{}
+24,extra_light,100,percent of the expected light,1448/D3,1,1,1,1,1,1,diff 1.049 err 0.030 n 8,{}
+24,extra_light,100,percent of the expected light,2151/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,924/D3,1,1,1,1,1,1,diff 0.954 err 0.032 n 9,{}
+24,extra_light,100,percent of the expected light,1343/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,2216/D4,1,1,1,1,1,1,diff 1.054 err 0.025 n 7,{}
+24,extra_light,100,percent of the expected light,2260/D4,1,1,1,1,1,1,diff 0.944 err 0.027 n 9,{}
+24,extra_light,100,percent of the expected light,3181/D6,1,1,1,1,1,1,diff 1.015 err 0.109 n 11,{}
+24,extra_light,100,percent of the expected light,1584/D6,1,1,1,1,1,1,diff 1.189 err 0.063 n 10,{}
+24,extra_light,100,percent of the expected light,1445/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,1715/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2574/D3,1,1,1,1,1,1,diff 0.959 err 0.011 n 8,{}
+24,extra_light,100,percent of the expected light,1741/D3,1,1,1,1,1,1,diff 1.030 err 0.030 n 8,{}
+24,extra_light,100,percent of the expected light,2327/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,3172/D2,1,1,1,1,1,1,diff 0.977 err 0.013 n 11,{}
+24,extra_light,100,percent of the expected light,610/D3,1,1,1,1,1,1,diff 1.512 err 0.116 n 10,{}
+24,extra_light,100,percent of the expected light,1655/D4,1,1,1,1,1,1,diff 0.943 err 0.018 n 9,{}
+24,extra_light,100,percent of the expected light,1842/D2,1,1,1,1,1,1,diff 0.932 err 0.012 n 12,{}
+24,extra_light,100,percent of the expected light,2372/D3,1,1,1,1,1,1,diff 1.289 err 0.071 n 9,{}
+24,extra_light,100,percent of the expected light,2601/D2,1,1,1,1,1,1,diff 0.997 err 0.030 n 8,{}
+24,extra_light,100,percent of the expected light,938/D6,1,0,0,0,0,0,diff 0.582 err 0.128 n 11,{}
+24,extra_light,100,percent of the expected light,2095/D6,1,0,0,0,0,0,diff 0.687 err 0.220 n 9,{}
+24,extra_light,100,percent of the expected light,869/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,3347/D2,1,1,1,1,1,1,diff 1.079 err 0.016 n 10,{}
+24,extra_light,100,percent of the expected light,2192/D3,1,1,1,1,1,1,diff 0.962 err 0.017 n 9,{}
+24,extra_light,100,percent of the expected light,1624/D3,1,1,1,0,1,0,diff 0.835 err 0.013 n 8,{}
+24,extra_light,100,percent of the expected light,1261/D2,1,1,1,1,1,1,diff 1.013 err 0.018 n 9,{}
+24,extra_light,100,percent of the expected light,940/D3,1,1,1,0,1,0,diff 0.914 err 0.018 n 10,{}
+24,extra_light,100,percent of the expected light,945/D6,1,1,1,1,1,1,diff 1.015 err 0.042 n 10,{}
+24,extra_light,100,percent of the expected light,537/D4,1,1,1,1,1,1,diff 0.943 err 0.014 n 7,{}
+24,extra_light,100,percent of the expected light,1806/D4,1,1,1,1,1,1,diff 1.076 err 0.020 n 6,{}
+24,extra_light,100,percent of the expected light,2601/D3,1,1,1,1,1,1,diff 0.956 err 0.048 n 7,{}
+24,extra_light,100,percent of the expected light,2574/D4,1,1,1,1,1,1,diff 0.982 err 0.019 n 8,{}
+24,extra_light,100,percent of the expected light,1493/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,2686/D2,1,1,1,1,1,1,diff 0.966 err 0.013 n 12,{}
+24,extra_light,100,percent of the expected light,1482/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,922/D4,1,1,1,1,1,1,diff 1.092 err 0.018 n 8,{}
+24,extra_light,100,percent of the expected light,1628/D4,1,1,1,1,1,1,diff 1.109 err 0.018 n 11,{}
+24,extra_light,100,percent of the expected light,3262/D4,1,1,1,1,1,1,diff 1.009 err 0.009 n 12,{}
+24,extra_light,100,percent of the expected light,2372/D6,1,0,0,0,0,0,diff 1.349 err 0.265 n 8,{}
+24,extra_light,100,percent of the expected light,1920/D6,1,0,0,0,0,0,diff 1.043 err 0.202 n 8,{}
+24,extra_light,100,percent of the expected light,819/D3,1,1,1,1,1,1,diff 1.012 err 0.017 n 7,{}
+24,extra_light,100,percent of the expected light,1726/D2,1,1,1,1,1,1,diff 1.000 err 0.009 n 11,{}
+24,extra_light,100,percent of the expected light,922/D6,1,0,0,0,0,0,diff 1.478 err 0.269 n 7,{}
+24,extra_light,100,percent of the expected light,1563/D2,1,1,1,1,1,1,diff 1.010 err 0.006 n 10,{}
+24,extra_light,100,percent of the expected light,2296/D4,1,1,1,1,1,1,diff 0.941 err 0.048 n 7,{}
+24,extra_light,100,percent of the expected light,3262/D2,1,1,1,1,1,1,diff 0.965 err 0.012 n 6,{}
+24,extra_light,100,percent of the expected light,944/D4,1,1,1,1,1,1,diff 0.992 err 0.014 n 10,{}
+24,extra_light,100,percent of the expected light,2392/D6,1,1,1,1,1,1,diff 0.927 err 0.045 n 12,{}
+24,extra_light,100,percent of the expected light,2967/D4,1,1,1,0,1,0,diff 0.908 err 0.027 n 9,{}
+24,extra_light,100,percent of the expected light,1586/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,1715/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,1348/D4,1,0,0,0,0,0,diff 3.235 err 0.930 n 12,{}
+24,extra_light,100,percent of the expected light,2286/D2,1,1,1,1,1,1,diff 0.989 err 0.012 n 11,{}
+24,extra_light,100,percent of the expected light,1343/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,2545/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2564/D3,1,1,1,1,1,1,diff 0.998 err 0.031 n 10,{}
+24,extra_light,100,percent of the expected light,2967/D3,1,1,1,1,1,1,diff 0.926 err 0.021 n 12,{}
+24,extra_light,100,percent of the expected light,1997/D6,1,1,1,0,1,0,diff 0.897 err 0.034 n 9,{}
+24,extra_light,100,percent of the expected light,2926/D2,1,1,1,1,1,1,diff 1.000 err 0.011 n 10,{}
+24,extra_light,100,percent of the expected light,2791/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,938/D3,1,1,1,0,1,0,diff 0.893 err 0.028 n 11,{}
+24,extra_light,100,percent of the expected light,1002/D4,1,1,1,1,1,1,diff 1.097 err 0.040 n 8,{}
+24,extra_light,100,percent of the expected light,45/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,1113/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,537/D6,1,1,1,1,1,1,diff 0.950 err 0.020 n 7,{}
+24,extra_light,100,percent of the expected light,2545/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2545/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2437/D6,1,1,1,1,1,1,diff 1.008 err 0.084 n 7,{}
+24,extra_light,100,percent of the expected light,3262/D3,1,1,1,1,1,1,diff 0.992 err 0.011 n 8,{}
+24,extra_light,100,percent of the expected light,696/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2190/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,2325/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2172/D2,1,1,1,1,1,1,diff 0.966 err 0.010 n 9,{}
+24,extra_light,100,percent of the expected light,1107/D6,1,1,1,1,1,1,diff 1.283 err 0.155 n 6,{}
+24,extra_light,100,percent of the expected light,1563/D6,1,1,1,1,1,1,diff 0.945 err 0.042 n 11,{}
+24,extra_light,100,percent of the expected light,3002/D4,1,1,1,1,1,1,diff 1.046 err 0.022 n 8,{}
+24,extra_light,100,percent of the expected light,2392/D2,1,1,1,1,1,1,diff 0.937 err 0.012 n 11,{}
+24,extra_light,100,percent of the expected light,1529/D3,1,1,1,1,1,1,diff 0.950 err 0.011 n 7,{}
+24,extra_light,100,percent of the expected light,2151/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,3202/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,1997/D4,1,1,1,1,1,1,diff 0.954 err 0.010 n 6,{}
+24,extra_light,100,percent of the expected light,2189/D3,1,1,1,1,1,1,diff 0.969 err 0.016 n 10,{}
+24,extra_light,100,percent of the expected light,2634/D6,1,1,1,1,1,1,diff 0.971 err 0.047 n 7,{}
+24,extra_light,100,percent of the expected light,944/D6,1,1,1,0,1,0,diff 0.906 err 0.032 n 8,{}
+24,extra_light,100,percent of the expected light,1726/D6,1,1,1,1,1,1,diff 0.968 err 0.039 n 10,{}
+24,extra_light,100,percent of the expected light,1577/D4,1,1,1,1,1,1,diff 1.148 err 0.028 n 10,{}
+24,extra_light,100,percent of the expected light,2962/D6,1,1,1,1,1,1,diff 0.972 err 0.010 n 7,{}
+24,extra_light,100,percent of the expected light,2393/D3,1,1,1,1,1,1,diff 1.214 err 0.017 n 10,{}
+24,extra_light,100,percent of the expected light,2283/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,661/D2,1,1,1,1,1,1,diff 1.008 err 0.016 n 11,{}
+24,extra_light,100,percent of the expected light,248/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2689/D6,1,1,1,1,1,1,diff 0.941 err 0.140 n 9,{}
+24,extra_light,100,percent of the expected light,554/D4,1,1,1,0,1,0,diff 0.886 err 0.026 n 9,{}
+24,extra_light,100,percent of the expected light,2681/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,1887/D3,1,1,1,1,1,1,diff 1.070 err 0.019 n 12,{}
+24,extra_light,100,percent of the expected light,1276/D3,1,1,1,1,1,1,diff 0.983 err 0.012 n 6,{}
+24,extra_light,100,percent of the expected light,2929/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,1493/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,1715/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,1655/D3,1,1,1,1,1,1,diff 0.962 err 0.015 n 10,{}
+24,extra_light,100,percent of the expected light,2296/D6,1,1,1,1,1,1,diff 1.273 err 0.143 n 9,{}
+24,extra_light,100,percent of the expected light,1261/D3,1,1,1,1,1,1,diff 0.995 err 0.017 n 9,{}
+24,extra_light,100,percent of the expected light,2178/D2,1,1,1,1,1,1,diff 0.965 err 0.013 n 9,{}
+24,extra_light,100,percent of the expected light,1529/D4,1,1,1,1,1,1,diff 0.985 err 0.013 n 10,{}
+24,extra_light,100,percent of the expected light,1297/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,1577/D3,1,1,1,1,1,1,diff 1.047 err 0.057 n 8,{}
+24,extra_light,100,percent of the expected light,1348/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,3257/D2,1,1,1,0,1,0,diff 0.885 err 0.020 n 8,{}
+24,extra_light,100,percent of the expected light,3263/D6,1,1,1,1,1,1,diff 1.121 err 0.072 n 10,{}
+24,extra_light,100,percent of the expected light,2710/D6,1,0,0,0,0,0,diff 1.164 err 0.202 n 9,{}
+24,extra_light,100,percent of the expected light,940/D4,1,1,1,1,1,1,diff 0.962 err 0.053 n 8,{}
+24,extra_light,100,percent of the expected light,1493/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,945/D3,1,1,1,1,1,1,diff 1.082 err 0.031 n 10,{}
+24,extra_light,100,percent of the expected light,2632/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,1343/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,100,percent of the expected light,2393/D4,1,1,1,1,1,1,diff 1.010 err 0.027 n 8,{}
+24,extra_light,100,percent of the expected light,1448/D6,1,1,1,1,1,1,diff 1.227 err 0.186 n 10,{}
+24,extra_light,100,percent of the expected light,1469/D3,1,1,1,1,1,1,diff 0.995 err 0.010 n 9,{}
+24,extra_light,100,percent of the expected light,2962/D3,1,1,1,1,1,1,diff 0.987 err 0.016 n 11,{}
+24,extra_light,100,percent of the expected light,2325/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,100,percent of the expected light,2029/D2,1,1,1,1,1,1,diff 0.975 err 0.007 n 10,{}
+24,extra_light,100,percent of the expected light,2297/D4,1,1,1,1,1,1,diff 1.035 err 0.022 n 12,{}
+24,extra_light,100,percent of the expected light,2949/D3,1,1,1,1,1,1,diff 0.999 err 0.017 n 10,{}
+24,extra_light,100,percent of the expected light,2216/D3,1,1,1,1,1,1,diff 1.024 err 0.014 n 9,{}
+24,extra_light,100,percent of the expected light,1299/D3,1,1,1,1,1,1,diff 0.937 err 0.010 n 8,{}
+24,extra_light,100,percent of the expected light,3254/D4,1,1,1,1,1,1,diff 1.012 err 0.009 n 9,{}
+24,extra_light,100,percent of the expected light,1448/D4,1,1,1,1,1,1,diff 1.181 err 0.026 n 10,{}
+24,extra_light,100,percent of the expected light,2686/D3,1,1,1,1,1,1,diff 0.962 err 0.012 n 9,{}
+24,extra_light,100,percent of the expected light,3263/D3,1,1,1,1,1,1,diff 1.093 err 0.023 n 9,{}
+24,extra_light,100,percent of the expected light,1348/D3,1,0,0,0,0,0,diff 2.517 err 0.457 n 6,{}
+24,extra_light,100,percent of the expected light,1842/D4,1,1,1,1,1,1,diff 0.929 err 0.018 n 7,{}
+24,extra_light,100,percent of the expected light,1620/D2,1,1,1,1,1,1,diff 1.072 err 0.032 n 9,{}
+24,extra_light,100,percent of the expected light,1997/D2,1,1,1,1,1,1,diff 0.961 err 0.021 n 9,{}
+24,extra_light,100,percent of the expected light,109/D4,1,1,1,1,1,1,diff 0.988 err 0.010 n 8,{}
+24,extra_light,100,percent of the expected light,3234/D6,1,1,1,0,1,0,diff 0.816 err 0.114 n 10,{}
+24,extra_light,100,percent of the expected light,2300/D6,1,1,1,1,1,1,diff 1.030 err 0.071 n 10,{}
+24,extra_light,100,percent of the expected light,1981/D4,1,1,1,1,1,1,diff 0.960 err 0.026 n 8,{}
+24,extra_light,100,percent of the expected light,1448/D2,1,1,1,1,1,1,diff 1.013 err 0.023 n 8,{}
+24,extra_light,200,percent of the expected light,2327/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2190/D6,1,1,1,1,1,1,diff 1.993 err 0.014 n 9,{}
+24,extra_light,200,percent of the expected light,2327/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,611/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,2769/D4,1,1,1,1,1,1,diff 2.168 err 0.038 n 8,{}
+24,extra_light,200,percent of the expected light,2710/D2,1,1,1,1,1,1,diff 2.008 err 0.014 n 9,{}
+24,extra_light,200,percent of the expected light,2190/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,1113/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,1297/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,554/D3,1,1,1,1,1,1,diff 1.929 err 0.029 n 8,{}
+24,extra_light,200,percent of the expected light,2145/D2,1,1,1,1,1,1,diff 1.985 err 0.008 n 11,{}
+24,extra_light,200,percent of the expected light,1655/D6,1,1,1,1,1,1,diff 1.945 err 0.025 n 11,{}
+24,extra_light,200,percent of the expected light,877/D3,1,1,1,1,1,1,diff 1.918 err 0.038 n 6,{}
+24,extra_light,200,percent of the expected light,3257/D4,1,1,1,1,1,1,diff 1.922 err 0.021 n 12,{}
+24,extra_light,200,percent of the expected light,2859/D6,1,1,1,1,1,1,diff 1.888 err 0.157 n 11,{}
+24,extra_light,200,percent of the expected light,2974/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,1677/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,2283/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2486/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,945/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,2192/D4,1,1,1,1,1,1,diff 1.933 err 0.016 n 8,{}
+24,extra_light,200,percent of the expected light,2300/D4,1,1,1,1,1,1,diff 2.039 err 0.014 n 11,{}
+24,extra_light,200,percent of the expected light,2095/D2,1,1,1,1,1,1,diff 1.900 err 0.018 n 11,{}
+24,extra_light,200,percent of the expected light,279/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,279/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2437/D4,1,1,1,1,1,1,diff 1.898 err 0.021 n 8,{}
+24,extra_light,200,percent of the expected light,2029/D6,1,1,1,1,1,1,diff 1.882 err 0.090 n 10,{}
+24,extra_light,200,percent of the expected light,2661/D2,1,1,1,1,1,1,diff 2.150 err 0.043 n 12,{}
+24,extra_light,200,percent of the expected light,2177/D2,1,1,1,1,1,1,diff 1.937 err 0.019 n 9,{}
+24,extra_light,200,percent of the expected light,2564/D4,1,1,1,1,1,1,diff 1.990 err 0.040 n 9,{}
+24,extra_light,200,percent of the expected light,2431/D3,1,1,1,1,1,1,diff 2.043 err 0.014 n 8,{}
+24,extra_light,200,percent of the expected light,2431/D2,1,1,1,1,1,1,diff 2.039 err 0.010 n 12,{}
+24,extra_light,200,percent of the expected light,2482/D3,1,1,1,1,1,1,diff 1.966 err 0.028 n 8,{}
+24,extra_light,200,percent of the expected light,1445/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2259/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,944/D2,1,1,1,1,1,1,diff 1.976 err 0.028 n 10,{}
+24,extra_light,200,percent of the expected light,1920/D4,1,1,1,1,1,1,diff 2.120 err 0.037 n 10,{}
+24,extra_light,200,percent of the expected light,1577/D6,1,1,1,1,1,1,diff 2.110 err 0.081 n 7,{}
+24,extra_light,200,percent of the expected light,1677/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,1002/D2,1,1,1,1,1,1,diff 2.126 err 0.030 n 11,{}
+24,extra_light,200,percent of the expected light,2286/D3,1,1,1,1,1,1,diff 1.972 err 0.020 n 9,{}
+24,extra_light,200,percent of the expected light,3202/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2929/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,1624/D6,1,0,0,0,0,0,diff 1.776 err 0.627 n 9,{}
+24,extra_light,200,percent of the expected light,1920/D3,1,1,1,1,1,1,diff 2.099 err 0.038 n 10,{}
+24,extra_light,200,percent of the expected light,2066/D4,1,1,1,1,1,1,diff 1.971 err 0.013 n 10,{}
+24,extra_light,200,percent of the expected light,2172/D3,1,1,1,1,1,1,diff 1.975 err 0.016 n 11,{}
+24,extra_light,200,percent of the expected light,2967/D2,1,1,1,1,1,1,diff 1.937 err 0.019 n 10,{}
+24,extra_light,200,percent of the expected light,3262/D6,1,1,1,1,1,1,diff 2.046 err 0.030 n 8,{}
+24,extra_light,200,percent of the expected light,1276/D6,1,1,1,1,1,1,diff 1.947 err 0.012 n 10,{}
+24,extra_light,200,percent of the expected light,3139/D3,1,1,1,1,1,1,diff 1.961 err 0.020 n 8,{}
+24,extra_light,200,percent of the expected light,1584/D4,1,1,1,1,1,1,diff 2.144 err 0.038 n 11,{}
+24,extra_light,200,percent of the expected light,248/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,922/D3,1,1,1,1,1,1,diff 2.036 err 0.013 n 10,{}
+24,extra_light,200,percent of the expected light,1586/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,1529/D2,1,1,1,1,1,1,diff 1.992 err 0.009 n 10,{}
+24,extra_light,200,percent of the expected light,1586/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,661/D6,1,1,1,1,1,1,diff 1.944 err 0.037 n 11,{}
+24,extra_light,200,percent of the expected light,2502/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,743/D2,1,1,1,1,1,1,diff 1.979 err 0.008 n 11,{}
+24,extra_light,200,percent of the expected light,2974/D4,1,1,1,1,1,1,diff 1.961 err 0.018 n 6,{}
+24,extra_light,200,percent of the expected light,2574/D2,1,1,1,1,1,1,diff 1.960 err 0.017 n 8,{}
+24,extra_light,200,percent of the expected light,1871/D6,1,1,1,1,1,1,diff 2.315 err 0.125 n 9,{}
+24,extra_light,200,percent of the expected light,1727/D3,1,1,1,1,1,1,diff 1.987 err 0.031 n 6,{}
+24,extra_light,200,percent of the expected light,1299/D4,1,1,1,1,1,1,diff 1.953 err 0.064 n 10,{}
+24,extra_light,200,percent of the expected light,2297/D3,1,1,1,1,1,1,diff 2.051 err 0.019 n 10,{}
+24,extra_light,200,percent of the expected light,1726/D3,1,1,1,1,1,1,diff 1.963 err 0.015 n 9,{}
+24,extra_light,200,percent of the expected light,1107/D3,1,1,1,1,1,1,diff 2.013 err 0.058 n 6,{}
+24,extra_light,200,percent of the expected light,2486/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,1254/D6,1,1,1,1,1,1,diff 2.007 err 0.054 n 9,{}
+24,extra_light,200,percent of the expected light,3234/D3,1,1,1,1,1,1,diff 2.000 err 0.015 n 10,{}
+24,extra_light,200,percent of the expected light,2632/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,45/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2769/D3,1,1,1,1,1,1,diff 2.228 err 0.032 n 11,{}
+24,extra_light,200,percent of the expected light,3017/D6,1,1,1,1,1,1,diff 1.999 err 0.102 n 9,{}
+24,extra_light,200,percent of the expected light,1842/D3,1,1,1,1,1,1,diff 1.984 err 0.021 n 11,{}
+24,extra_light,200,percent of the expected light,743/D4,1,1,1,1,1,1,diff 1.983 err 0.012 n 9,{}
+24,extra_light,200,percent of the expected light,3263/D4,1,1,1,1,1,1,diff 2.084 err 0.023 n 9,{}
+24,extra_light,200,percent of the expected light,3139/D2,1,1,1,1,1,1,diff 2.041 err 0.016 n 10,{}
+24,extra_light,200,percent of the expected light,1920/D2,1,1,1,1,1,1,diff 2.081 err 0.039 n 11,{}
+24,extra_light,200,percent of the expected light,2486/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,1445/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,554/D6,1,1,1,1,1,1,diff 1.855 err 0.133 n 10,{}
+24,extra_light,200,percent of the expected light,869/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,1297/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2296/D2,1,1,1,1,1,1,diff 1.963 err 0.021 n 9,{}
+24,extra_light,200,percent of the expected light,1684/D3,1,1,1,1,1,1,diff 1.999 err 0.027 n 6,{}
+24,extra_light,200,percent of the expected light,877/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,248/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2681/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2145/D3,1,1,1,1,1,1,diff 2.004 err 0.014 n 11,{}
+24,extra_light,200,percent of the expected light,2661/D3,1,1,1,1,1,1,diff 2.180 err 0.038 n 7,{}
+24,extra_light,200,percent of the expected light,2929/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,1276/D4,1,1,1,1,1,1,diff 1.975 err 0.009 n 10,{}
+24,extra_light,200,percent of the expected light,3257/D3,1,1,1,1,1,1,diff 1.930 err 0.017 n 10,{}
+24,extra_light,200,percent of the expected light,3254/D2,1,1,1,1,1,1,diff 1.965 err 0.013 n 9,{}
+24,extra_light,200,percent of the expected light,1741/D2,1,1,1,1,1,1,diff 2.045 err 0.027 n 8,{}
+24,extra_light,200,percent of the expected light,2564/D2,1,1,1,1,1,1,diff 1.990 err 0.018 n 11,{}
+24,extra_light,200,percent of the expected light,2661/D4,1,1,1,1,1,1,diff 2.095 err 0.051 n 7,{}
+24,extra_light,200,percent of the expected light,924/D4,1,1,1,1,1,1,diff 1.976 err 0.017 n 10,{}
+24,extra_light,200,percent of the expected light,2372/D4,1,1,1,1,1,1,diff 2.217 err 0.030 n 6,{}
+24,extra_light,200,percent of the expected light,2962/D4,1,1,1,1,1,1,diff 1.960 err 0.009 n 10,{}
+24,extra_light,200,percent of the expected light,1469/D4,1,1,1,1,1,1,diff 2.015 err 0.017 n 7,{}
+24,extra_light,200,percent of the expected light,1002/D3,1,1,1,1,1,1,diff 2.122 err 0.043 n 10,{}
+24,extra_light,200,percent of the expected light,2926/D6,1,1,1,1,1,1,diff 2.010 err 0.053 n 11,{}
+24,extra_light,200,percent of the expected light,696/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,3255/D4,1,1,1,1,1,1,diff 1.960 err 0.009 n 10,{}
+24,extra_light,200,percent of the expected light,1620/D4,1,1,1,1,1,1,diff 2.192 err 0.045 n 10,{}
+24,extra_light,200,percent of the expected light,3017/D3,1,1,1,1,1,1,diff 1.945 err 0.009 n 10,{}
+24,extra_light,200,percent of the expected light,3027/D6,1,1,1,1,1,1,diff 1.849 err 0.068 n 12,{}
+24,extra_light,200,percent of the expected light,1563/D4,1,1,1,1,1,1,diff 2.003 err 0.014 n 9,{}
+24,extra_light,200,percent of the expected light,944/D3,1,1,1,1,1,1,diff 1.969 err 0.019 n 9,{}
+24,extra_light,200,percent of the expected light,1584/D3,1,1,1,1,1,1,diff 2.158 err 0.067 n 9,{}
+24,extra_light,200,percent of the expected light,2440/D3,1,1,1,1,1,1,diff 2.001 err 0.017 n 10,{}
+24,extra_light,200,percent of the expected light,2259/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2393/D6,1,1,1,1,1,1,diff 1.939 err 0.009 n 10,{}
+24,extra_light,200,percent of the expected light,1830/D4,1,1,1,1,1,1,diff 1.999 err 0.034 n 6,{}
+24,extra_light,200,percent of the expected light,877/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,2300/D3,1,1,1,1,1,1,diff 2.072 err 0.013 n 8,{}
+24,extra_light,200,percent of the expected light,2859/D2,1,1,1,1,1,1,diff 2.188 err 0.023 n 12,{}
+24,extra_light,200,percent of the expected light,3254/D3,1,1,1,1,1,1,diff 1.999 err 0.014 n 7,{}
+24,extra_light,200,percent of the expected light,554/D2,1,1,1,1,1,1,diff 1.976 err 0.026 n 8,{}
+24,extra_light,200,percent of the expected light,3255/D2,1,1,1,1,1,1,diff 1.958 err 0.008 n 10,{}
+24,extra_light,200,percent of the expected light,1806/D3,1,1,1,1,1,1,diff 2.150 err 0.027 n 10,{}
+24,extra_light,200,percent of the expected light,537/D3,1,1,1,1,1,1,diff 2.006 err 0.026 n 10,{}
+24,extra_light,200,percent of the expected light,1887/D2,1,1,1,1,1,1,diff 2.043 err 0.014 n 10,{}
+24,extra_light,200,percent of the expected light,1469/D6,1,1,1,1,1,1,diff 2.090 err 0.033 n 10,{}
+24,extra_light,200,percent of the expected light,3017/D4,1,1,1,1,1,1,diff 1.946 err 0.027 n 7,{}
+24,extra_light,200,percent of the expected light,1471/D6,1,1,1,1,1,1,diff 2.033 err 0.069 n 9,{}
+24,extra_light,200,percent of the expected light,1107/D4,1,1,1,1,1,1,diff 2.073 err 0.080 n 6,{}
+24,extra_light,200,percent of the expected light,3172/D4,1,1,1,1,1,1,diff 1.928 err 0.021 n 9,{}
+24,extra_light,200,percent of the expected light,2177/D4,1,1,1,1,1,1,diff 1.958 err 0.023 n 12,{}
+24,extra_light,200,percent of the expected light,3347/D4,1,1,1,1,1,1,diff 2.174 err 0.030 n 8,{}
+24,extra_light,200,percent of the expected light,279/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,3002/D2,1,1,1,1,1,1,diff 2.001 err 0.022 n 10,{}
+24,extra_light,200,percent of the expected light,2432/D4,1,1,1,1,1,1,diff 2.100 err 0.047 n 9,{}
+24,extra_light,200,percent of the expected light,2113/D2,1,1,1,1,1,1,diff 2.078 err 0.018 n 12,{}
+24,extra_light,200,percent of the expected light,1741/D6,1,1,1,1,1,1,diff 2.028 err 0.127 n 9,{}
+24,extra_light,200,percent of the expected light,819/D6,1,1,1,1,1,1,diff 1.932 err 0.097 n 11,{}
+24,extra_light,200,percent of the expected light,3172/D6,1,1,1,1,1,1,diff 1.994 err 0.086 n 9,{}
+24,extra_light,200,percent of the expected light,2327/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,922/D2,1,1,1,1,1,1,diff 2.007 err 0.023 n 10,{}
+24,extra_light,200,percent of the expected light,2189/D4,1,1,1,1,1,1,diff 1.957 err 0.012 n 9,{}
+24,extra_light,200,percent of the expected light,1276/D2,1,1,1,1,1,1,diff 1.984 err 0.025 n 9,{}
+24,extra_light,200,percent of the expected light,924/D6,1,1,1,1,1,1,diff 1.957 err 0.300 n 12,{}
+24,extra_light,200,percent of the expected light,696/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,1981/D6,1,1,1,1,1,1,diff 1.999 err 0.130 n 10,{}
+24,extra_light,200,percent of the expected light,2283/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2929/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,1997/D3,1,1,1,1,1,1,diff 1.979 err 0.019 n 10,{}
+24,extra_light,200,percent of the expected light,2432/D3,1,1,1,1,1,1,diff 2.165 err 0.034 n 10,{}
+24,extra_light,200,percent of the expected light,537/D2,1,1,1,1,1,1,diff 1.999 err 0.012 n 9,{}
+24,extra_light,200,percent of the expected light,1254/D3,1,1,1,1,1,1,diff 2.011 err 0.021 n 9,{}
+24,extra_light,200,percent of the expected light,2710/D3,1,1,1,1,1,1,diff 2.070 err 0.018 n 9,{}
+24,extra_light,200,percent of the expected light,279/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2325/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,3257/D6,1,1,1,1,1,1,diff 1.766 err 0.079 n 9,{}
+24,extra_light,200,percent of the expected light,661/D4,1,1,1,1,1,1,diff 1.965 err 0.023 n 7,{}
+24,extra_light,200,percent of the expected light,2392/D4,1,1,1,1,1,1,diff 1.922 err 0.019 n 8,{}
+24,extra_light,200,percent of the expected light,2095/D3,1,1,1,1,1,1,diff 1.914 err 0.018 n 10,{}
+24,extra_light,200,percent of the expected light,2482/D2,1,1,1,1,1,1,diff 1.957 err 0.010 n 9,{}
+24,extra_light,200,percent of the expected light,2216/D6,1,1,1,1,1,1,diff 2.156 err 0.160 n 12,{}
+24,extra_light,200,percent of the expected light,1448/D3,1,1,1,1,1,1,diff 2.050 err 0.030 n 8,{}
+24,extra_light,200,percent of the expected light,2151/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,924/D3,1,1,1,1,1,1,diff 1.954 err 0.033 n 9,{}
+24,extra_light,200,percent of the expected light,1343/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,2216/D4,1,1,1,1,1,1,diff 2.055 err 0.026 n 7,{}
+24,extra_light,200,percent of the expected light,2260/D4,1,1,1,1,1,1,diff 1.942 err 0.027 n 9,{}
+24,extra_light,200,percent of the expected light,3181/D6,1,1,1,1,1,1,diff 2.020 err 0.109 n 11,{}
+24,extra_light,200,percent of the expected light,1584/D6,1,1,1,1,1,1,diff 2.193 err 0.064 n 10,{}
+24,extra_light,200,percent of the expected light,1445/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,1715/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2574/D3,1,1,1,1,1,1,diff 1.955 err 0.011 n 8,{}
+24,extra_light,200,percent of the expected light,1741/D3,1,1,1,1,1,1,diff 2.031 err 0.031 n 8,{}
+24,extra_light,200,percent of the expected light,2327/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,3172/D2,1,1,1,1,1,1,diff 1.977 err 0.014 n 11,{}
+24,extra_light,200,percent of the expected light,610/D3,1,1,1,1,1,1,diff 2.512 err 0.115 n 10,{}
+24,extra_light,200,percent of the expected light,1655/D4,1,1,1,1,1,1,diff 1.941 err 0.019 n 9,{}
+24,extra_light,200,percent of the expected light,1842/D2,1,1,1,1,1,1,diff 1.931 err 0.013 n 12,{}
+24,extra_light,200,percent of the expected light,2372/D3,1,1,1,1,1,1,diff 2.301 err 0.071 n 9,{}
+24,extra_light,200,percent of the expected light,2601/D2,1,1,1,1,1,1,diff 1.996 err 0.033 n 8,{}
+24,extra_light,200,percent of the expected light,938/D6,1,1,1,1,1,1,diff 1.582 err 0.128 n 11,{}
+24,extra_light,200,percent of the expected light,2095/D6,1,1,1,1,1,1,diff 1.687 err 0.220 n 9,{}
+24,extra_light,200,percent of the expected light,869/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,3347/D2,1,1,1,1,1,1,diff 2.081 err 0.016 n 10,{}
+24,extra_light,200,percent of the expected light,2192/D3,1,1,1,1,1,1,diff 1.962 err 0.018 n 9,{}
+24,extra_light,200,percent of the expected light,1624/D3,1,1,1,1,1,1,diff 1.834 err 0.013 n 8,{}
+24,extra_light,200,percent of the expected light,1261/D2,1,1,1,1,1,1,diff 2.014 err 0.019 n 9,{}
+24,extra_light,200,percent of the expected light,940/D3,1,1,1,1,1,1,diff 1.913 err 0.018 n 10,{}
+24,extra_light,200,percent of the expected light,945/D6,1,1,1,1,1,1,diff 2.014 err 0.041 n 10,{}
+24,extra_light,200,percent of the expected light,537/D4,1,1,1,1,1,1,diff 1.941 err 0.017 n 7,{}
+24,extra_light,200,percent of the expected light,1806/D4,1,1,1,1,1,1,diff 2.077 err 0.020 n 6,{}
+24,extra_light,200,percent of the expected light,2601/D3,1,1,1,1,1,1,diff 1.953 err 0.051 n 7,{}
+24,extra_light,200,percent of the expected light,2574/D4,1,1,1,1,1,1,diff 1.981 err 0.019 n 8,{}
+24,extra_light,200,percent of the expected light,1493/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,2686/D2,1,1,1,1,1,1,diff 1.966 err 0.013 n 12,{}
+24,extra_light,200,percent of the expected light,1482/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,922/D4,1,1,1,1,1,1,diff 2.096 err 0.018 n 8,{}
+24,extra_light,200,percent of the expected light,1628/D4,1,1,1,1,1,1,diff 2.113 err 0.020 n 11,{}
+24,extra_light,200,percent of the expected light,3262/D4,1,1,1,1,1,1,diff 2.010 err 0.010 n 12,{}
+24,extra_light,200,percent of the expected light,2372/D6,1,1,1,1,1,1,diff 2.349 err 0.265 n 8,{}
+24,extra_light,200,percent of the expected light,1920/D6,1,1,1,1,1,1,diff 2.043 err 0.202 n 8,{}
+24,extra_light,200,percent of the expected light,819/D3,1,1,1,1,1,1,diff 2.011 err 0.018 n 7,{}
+24,extra_light,200,percent of the expected light,1726/D2,1,1,1,1,1,1,diff 1.993 err 0.009 n 11,{}
+24,extra_light,200,percent of the expected light,922/D6,1,1,1,1,1,1,diff 2.477 err 0.269 n 7,{}
+24,extra_light,200,percent of the expected light,1563/D2,1,1,1,1,1,1,diff 2.011 err 0.006 n 10,{}
+24,extra_light,200,percent of the expected light,2296/D4,1,1,1,1,1,1,diff 1.940 err 0.048 n 7,{}
+24,extra_light,200,percent of the expected light,3262/D2,1,1,1,1,1,1,diff 1.965 err 0.013 n 6,{}
+24,extra_light,200,percent of the expected light,944/D4,1,1,1,1,1,1,diff 1.977 err 0.018 n 10,{}
+24,extra_light,200,percent of the expected light,2392/D6,1,1,1,1,1,1,diff 1.927 err 0.048 n 12,{}
+24,extra_light,200,percent of the expected light,2967/D4,1,1,1,1,1,1,diff 1.921 err 0.034 n 9,{}
+24,extra_light,200,percent of the expected light,1586/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,1715/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,1348/D4,1,0,0,0,0,0,diff 4.234 err 0.930 n 12,{}
+24,extra_light,200,percent of the expected light,2286/D2,1,1,1,1,1,1,diff 1.988 err 0.012 n 11,{}
+24,extra_light,200,percent of the expected light,1343/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,2545/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2564/D3,1,1,1,1,1,1,diff 1.994 err 0.033 n 10,{}
+24,extra_light,200,percent of the expected light,2967/D3,1,1,1,1,1,1,diff 1.924 err 0.022 n 12,{}
+24,extra_light,200,percent of the expected light,1997/D6,1,1,1,1,1,1,diff 1.896 err 0.034 n 9,{}
+24,extra_light,200,percent of the expected light,2926/D2,1,1,1,1,1,1,diff 2.000 err 0.011 n 10,{}
+24,extra_light,200,percent of the expected light,2791/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,938/D3,1,1,1,1,1,1,diff 1.890 err 0.029 n 11,{}
+24,extra_light,200,percent of the expected light,1002/D4,1,1,1,1,1,1,diff 2.099 err 0.042 n 8,{}
+24,extra_light,200,percent of the expected light,45/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,1113/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,537/D6,1,1,1,1,1,1,diff 1.946 err 0.026 n 7,{}
+24,extra_light,200,percent of the expected light,2545/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2545/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2437/D6,1,1,1,1,1,1,diff 2.008 err 0.084 n 7,{}
+24,extra_light,200,percent of the expected light,3262/D3,1,1,1,1,1,1,diff 1.992 err 0.013 n 8,{}
+24,extra_light,200,percent of the expected light,696/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2190/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,2325/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2172/D2,1,1,1,1,1,1,diff 1.966 err 0.011 n 9,{}
+24,extra_light,200,percent of the expected light,1107/D6,1,1,1,1,1,1,diff 2.283 err 0.155 n 6,{}
+24,extra_light,200,percent of the expected light,1563/D6,1,1,1,1,1,1,diff 1.935 err 0.042 n 11,{}
+24,extra_light,200,percent of the expected light,3002/D4,1,1,1,1,1,1,diff 2.047 err 0.023 n 8,{}
+24,extra_light,200,percent of the expected light,2392/D2,1,1,1,1,1,1,diff 1.935 err 0.013 n 11,{}
+24,extra_light,200,percent of the expected light,1529/D3,1,1,1,1,1,1,diff 1.949 err 0.012 n 7,{}
+24,extra_light,200,percent of the expected light,2151/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,3202/D3,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,1997/D4,1,1,1,1,1,1,diff 1.953 err 0.010 n 6,{}
+24,extra_light,200,percent of the expected light,2189/D3,1,1,1,1,1,1,diff 1.968 err 0.017 n 10,{}
+24,extra_light,200,percent of the expected light,2634/D6,1,1,1,1,1,1,diff 1.973 err 0.047 n 7,{}
+24,extra_light,200,percent of the expected light,944/D6,1,1,1,1,1,1,diff 1.926 err 0.035 n 8,{}
+24,extra_light,200,percent of the expected light,1726/D6,1,1,1,1,1,1,diff 1.953 err 0.041 n 10,{}
+24,extra_light,200,percent of the expected light,1577/D4,1,1,1,1,1,1,diff 2.151 err 0.029 n 10,{}
+24,extra_light,200,percent of the expected light,2962/D6,1,1,1,1,1,1,diff 1.970 err 0.011 n 7,{}
+24,extra_light,200,percent of the expected light,2393/D3,1,1,1,1,1,1,diff 2.219 err 0.016 n 10,{}
+24,extra_light,200,percent of the expected light,2283/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,661/D2,1,1,1,1,1,1,diff 2.008 err 0.016 n 11,{}
+24,extra_light,200,percent of the expected light,248/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2689/D6,1,1,1,1,1,1,diff 1.941 err 0.140 n 9,{}
+24,extra_light,200,percent of the expected light,554/D4,1,1,1,1,1,1,diff 1.882 err 0.032 n 9,{}
+24,extra_light,200,percent of the expected light,2681/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,1887/D3,1,1,1,1,1,1,diff 2.071 err 0.021 n 12,{}
+24,extra_light,200,percent of the expected light,1276/D3,1,1,1,1,1,1,diff 1.983 err 0.014 n 6,{}
+24,extra_light,200,percent of the expected light,2929/D6,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,1493/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,1715/D4,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,1655/D3,1,1,1,1,1,1,diff 1.958 err 0.015 n 10,{}
+24,extra_light,200,percent of the expected light,2296/D6,1,1,1,1,1,1,diff 2.272 err 0.143 n 9,{}
+24,extra_light,200,percent of the expected light,1261/D3,1,1,1,1,1,1,diff 1.995 err 0.018 n 9,{}
+24,extra_light,200,percent of the expected light,2178/D2,1,1,1,1,1,1,diff 1.964 err 0.013 n 9,{}
+24,extra_light,200,percent of the expected light,1529/D4,1,1,1,1,1,1,diff 1.985 err 0.014 n 10,{}
+24,extra_light,200,percent of the expected light,1297/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,1577/D3,1,1,1,1,1,1,diff 2.049 err 0.057 n 8,{}
+24,extra_light,200,percent of the expected light,1348/D2,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,3257/D2,1,1,1,1,1,1,diff 1.871 err 0.020 n 8,{}
+24,extra_light,200,percent of the expected light,3263/D6,1,1,1,1,1,1,diff 2.120 err 0.073 n 10,{}
+24,extra_light,200,percent of the expected light,2710/D6,1,1,1,1,1,1,diff 2.164 err 0.201 n 9,{}
+24,extra_light,200,percent of the expected light,940/D4,1,1,1,1,1,1,diff 1.960 err 0.055 n 8,{}
+24,extra_light,200,percent of the expected light,1493/D3,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,945/D3,1,1,1,1,1,1,diff 2.084 err 0.033 n 10,{}
+24,extra_light,200,percent of the expected light,2632/D6,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,1343/D4,0,0,0,0,0,0,fewer than 5 good pictures,{}
+24,extra_light,200,percent of the expected light,2393/D4,1,1,1,1,1,1,diff 2.010 err 0.029 n 8,{}
+24,extra_light,200,percent of the expected light,1448/D6,1,1,1,1,1,1,diff 2.227 err 0.186 n 10,{}
+24,extra_light,200,percent of the expected light,1469/D3,1,1,1,1,1,1,diff 1.994 err 0.010 n 9,{}
+24,extra_light,200,percent of the expected light,2962/D3,1,1,1,1,1,1,diff 1.986 err 0.016 n 11,{}
+24,extra_light,200,percent of the expected light,2325/D2,0,0,0,0,0,0,not alone,{}
+24,extra_light,200,percent of the expected light,2029/D2,1,1,1,1,1,1,diff 1.975 err 0.007 n 10,{}
+24,extra_light,200,percent of the expected light,2297/D4,1,1,1,1,1,1,diff 2.034 err 0.024 n 12,{}
+24,extra_light,200,percent of the expected light,2949/D3,1,1,1,1,1,1,diff 1.996 err 0.019 n 10,{}
+24,extra_light,200,percent of the expected light,2216/D3,1,1,1,1,1,1,diff 2.024 err 0.014 n 9,{}
+24,extra_light,200,percent of the expected light,1299/D3,1,1,1,1,1,1,diff 1.937 err 0.011 n 8,{}
+24,extra_light,200,percent of the expected light,3254/D4,1,1,1,1,1,1,diff 2.012 err 0.010 n 9,{}
+24,extra_light,200,percent of the expected light,1448/D4,1,1,1,1,1,1,diff 2.184 err 0.027 n 10,{}
+24,extra_light,200,percent of the expected light,2686/D3,1,1,1,1,1,1,diff 1.956 err 0.013 n 9,{}
+24,extra_light,200,percent of the expected light,3263/D3,1,1,1,1,1,1,diff 2.095 err 0.024 n 9,{}
+24,extra_light,200,percent of the expected light,1348/D3,1,1,1,1,1,1,diff 3.517 err 0.457 n 6,{}
+24,extra_light,200,percent of the expected light,1842/D4,1,1,1,1,1,1,diff 1.928 err 0.020 n 7,{}
+24,extra_light,200,percent of the expected light,1620/D2,1,1,1,1,1,1,diff 2.074 err 0.034 n 9,{}
+24,extra_light,200,percent of the expected light,1997/D2,1,1,1,1,1,1,diff 1.966 err 0.022 n 9,{}
+24,extra_light,200,percent of the expected light,109/D4,1,1,1,1,1,1,diff 1.990 err 0.010 n 8,{}
+24,extra_light,200,percent of the expected light,3234/D6,1,1,1,1,1,1,diff 1.816 err 0.114 n 10,{}
+24,extra_light,200,percent of the expected light,2300/D6,1,1,1,1,1,1,diff 2.030 err 0.071 n 10,{}
+24,extra_light,200,percent of the expected light,1981/D4,1,1,1,1,1,1,diff 1.958 err 0.031 n 8,{}
+24,extra_light,200,percent of the expected light,1448/D2,1,1,1,1,1,1,diff 2.012 err 0.023 n 8,{}

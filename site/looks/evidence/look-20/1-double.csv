@@ -1,0 +1,8 @@
+what,frequency_ghz,part,ra_deg,dec_deg,mjy,noise_or_error_mjy
+RACS-low picture,0.8875,south,133.26860,-55.09132,4.02,0.21
+RACS-low picture,0.8875,north,133.27442,-55.08549,3.52,0.21
+RACS-mid picture,1.3675,south,133.27005,-55.09132,2.12,0.14
+RACS-mid picture,1.3675,north,133.27442,-55.08549,1.53,0.14
+"RACS-low1 list, 25 arcsec",0.8875,"both as one, total",133.27108,-55.08902,11.06,1.55
+"RACS-mid list, 25 arcsec",1.3675,"both as one, total",133.27131,-55.08803,7.31,0.73
+"SUMSS picture, 45 arcsec",0.843,"both as one, peak",133.272,-55.0884,9.27,1.06

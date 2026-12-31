@@ -1,0 +1,7 @@
+what,value,error,unit
+hydrogen beta,20.72,2.11,1e-17 erg/s/cm2
+oxygen 5007,117.66,2.74,1e-17 erg/s/cm2
+hydrogen alpha,101.78,1.77,1e-17 erg/s/cm2
+nitrogen 6584,54.21,1.56,1e-17 erg/s/cm2
+log nitrogen over hydrogen alpha,-0.274,0.015,dex
+log oxygen over hydrogen beta,0.754,0.045,dex

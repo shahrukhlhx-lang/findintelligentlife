@@ -1,0 +1,4 @@
+what,parallax_mas,error_mas,distance_kiloparsec,nearest,farthest,speed_across_the_sky_km_s,slowest,fastest
+Gaia DR4 parallax,0.1167,0.0209,8.57,7.27,10.44,462,391,562
+Gaia DR3 parallax,0.1294,0.0626,7.73,5.21,14.97,416,281,806
+"Gaia DR4, distance from the colours",,,5.97,,,321,,

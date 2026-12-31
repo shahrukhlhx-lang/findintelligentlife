@@ -1,0 +1,3 @@
+#!/bin/bash
+# chk.sh dir radius "ra dec"...
+o=$1; R=$2; shift 2; for p in "$@"; do set -- $p; echo "## $1 $2"; ./look.sh $1 $2 $R; python3 skypos.py $1 $2 .02; ./ztf.sh $1 $2 $o/z_$1.csv; done

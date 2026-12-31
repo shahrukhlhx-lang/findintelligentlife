@@ -1,0 +1,165 @@
+[
+ {
+  "look": 26,
+  "title": "Seven radio sources in eight years, and no clear motion",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: the brightening of source 1 is 2.8 times its error, not 2.9 (calculated before rounding). New: NED was asked for each of the seven sources; it has a galaxy at source 1, with a redshift of 0.106.",
+  "place": "313.9901 +10.1302",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "Radio: VLASS, LoTSS or RACS",
+  "used": "VLASS, four passes from 2017 to 2025. For the comparison: RACS, NVSS and Pan-STARRS",
+  "way": "What moves differently from its neighbours",
+  "seen": "The radio pictures of four passes, 2017, 2020, 2023 and 2025. The search found seven sources. The agent looked at each of them in each pass, at 30 random places, and at the whole field.",
+  "missing": "Fainter sources: the limit was five times the noise, about 0.5 to 0.8 mJy, different from place to place. Short flashes between the passes. Slow motion of the faint sources. The visible pictures that the plan named were not loaded.",
+  "odd": []
+ },
+ {
+  "look": 27,
+  "title": "X-rays over a third of the circle, and a bright band of our own making",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: both telescopes together cover 32% of the circle; our note said about a quarter. Our note had counted source 6 among its own comparison sources; now it is left out there. New: a figure shows how our own background made the bright band. SIMBAD answered now; it has quasars at three of the X-ray points.",
+  "place": "123.8805 +48.6871",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "X-rays: eROSITA, Chandra or XMM",
+  "used": "XMM-Newton (2009) and Chandra (2008)",
+  "way": "The strangest shape or pattern",
+  "seen": "X-ray pictures of about a third of the circle, near its lower edge. The agent looked at 27 peaks (some seen by both telescopes), at 30 random places and at the whole X-ray field.",
+  "missing": "About two thirds of the circle: no X-ray data there. The public part of eROSITA does not reach this side of the sky. Weak and wide glows near the edges of the cameras.",
+  "odd": []
+ },
+ {
+  "look": 28,
+  "title": "Very blue stars in a crowded field: one is probably a hot subdwarf, two stay open",
+  "looked": "30 December 2026",
+  "version": "0.97, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: the kind of the second and of the third star is not settled; our note had the third as a likely white dwarf. The note left out a fourth real blue star; it is named here. New: distances from Gaia DR4 and the figures of true brightness. 31 December 2026, second look: the second and third star were looked at again with the light and small spectra of Gaia DR4. Both stay not settled. 31 December 2026, follow-up of the third star: “would be unusually fast” was misleading and is taken back. A good part of the speed is the Sun’s own, and a normal path in the halo of the Milky Way fits. An ordinary white dwarf no longer fits.",
+  "place": "265.2357 -48.1063",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "ZTF light curves. There are none here, so the next kind on our list was taken: DECaPS DR2",
+  "used": "DECaPS DR2, because ZTF does not see this part of the sky. For the comparison: Gaia, SkyMapper",
+  "way": "The strangest colour",
+  "seen": "The colours of 21,159 stars, compared by computer. By eye: 30 extreme stars, 30 random stars, and the whole field in nine pictures.",
+  "missing": "Stars that touch each other: there the list often gives false colours. We did not repeat the search with better averages.",
+  "odd": [
+   {
+    "where": [
+     "265.12949 -48.05766"
+    ],
+    "what": "A very blue star, one of the bluest of 21,159 in this field.",
+    "cause": "Probably a hot subdwarf: a small, very hot star, the rest of a bigger one. Its measured distance fits that. A spectrum is missing.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "265.22359 -48.19010"
+    ],
+    "what": "A second very blue star, fainter.",
+    "cause": "Second look, 31 December 2026: Open. It is hot. By its distance a hot subdwarf, a small, very hot star, fits best: most hot white dwarfs this faint would be nearer than Gaia measures. A very hot white dwarf, or an ordinary hot star much farther away, is not excluded. Gaia’s small spectrum cannot decide: known stars were often sorted wrongly.",
+    "state": "not_settled",
+    "open": "A faint, very blue star. It is hot, but its distance is too uncertain to say which kind it is. A spectrum would decide."
+   },
+   {
+    "where": [
+     "265.41683 -48.04885"
+    ],
+    "what": "A third very blue star, fainter still, that moves quickly across the sky.",
+    "cause": "Follow-up, 31 December 2026: Not settled. An ordinary white dwarf no longer fits: it would be much nearer than Gaia measures. A hot subdwarf, a small, very hot old star, fits best. A hot giant star or a close pair in which one star draws gas from the other is possible. Gaia’s automatic sorting says white dwarf, with a warning; the distance speaks against it. The motion is real: a photograph of 1975 shows it too.",
+    "state": "not_settled",
+    "open": "A faint, very blue star that moves. A hot subdwarf fits best; a hot giant star or a close pair is possible. A spectrum would decide."
+   }
+  ],
+  "second": [
+   "We gave Codex, an AI of another company, the measurements of the third star without our result. It also finds that the motion is real, on the photograph of 1975 too, that an ordinary white dwarf does not fit (about seven errors), and that a hot subdwarf fits best. As a second choice it names a stripped core of a star, and says that its ranking turns around with other starting guesses. About half of the speed is the Sun’s, by its count too. Whether the star could leave the Milky Way stays open. Both of us used the same measurements."
+  ]
+ },
+ {
+  "look": 29,
+  "title": "Empty rectangles, a fine wave and a dark diamond: all three come from the pictures, not from the sky",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: the source of the wave is found now: one single picture of the camera. The reason for the diamond is found too, in the files of the survey. Our note had not said that the rings looked unusual by the first search.",
+  "place": "313.9784 -37.3468",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "Pan-STARRS or Legacy Survey pictures",
+  "used": "DESI Legacy Surveys DR10. For this page also single pictures of the camera DECam",
+  "way": "What is too regular",
+  "seen": "A list of 2,827 objects, searched for rows, equal steps and rings. 18 pictures of all repeating waves. The whole field by eye in nine pictures, and 43 places close up, 30 of them random.",
+  "missing": "The colour z: there are no pictures. Patterns in very faint objects. Weak waves below our limit.",
+  "odd": [
+   {
+    "where": [
+     "314.04625 -37.26031",
+     "313.84707 -37.17730",
+     "314.04721 -37.26285",
+     "313.85153 -37.42672"
+    ],
+    "what": "Empty rectangles, about 42 by 40 to 55 arcsec, with sharp edges and no data at all. Four lie fully inside our pictures.",
+    "cause": "The gaps between the chips of the camera. In the colour concerned, no picture of the survey covers these places.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "313.9654 -37.2176"
+    ],
+    "what": "A very weak, even wave in the green pictures, with a step of 1.52 arcsec. The eye does not see it.",
+    "cause": "It comes from one single picture of the camera, taken on 2 July 2017. There it runs exactly along the rows of the chip. It arises in the camera or in the first cleaning of the picture; which of the two, we did not find out.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "314.12060 -37.34540"
+    ],
+    "what": "A dark diamond with sharp edges, about 12 arcsec wide, in only one colour.",
+    "cause": "The survey joined two pictures here. Its program took a part of one of them for a fault, beside a bright star, and cut out nearly exactly this diamond.",
+    "state": "explained"
+   }
+  ]
+ },
+ {
+  "look": 30,
+  "title": "Two far white stars and a near red one at the ends of the usual colours",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: the red dwarf is likely, not proven: no list and no spectrum names it. New: distances from Gaia DR4. And we say more clearly that this kind of search always brings the ends of the colour band to the top. 31 December 2026, later: a test with made-up signals was added; it shows how much this look misses.",
+  "place": "91.7855 -15.1970",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "Pan-STARRS or Legacy Survey pictures",
+  "used": "Pan-STARRS DR2. For the comparison: Gaia, 2MASS, AllWISE, SkyMapper",
+  "way": "The strangest colour",
+  "seen": "The colours of 1,130 stars, compared by computer. By eye: 30 extreme stars, 30 random stars, and 88% of the field in nine pictures.",
+  "missing": "12% of the circle in the pictures: these parts lie in a third file that we did not load. The colours come from a list and cover the whole circle.",
+  "odd": [
+   {
+    "where": [
+     "91.89297 -15.15153"
+    ],
+    "what": "The bluest-white star among 1,130 in this field.",
+    "cause": "Probably an ordinary hot white star, very far away: more than 4,000 parsec. Which kind exactly, we do not know.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "91.64834 -15.09120"
+    ],
+    "what": "A second white star, almost as blue.",
+    "cause": "Probably the same: a hot white star, very far away. The exact kind is open.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "91.84414 -15.21099"
+    ],
+    "what": "The reddest star of the field.",
+    "cause": "Probably a red dwarf: a small, cool star, about 210 parsec away. Such stars are the most common of all. A spectrum is missing.",
+    "state": "explained"
+   }
+  ]
+ }
+]

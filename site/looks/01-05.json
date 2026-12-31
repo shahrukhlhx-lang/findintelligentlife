@@ -1,0 +1,224 @@
+[
+ {
+  "look": 1,
+  "title": "Two probable close pairs and a fast star",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "30 December 2026: SIMBAD was asked again and its names were added. The number of faster stars was corrected from “at least 13” to 15. “Nothing is left unexplained” was taken out of the summary. 31 December 2026: corrected after another AI had searched this report for faults.",
+  "place": "183.9667 +40.4095",
+  "shape": "circle",
+  "size": 0.5,
+  "drawn": "Gaia DR4, brightness over time",
+  "used": "Gaia DR4, brightness over time and motion. For the comparison: ZTF and old photographs",
+  "way": "What moves differently from its neighbours",
+  "seen": "2,296 objects within half a degree. The computer sorted 1,888 brightness curves, and the agent looked at 48 plots of 44 stars.",
+  "missing": "About 400 objects at the edge. The list SIMBAD answered only later.",
+  "odd": [
+   {
+    "where": [
+     "183.4521 +40.6640"
+    ],
+    "what": "A star whose place and motion Gaia cannot fit well. Its light jumps between two levels.",
+    "cause": "Most probably two stars close together. Gaia sometimes catches one of them and sometimes both. ZTF does not see the jumps.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "184.4370 +40.6603"
+    ],
+    "what": "Three entries on one spot, with three different motions.",
+    "cause": "Most probably two stars close together, listed three times. ZTF sees steady light, though one list, from Gaia, calls it variable.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "184.5204 +40.1603"
+    ],
+    "what": "The star that moves fastest across our picture: about 315 km a second, but only 5 towards us. 15 of the 780 other stars with a good distance are faster in km a second.",
+    "cause": "Most probably a star from the outer part of our galaxy, passing through. Such speeds are normal for them. Its age and origin were not measured. A photograph from 1955, measured later the same evening, fits this motion. Its fast motion was already known.",
+    "state": "explained"
+   }
+  ]
+ },
+ {
+  "look": 2,
+  "title": "A pair like a clock, a zigzag from the camera and a slow wave",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "30 December 2026: SIMBAD was asked again; for the third thing it names a second possible cause, which was added. “Nothing is left unexplained” was taken out of the summary. The rating of the third thing was changed from weak to not settled. 31 December 2026: corrected after another AI had searched this report for faults. The rhythm of 22.7 days was taken back. 31 December 2026, second look: the third thing was looked at again with Gaia DR4 and ZTF. It is probably more than one star; the slow wave stays not settled.",
+  "place": "44.0717 +36.7428",
+  "shape": "circle",
+  "size": 0.5,
+  "drawn": "NEOWISE, infrared over time",
+  "used": "NEOWISE, infrared over time. For the comparison: ZTF and Gaia DR4",
+  "way": "What is too regular",
+  "seen": "242 bright objects within half a degree, measured from February 2014 to 2024. The computer searched all of them for a rhythm, and the agent looked at about 45 curves.",
+  "missing": "All fainter objects. The list SIMBAD answered only later.",
+  "odd": [
+   {
+    "where": [
+     "44.1002 +36.6424"
+    ],
+    "what": "A star that goes up and down like a clock, every 2 hours 52 minutes, for ten years.",
+    "cause": "Known: two stars that touch each other and take turns in front. ZTF shows the same.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "The whole field"
+    ],
+    "what": "Nearly all quiet stars are a little fainter at every second visit.",
+    "cause": "Most probably the telescope, not the stars. For one of the two infrared colours the manual names a cause: the camera changes with its temperature over the year. We did not test that. For the other colour the cause is open.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "43.6029 +36.8483"
+    ],
+    "what": "A slow wave over about ten years. Our search also gave a weak rhythm of 22.7 days, but that was most probably a false one.",
+    "cause": "Second look, 31 December 2026: Most probably two or more stars that look like one: together too bright for one star, and Gaia sees a second peak of light in 23% of its pictures. That does not explain the slow wave. Dark spots would fit; ZTF shows a 2.71-day rhythm, but Gaia does not confirm it. ZTF shows almost no swing (0.002 mag) at the listed period of a pair.",
+    "state": "not_settled",
+    "open": "A star, probably more than one, that changes slowly over years. Perhaps dark spots. Not settled."
+   }
+  ]
+ },
+ {
+  "look": 3,
+  "title": "A line from 1976, a swelling giant star and a galaxy",
+  "second": [
+   "We gave Codex, an AI of another company, a small piece of sky with the line in it, and the raw numbers of the 1976 plate only. We did not say what we had seen. It was told not to read our notes, but nothing made that impossible. It named the line first.",
+   "It also thinks that a flaw of the plate, the copy or the scan is most likely. It first gave percentages and later took them back, because the data do not allow such precision. Two AIs that agree are not a proof.",
+   "Then we told it our explanation and asked it to break it. It says that “not settled” is right. It measured the line as narrower than the stars, which would speak for a flaw: 0.69 of the width of a star. Our own check gives 0.84, and 26 of 166 stars are as narrow. The measurement in Figure 3.2 gives about 0.94 of the width of weak stars. So this is only a weak hint. It also named a cause that we had not: pressure on the plate before it was developed. A second scan of the plate, or a look at the glass itself, could help to decide.",
+   "It also listed 14 faint spots that are on one plate only, and thinks most are ordinary stars. We have not followed them up.",
+   "It also found a short line that we had missed, about 12 arcsec long, on the plate of 1982 (212.0788 -46.4448). We checked it the same evening. The same plate was scanned a second time, in Edinburgh, and that scan shows the stars but no line. So it is most probably a flaw of one scan or copy, not something in the sky."
+  ],
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "30 December 2026: a second look by Codex was added. Later its description was corrected: what Codex was given, the 14 faint spots, and how sure the cause of the short line is. SIMBAD was asked again. The second round with Codex was added. The likely cause was changed from “dirt or a scratch” to “a flaw of the plate or the scan”. 31 December 2026: corrected after another AI had searched this report for faults.",
+  "place": "211.9296 -46.6585",
+  "shape": "square",
+  "size": 1,
+  "drawn": "Old photographs",
+  "used": "Three photographs from 1976, 1982 and 1993. For the comparison: the SuperCOSMOS archive",
+  "way": "The strangest shape or pattern",
+  "seen": "One square degree, looked at by eye. It holds tens of thousands of stars, so a faint small shape is easily missed.",
+  "missing": "The Harvard photographs were not looked at. The list SIMBAD answered only later.",
+  "odd": [
+   {
+    "where": [
+     "212.0865 -46.4848"
+    ],
+    "what": "A thin, even line on the photograph from 1976. It is not on the later ones.",
+    "cause": "Probably a flaw of the plate or the scan. An asteroid is not ruled out. We found no second picture from that night. A flash from a turning satellite was not tested. Seen only once, so we cannot confirm it.",
+    "state": "not_settled"
+   },
+   {
+    "where": [
+     "212.0998 -46.5973"
+    ],
+    "what": "A star that is very bright in the infrared picture and ordinary in the others.",
+    "cause": "Known: a red giant star that swells and shrinks, with a period of 317 days.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "212.5154 -46.2237"
+    ],
+    "what": "A ragged, bluish cloud just above the brightest star.",
+    "cause": "Known: the galaxy ESO 271-G 018.",
+    "state": "explained"
+   }
+  ]
+ },
+ {
+  "look": 4,
+  "title": "A few bad pictures, a pair that fades and a probable quasar",
+  "looked": "30 December 2026",
+  "version": "0.97, 31 December 2026",
+  "changes": "30 December 2026: corrected: Gaia does not show the slow fading of the pair, only a fainter last year. The comparison of the third thing in the shared years was added to the text. SIMBAD was asked again. 31 December 2026: corrected after another AI had searched this report for faults. 31 December 2026, follow-up: the fading was measured again against 100 like stars. It is real. The cause changed from “weak: growing spots” to “not settled”.",
+  "place": "139.5519 -15.8850",
+  "shape": "circle",
+  "size": 0.5,
+  "drawn": "Hubble or Euclid pictures",
+  "used": "Gaia DR4, compared with ZTF. We found no Hubble or Euclid picture within half a degree, so the next kind on the list was taken",
+  "way": "Two archives that contradict each other about the same object",
+  "seen": "8,855 objects within half a degree. The brightness of 7,005 was compared between the two archives, and the agent looked at 42 curves.",
+  "missing": "About half of the Gaia brightness curves, to keep the download small. SIMBAD answered only later, and another service, VizieR, stopped part of the way.",
+  "odd": [
+   {
+    "where": [
+     "140.0303 -16.0779"
+    ],
+    "what": "Gaia calls this star very calm. ZTF calls it restless.",
+    "cause": "Most probably a few bad pictures in ZTF; we did not open the pictures. Without six points it is nearly as calm there too. One more point, too faint, is not explained.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "139.9510 -15.7192"
+    ],
+    "what": "A star with deep dips, and its steady light sinks at the end.",
+    "cause": "Second look, 31 December 2026: Open. Known: two stars that pass in front of each other. Their steady light fell by about a tenth from 2018 to 2025. We measured 100 like stars in the same part of the camera: none changed as much, so the fading is real. The pair also shows a small wave in step with its orbit, likely from dark spots. What makes the slow fading is not settled: spots, dust and a fading third star are open. We found no description of it, but we could not ask the main library of papers and many Gaia tables. So we do not claim that it is new.",
+    "state": "not_settled",
+    "open": "A known pair of stars that lost about a tenth of its light in seven years. The fading is real. Its cause is not settled: spots, dust or a fading third star."
+   },
+   {
+    "where": [
+     "139.4482 -16.3162"
+    ],
+    "what": "ZTF sees this object clearly brighter than Gaia does.",
+    "cause": "Most probably a quasar, the bright centre of a far galaxy. Quasars change over the years, and the two archives looked in partly different years. The Gaia curve was not loaded during the look. Added later: with an estimate for the years both archives share, the difference mostly goes away.",
+    "state": "explained"
+   }
+  ],
+  "second": [
+   "We gave Codex, an AI of another company, the measurements of 41 stars under random numbers. Ours was one of them. We did not say so. It named one star only, and it was ours: it found the dips and the slow fading, 0.014 magnitudes a year in red and 0.019 in green. No other star changed by more than 0.006 a year. It says that the behaviour is convincing and the cause uncertain. It used the same measurements of the same camera, so this checks our counting, not the camera."
+  ]
+ },
+ {
+  "look": 5,
+  "title": "One rhythm in 32 Gaia entries, a blue star and three quick pairs",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "30 December 2026: corrected: the stars with the same rhythm are not all over the field, but nearly all in the half whose curves were loaded; 32 is now used everywhere. How weak a rhythm ZTF would show was added. SIMBAD was asked again. “Nothing is left unexplained” was taken out of the summary. 31 December 2026: corrected after another AI had searched this report for faults.",
+  "place": "81.0716 +7.7861",
+  "shape": "circle",
+  "size": 0.5,
+  "drawn": "Gaia DR4, brightness over time",
+  "used": "Gaia DR4, brightness over time. For the comparison: ZTF and TESS",
+  "way": "What is too regular",
+  "seen": "12,645 objects on a map. The computer loaded 5,825 brightness curves and searched the 311 restless ones for a rhythm. The agent looked at 36.",
+  "missing": "About half of the brightness curves, to keep the download small. The list SIMBAD answered only later.",
+  "odd": [
+   {
+    "where": [
+     "81.3835 +7.5845",
+     "81.2842 +7.7416",
+     "81.4987 +7.6113",
+     "and 29 more"
+    ],
+    "what": "The same rhythm of 31.4 days in 32 Gaia entries (two of them lie so close together that they may be one star), far apart from each other, nearly all in the half of the field whose curves we loaded.",
+    "cause": "Most probably the way Gaia turns while it looks. ZTF does not show the rhythm in the two stars we tested.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "81.5094 +7.8817"
+    ],
+    "what": "A bright blue star that swings very smoothly, every 1.264 days.",
+    "cause": "Known: the star HD 243635 has unusual chemistry, and a list gives the same rhythm. Such stars have patches that turn in and out of view. The patches themselves were not seen. TESS shows the same swing.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "81.1622 +7.6370",
+     "81.2725 +7.6709",
+     "81.2092 +7.5517"
+    ],
+    "what": "Three stars close together with almost the same very short rhythm, about three and a half hours.",
+    "cause": "Probably three ordinary pairs of stars that eclipse each other. Whether they touch is not known. That they lie close together may be chance; we did not calculate it.",
+    "state": "explained"
+   }
+  ]
+ }
+]

@@ -1,0 +1,7 @@
+# thing 3 of look 15: what the archives have at 41.26321 +1.74944: SPHEREx, Spitzer, deeper pictures (Legacy DR11, HSC), radio (RACS, VLASS), X-rays, Herschel
+import runpy,pathlib,re; N=runpy.run_path(str(pathlib.Path(__file__).with_name('follow-up-net.py'))); tap,get=N['tap'],N['get']; r,d=41.26321,1.74944
+def p(t,x,n=1800): print('\n##',t,'\n',(x if x is not None else 'NO ANSWER')[:n])
+p('IRSA tables',tap(N['IRSA'],'irsa_tables.csv',"SELECT table_name FROM TAP_SCHEMA.tables WHERE table_name LIKE '%spherex%' OR table_name LIKE '%euclid%' OR table_name LIKE '%spitzer%' OR table_name LIKE '%herschel%' OR table_name LIKE 'spies%' OR table_name LIKE 'shela%'"),2500)
+p('Legacy DR11',tap(N['DL'],'ls11_15.csv',f"SELECT ra,dec,type,dered_mag_g,dered_mag_r,dered_mag_i,dered_mag_z,dered_mag_w1,dered_mag_w2,dered_mag_w3,snr_g,snr_r,snr_z,snr_w1,snr_w2,snr_w3,shape_r FROM ls_dr11.tractor WHERE 't'=Q3C_RADIAL_QUERY(ra,dec,{r},{d},0.002)"))
+p('CASDA RACS',(lambda b:b and b.decode('utf8','replace'))(get('https://casda.csiro.au/casda_vo_tools/tap/sync','casda15.csv',dict(REQUEST='doQuery',LANG='ADQL',FORMAT='csv',QUERY=f"SELECT table_name FROM tap_schema.tables WHERE table_name LIKE '%racs%' OR table_name LIKE '%emu%' OR table_name LIKE '%wallaby%'"))),3000)
+p('SPHEREx pictures',(lambda b:b and b.decode('utf8','replace'))(get('https://irsa.ipac.caltech.edu/SIA','spherex_sia15.csv',dict(COLLECTION='spherex_qr2',POS=f'circle {r} {d} 0.001',RESPONSEFORMAT='CSV'),timeout=180)),1500)

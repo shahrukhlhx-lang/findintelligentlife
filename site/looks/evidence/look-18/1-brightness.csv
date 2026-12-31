@@ -1,0 +1,11 @@
+survey,pass_or_kind,year,frequency_ghz,sharpness_arcsec,brightness_mjy_per_beam,noise_mjy,what
+VLASS,1.1,2018.12,3.0,2.5,1.05,0.12,measured
+VLASS,2.1,2020.85,3.0,2.5,1.20,0.15,measured
+VLASS,3.1,2023.44,3.0,2.5,1.20,0.13,measured
+VLASS,4.1,2026.07,3.0,2.5,1.39,0.14,measured
+RACS low1,list,2019.32,0.8875,25,1.35,,"not in the list: limit, 5 times the noise"
+RACS low2,list,,0.8875,12.5,0.89,,"not in the list: limit, 5 times the noise"
+RACS mid,list,2021.08,1.3675,9,0.86,,"not in the list: limit, 5 times the noise"
+RACS high,list,,1.6555,9.4,0.98,,"not in the list: limit, 5 times the noise"
+RACS low1,picture,2019.32,0.8875,25,0.17,0.23,"measured in the picture on 31 December 2026, corrected by 1.09"
+RACS mid,picture,2021.08,1.3675,9,0.45,0.17,"measured in the picture on 31 December 2026, corrected by 1.11"

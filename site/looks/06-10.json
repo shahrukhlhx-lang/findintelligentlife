@@ -1,0 +1,219 @@
+[
+ {
+  "look": 6,
+  "title": "A star that slowly brightens, a restless blue dot and twin stars",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "30 December 2026: first version for the site. Against our note of the look: the \"bowl\" of the first star is mostly the drift of the camera; the second is a quasar candidate, not a known quasar; SIMBAD was asked again. 31 December 2026: numbers and ratings were corrected after another AI had searched this report for faults.",
+  "place": "6.3023 -12.5024",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "NEOWISE, infrared over time",
+  "used": "NEOWISE, infrared over time. For the comparison: ZTF, Gaia DR4, Pan-STARRS and Legacy Surveys",
+  "way": "The strangest shape or pattern",
+  "seen": "332,978 single measurements in a circle of 0.2 degrees, December 2013 to June 2024. The computer grouped them into 2,165 objects. The agent looked at 85 curve plots; some objects may be there twice.",
+  "missing": "Curves of about 2,000 objects that are too faint for this. SIMBAD answered only later.",
+  "odd": [
+   {
+    "where": [
+     "6.33235 -12.55082"
+    ],
+    "what": "A star whose infrared light seemed to sink for four years and then come back.",
+    "cause": "Perhaps magnetic spots on a cool star that turns once in 0.26 days: fewer dark ones, or more bright ones. Neither was measured. When we take out the drift that all stars here share, a slow rise is left, not a bowl. ZTF sees this rise too.",
+    "state": "explained",
+    "open": "A star that has slowly grown brighter since about 2019, seen by two archives. Perhaps magnetic spots. That is only our guess."
+   },
+   {
+    "where": [
+     "6.45442 -12.44977"
+    ],
+    "what": "A lonely blue dot that falls, climbs for five years and falls again. In the infrared it is very red.",
+    "cause": "Most probably a quasar, the bright middle of a far galaxy. Quasars swing like this. It is on two lists of quasar candidates, but we found no full spectrum.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "6.21854 -12.63295"
+    ],
+    "what": "The only bright object here whose shape does not fit a single point.",
+    "cause": "Two red dwarf stars side by side, equally bright, 5.3 arcsec apart. For the infrared telescope they melt into one long blur. That is proven. That they belong together is only most probable.",
+    "state": "explained"
+   }
+  ]
+ },
+ {
+  "look": 7,
+  "title": "A probable flaw on an old plate, a fading dot and a probable glow in the camera",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "30 December 2026: first version for the site. Against our note of the look: two more plates were compared, one of them made six weeks before; the glow was measured in 16 raw pictures; SIMBAD was asked again. 31 December 2026: numbers and ratings were corrected after another AI had searched this report for faults.",
+  "place": "283.2123 +56.5359",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "ZTF, brightness over time",
+  "used": "ZTF, brightness over time, and old photographs. For the comparison: Pan-STARRS and Gaia DR4",
+  "way": "What changed between the oldest and the newest record",
+  "seen": "7,521 entries of the ZTF table in a circle of 0.2 degrees. All were ranked by change; the agent looked at the curves of the 10 strongest and of 28 random ones, and at old photographs of the field.",
+  "missing": "The first and the last season of every star: the archive did not deliver them. SIMBAD answered only later.",
+  "odd": [
+   {
+    "where": [
+     "283.3030 +56.4510"
+    ],
+    "what": "A white folded ribbon, about 35 arcsec tall, on one old photograph and on no other.",
+    "cause": "Most probably a flaw of the plate, its copy or the scan. The same place is empty on a plate made six weeks earlier and on all others we opened. Seen only once, so we cannot confirm it.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "282.89785 +56.62283"
+    ],
+    "what": "A lonely bluish dot that fades for six years and then brightens by about 29% in one year.",
+    "cause": "Most probably a quasar, the bright middle of a far galaxy. Quasars swing like this. No full spectrum was found.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "283.52183 +56.54956"
+    ],
+    "what": "A point that jumps between magnitude 17.7 and 21.2 from night to night.",
+    "cause": "Most probably light inside the camera. On some nights a glow lies over the place and disturbs the measurement. Where it comes from was not found. Under it is only a faint dot, which another survey sees at about 21.",
+    "state": "explained"
+   }
+  ]
+ },
+ {
+  "look": 8,
+  "title": "Probably the glow of our own air, an echo in the chip and a particle hit",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "30 December 2026: first version for the site. Against our note of the look: the glow is in four pictures, not two; the echo comes from another star than we thought; the patch and the disc are marks of the archive, not light. 31 December 2026: numbers and ratings were corrected after another AI had searched this report for faults.",
+  "place": "289.0533 -44.7888",
+  "shape": "square",
+  "size": 0.2,
+  "drawn": "SPHEREx, infrared colours",
+  "used": "SPHEREx DR1. For the comparison: the handbook of the telescope",
+  "way": "What moves differently from its neighbours",
+  "seen": "112 of the 259 pictures of this place, August 2025 to May 2026, in six cameras. The agent looked at 6 average pictures, 30 single ones and the 18 strongest flashes.",
+  "missing": "147 pictures: the internet broke during the download. The corners of the drawn circle outside the square.",
+  "odd": [
+   {
+    "where": [
+     "The lower half of the picture of 15 September 2025"
+    ],
+    "what": "The sky itself glows in part of a picture, with a soft edge, about eight times as bright as normal.",
+    "cause": "Most probably the air of our own Earth. Helium high above the ground shines at 1.083 micrometres, and the glow lies close to that. The handbook of the telescope describes such a glow. Our pictures do not separate the line itself.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "289.0613 -44.8195"
+    ],
+    "what": "A small patch that keeps its place on the sky in every spring picture of camera 1, but is absent in September.",
+    "cause": "An electric echo in the camera. A bright star leaves a false copy 32 rows further on the chip. The archive marks it with a warning.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "289.0631 -44.8297"
+    ],
+    "what": "A big round white disc in one picture. Four minutes later it is gone. The white was a warning mark of the archive that our own program had painted.",
+    "cause": "Most probably a strong particle that hit the camera. The disc is the area that the archive marks as spoiled around such a hit. Seen only once, so we cannot confirm it.",
+    "state": "explained"
+   }
+  ]
+ },
+ {
+  "look": 9,
+  "title": "A pulsing star with two rhythms, a probable pair and a star too bright for its colour",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "30 December 2026: first version for the site. Against our note of the look: the first star is probably a pulsing star, not two touching ones; the third is not settled, where we had written “probably young”; SIMBAD was asked again. 31 December 2026: a second look by Codex was added. 31 December 2026: numbers and ratings were corrected after another AI had searched this report for faults. The second rhythm of the first star was added. 31 December 2026, second look: the third thing goes from not settled to weak: perhaps a young star.",
+  "place": "59.7401 +36.7843",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "Hubble or Euclid pictures",
+  "used": "Gaia DR4, brightness over time in three colours. We found no Hubble or Euclid picture here, so the first kind on the list was taken. For the comparison: ZTF",
+  "way": "The strangest colour",
+  "seen": "2,539 stars in a circle of 0.2 degrees. For 2,063 the brightness over time was loaded in three colours. The agent looked at 57 curves.",
+  "missing": "476 stars, most of them thrown out by our rules. SIMBAD answered only later.",
+  "odd": [
+   {
+    "where": [
+     "59.51052 +36.81933"
+    ],
+    "what": "A star that turns bluer each time it gets brighter, every 4.8 hours.",
+    "cause": "Most probably a star that swells and shrinks. The lists disagree: one calls it two stars that touch, two others a pulsing star. Its light has a second rhythm. Others may have seen it before us; we could not check most lists. A pulsing star can have that; a touching pair alone would not normally.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "59.71770 +36.69153"
+    ],
+    "what": "A very red star that jumps by half a magnitude in Gaia, while stars like it are steady.",
+    "cause": "Most probably two stars very close together. What Gaia measures depends on the direction in which it passes over them. ZTF sees steady light.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "59.58384 +36.83328"
+    ],
+    "what": "The reddest star here, and much too bright for its colour.",
+    "cause": "Second look, 31 December 2026: Perhaps a young star that is still large. 41 red stars around it share its motion. Of eight comparison samples six had 4 or fewer, two had 10 and 31. By the limit we set before, this one sign counts as weak. Later we saw a second: Gaia’s youth mark, from its red light, is at the highest value. A second star may add light. A spectrum would decide.",
+    "state": "explained",
+    "open": "A red star that is about two magnitudes too bright for its colour. Perhaps a young star; the proof is weak."
+   }
+  ],
+  "second": [
+   "We gave Codex, an AI of another company, a table of 7,547 stars without names or places. We did not say that one of them was ours. It named our star among the three that are most too bright for their colour. It sees the same possible causes: dust in front of it, or a young star that is still large. Two equal stars are not enough. At that time it stayed not settled; after our own second look it is “weak”.",
+   "For the first star we gave Codex only the times and the changes of light. We did not say what we had found. It found the same two rhythms, and mixtures of both, and says: likely one pulsing star."
+  ]
+ },
+ {
+  "look": 10,
+  "title": "A probable white dwarf, two faint red stars and a line in the chip",
+  "looked": "30 December 2026",
+  "version": "0.97, 31 December 2026",
+  "changes": "30 December 2026: first version for the site. Against our note of the look: the two faint stars are not settled, because error of measurement is possible but not shown; SIMBAD was asked again and lists the blue star as a candidate. 31 December 2026: a second look by Codex was added. 31 December 2026: numbers and ratings were corrected after another AI had searched this report for faults. 31 December 2026, follow-up: the errors of the two faint stars were counted wrongly and are corrected; a red star that Codex had found was measured again and is likely a pair; a fourth red star was added.",
+  "place": "296.9342 -56.3008",
+  "shape": "square",
+  "size": 0.4,
+  "drawn": "Pan-STARRS or Legacy Survey pictures",
+  "used": "Legacy Surveys DR10; Pan-STARRS does not reach so far south. For the comparison: Gaia DR3 and DR4",
+  "way": "The strangest colour",
+  "seen": "The whole square of 0.4 degrees by eye. The computer sorted 6,821 spots by colour, and the agent looked at 48 extremes and 30 random ones. Then the measured colours of 2,864 clean stars.",
+  "missing": "Objects with warning marks and stars without a picture in all three colours. No ultraviolet picture could be loaded. SIMBAD answered only later.",
+  "odd": [
+   {
+    "where": [
+     "296.84655 -56.13212"
+    ],
+    "what": "The bluest star of all. It stands alone, far from the band where all others lie.",
+    "cause": "Most probably a white dwarf, the small hot core that is left when a star like the Sun has burnt out. No spectrum was found.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "297.03141 -56.25604",
+     "296.81788 -56.46601"
+    ],
+    "what": "Two very faint stars, very red in the infrared but with too much green light.",
+    "cause": "Several causes are open: errors of measurement at the limit of the pictures, mixed light, a change between exposures, or a red dwarf with a small white dwarf beside it.",
+    "state": "not_settled",
+    "open": "Two very faint red stars with too much green light. Perhaps errors of measurement, mixed light, a change between exposures, or a small white dwarf beside each. Not settled."
+   },
+   {
+    "where": [
+     "296.6220 -56.2698"
+    ],
+    "what": "A straight thin line, about 20 arcsec long, in red light only.",
+    "cause": "Most probably the track of a particle that went through the chip of the camera. The line is much sharper than any star. Seen only once, so we cannot confirm it.",
+    "state": "explained"
+   }
+  ],
+  "second": [
+   "We gave Codex, an AI of another company, the table of colours without places. We did not say which stars we meant. It named the bluest star first, as we did. It did not name our two faint red stars. Measured against the stated errors, 14 and 31 other stars are stranger. That ranking cannot say why they look unusual. Noise at the limit of the green picture, mixed light, a change between two exposures or a hot companion could each do it. They stay not settled.",
+   "It found four other stars that are stranger than our two. We looked at them the same night. Two have a close neighbour whose light may disturb the measurement. One is a faint point that may be a quasar. One is a red star with twice the green light of its like (296.84994 -56.43883). Four nights and a second telescope show it. Likely it is a red dwarf with a white dwarf beside it; a spectrum is missing. Gaia lists a rhythm of 10.5 hours, probably the turning of the red star. In the lists that answered, no one names it as a pair; the main list of such pairs was not in the copy we asked. The other three are not explained.","In the follow-up we found one more of this kind (296.63567 -56.41587): 2.4 times the usual green light in all four pictures, and a second telescope agrees. Likely it is a pair like the first. We chose it afterwards, as the most extreme of 806 red stars. Later we gave Codex 76 faint red stars under random numbers. It named one clear case, the star it had found before. From its colours alone it said: probably a red dwarf, possibly with a white dwarf. That is more careful than our “likely”. The star we found afterwards was not among the 76. Our look missed these red stars and the other three because it did not weigh the colours with their errors."
+  ]
+ }
+]

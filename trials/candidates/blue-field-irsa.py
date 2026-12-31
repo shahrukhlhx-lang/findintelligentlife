@@ -1,0 +1,4 @@
+# Gaia DR3 at IRSA: all sources within 0.07 degrees (neighbours, mean motion of the field, density as in the white dwarf paper), with the columns the limits of both lists need
+import runpy,pathlib; N=runpy.run_path(str(pathlib.Path(__file__).with_name('blue-net.py'))); get=N['get']
+q="SELECT source_id,ra,dec,parallax,parallax_error,pmra,pmra_error,pmdec,pmdec_error,ruwe,phot_g_mean_mag,bp_rp,ipd_frac_multi_peak,phot_bp_rp_excess_factor,astrometric_sigma5d_max,astrometric_excess_noise,astrometric_excess_noise_sig,phot_bp_n_obs,phot_rp_n_obs,ipd_gof_harmonic_amplitude,phot_g_mean_flux FROM gaia_dr3_source WHERE CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',265.416825,-48.048852,0.07))=1"
+a=get(N['IRSA'],'gaia3_field_irsa.csv',dict(QUERY=q,FORMAT='csv'),bad=N['err'],timeout=600,tries=1); print('field',a and a.count(b'\n')-1)

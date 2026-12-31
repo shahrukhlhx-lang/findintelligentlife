@@ -1,0 +1,4 @@
+source_of_distance,parallax_mas,error_mas,distance_parsec,speed_across_sky_km_s,speed_low,speed_high
+Gaia DR4,0.716,0.042,1397,556,525,591
+Gaia DR3,0.727,0.058,1376,548,507,596
+Gaia DR4 from colours (gspphot),,,1313,523,,

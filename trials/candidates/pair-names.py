@@ -1,0 +1,6 @@
+# papers and services by name: arXiv, ADS (needs a key, one try), ASAS-SN Sky Patrol (one try without account)
+import runpy,pathlib,re; N=runpy.run_path(str(pathlib.Path(__file__).with_name('pair-net.py'))); get,RA,DE=[N[k] for k in('get','RA','DE')]; import time
+for i,q in enumerate(('all:"5683319842414951936"','all:"J091948.23-154309.0"','all:"TIC 1342110"','abs:eclipsing AND abs:fading AND abs:ZTF','abs:"eclipsing binaries" AND abs:"long-term" AND abs:spots AND abs:ZTF')):
+    b=get('https://export.arxiv.org/api/query',f'arxiv{i}.xml',{'search_query':q,'max_results':'10'},timeout=60,tries=1); t=(b or b'').decode(); print(q,'answers:',re.findall(r'totalResults>(\d+)',t),[re.sub(r'\s+',' ',x) for x in re.findall(r'<title>(.*?)</title>',t,re.S)[1:]]); time.sleep(3)
+b=get('https://ui.adsabs.harvard.edu/search/','ads.html',{'q':'full:"5683319842414951936"'},timeout=60,tries=1); print('ADS',b and len(b), b and (b'5683319842414951936' in b), (b or b'')[:300])
+b=get('https://asas-sn.osu.edu/photometry','asassn.html',{'ra':RA,'dec':DE,'radius':'0.1','utf8':'1'},timeout=60,tries=1); t=(b or b'').decode('utf8','replace'); print('ASAS-SN',len(t),re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',t))[:700])

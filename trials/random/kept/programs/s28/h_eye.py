@@ -1,0 +1,14 @@
+# h_eye.py : eye.csv (class and reason for each of the 60), and numbers for the text
+import csv,numpy as np
+D={1:'pair|two stars 1-2 arcsec apart plus a third',2:'single, catalogue wrong|round alone; r picture gives a normal brightness',3:'pair|stretched, two stars',4:'pair|stretched, two stars',5:'pair|stretched, two stars',6:'pair|bright stretched, two stars',7:'pair|stretched, two stars',8:'single, catalogue wrong|round alone; r picture normal',9:'crowd|several stars within 3 arcsec',10:'pair|two stars, a scratch near by',11:'single, catalogue wrong|round alone; r picture normal',12:'pair|two stars',13:'galaxy|long orange blur, not a star; the catalogue cut it into pieces',14:'single, catalogue wrong|round alone; z picture normal',15:'pair|two equal stars',16:'pair|two stars 2 arcsec apart',17:'ray of bright star|on the spike of an overexposed star',18:'single, catalogue wrong|round alone; z picture normal',19:'pair|two stars seen in i, z, Y',20:'crowd|three or more stars',21:'crowd|three or more stars',22:'pair|two stars',23:'blue star|single, clean, blue in all colours; 7 arcsec north of a bright star',24:'blue star|single, blue; a faint red neighbour 1.4 arcsec west',25:'blue star|single, clean, faint',26:'red star|single, clean',27:'red star|single, clean',28:'red star|single, clean',29:'red star|single, clean',30:'red star|single; a neighbour 2 arcsec away'}
+P=list(csv.DictReader(open('picks.csv'))); W=csv.writer(open('eye.csv','w')); W.writerow('n ra dec class reason'.split()); c={}
+RN={33:'near an overexposed star',37:'neighbour 3 arcsec south',46:'crowded',53:'a blue scratch or trail passes, red neighbour touches',54:'blue neighbours touch',55:'neighbour touches',51:'bright, orange neighbour',43:'crowded',34:'between two bright stars'}
+for p in P:
+    n=int(p['n']); a,b=D[n].split('|') if n in D else ('ordinary star',RN.get(n,'round, usual colour')); W.writerow([n,p['ra'],p['dec'],a,b]); k=('extreme' if n<=30 else 'random',a); c[k]=c.get(k,0)+1
+print(c)
+z=np.load('rated.npz'); R=list(csv.DictReader(open('raw/decaps_box.csv'))); g=[(float(R[i]['mean_mag_g'])-float(R[i]['mean_mag_i']),R[i]['obj_id'],R[i]['ra'][:9],R[i]['dec'][:9],R[i]['mean_mag_r'],[R[i][f'mean_mag_{b}'] for b in'grizy'],R[i]['fracflux_avg_r']) for i in z['idx']]; g.sort()
+print('stars rated',len(g),'g-i below -0.3:',sum(x[0]<-.3 for x in g),'below 0:',sum(x[0]<0 for x in g),'below 0.3:',sum(x[0]<.3 for x in g),'median %.2f'%np.median([x[0] for x in g])); [print(*x) for x in g[:14]]
+K={r['obj_id']:r for r in R}
+for p in P[:25]:
+    r=K[p['obj_id']]; 
+    if int(p['n']) in(2,8,11,14,18,23,24,25): print(p['n'],'spread of single measurements in mag (g r i z Y)',[round(1.0857*float(r['stdev_'+b])/float(r['mean_'+b]),3) for b in'grizy'],'numbers',[r['nmag_ok_'+b] for b in'grizy'],'error',[round(1.0857*float(r['err_'+b])/float(r['mean_'+b]),3) for b in'grizy'])

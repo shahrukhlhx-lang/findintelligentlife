@@ -1,0 +1,6 @@
+number,gaia_dr4_source_id,g_magnitude,colour_bp_minus_rp,parallax_mas,error_mas,motion_mas_per_year,true_brightness_is,true_brightness_g,one_error_brighter,one_error_fainter,most_dust_dimming_mag,most_dust_reddening_mag
+1,5948552249243427456,17.09,-0.17,0.329,0.055,3.1,measured,4.68,4.28,5.01,0.51,0.25
+2,5948269606056328704,18.88,-0.30,0.248,0.161,5.1,faintest value that Gaia allows (3 errors),8.20,,,0.51,0.25
+3,5948368081061985536,19.71,-0.10,-0.266,0.287,13.1,faintest value that Gaia allows (3 errors),8.59,,,0.51,0.25
+4,5948454873788423296,19.90,-0.07,2.720,0.349,12.0,measured,12.07,11.77,12.33,0.51,0.25
+5,5948456007625972224,19.91,0.11,2.798,0.358,19.0,measured,12.15,11.85,12.41,0.51,0.25

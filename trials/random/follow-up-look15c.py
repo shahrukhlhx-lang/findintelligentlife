@@ -1,0 +1,6 @@
+import runpy,pathlib; N=runpy.run_path(str(pathlib.Path(__file__).with_name('follow-up-net.py'))); X=runpy.run_path(str(pathlib.Path(__file__).with_name('follow-up-lists.py'))); tap=N['tap']; r,d=41.26321,1.74944
+def p(t,x,n=1600): print('\n##',t,'\n',(x if x is not None else 'NO ANSWER')[:n],flush=True)
+p('photo-z DR10',tap(N['DL'],'pz10_15.csv',f"SELECT t.ra,t.dec,p.z_phot_mean,p.z_phot_l95,p.z_phot_u95,p.z_phot_mean_i,p.z_phot_l95_i,p.z_phot_u95_i FROM ls_dr10.tractor AS t JOIN ls_dr10.photo_z AS p ON t.ls_id=p.ls_id WHERE 't'=Q3C_RADIAL_QUERY(t.ra,t.dec,{r},{d},0.002)"))
+p('SPHEREx, number of pictures',tap(N['IRSA'],'spherex_n15.csv',f"SELECT COUNT(*) AS n,MIN(t_min) AS first,MAX(t_max) AS last,obs_collection FROM spherex.obscore WHERE CONTAINS(POINT('ICRS',{r},{d}),s_region)=1 GROUP BY obs_collection",timeout=150))
+p('Herschel, Spitzer pointings at IRSA',tap(N['IRSA'],'seip_im15.csv',f"SELECT TOP 5 * FROM spitzer.seip_images WHERE CONTAINS(POINT('ICRS',{r},{d}),s_region)=1",timeout=60),900)
+s=X['show']; s('look9','V/164/dr5',5,'lamost'); s('look9','II/328/allwise',4,'allwise'); s('look9','II/246/out',4,'2mass'); s('look9','J/A+A/588/A103/cat2rxs',60,'2rxs'); s('look9','J/ApJ/917/21/table1',5,'kerr2021'); s('look9','J/ApJ/917/23/table1',5,'kerr'); s('look9','J/A+A/673/A114/members',5,'hunt'); s('look9','J/A+A/686/A42/members',5,'hunt2024')

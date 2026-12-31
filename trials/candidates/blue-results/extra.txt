@@ -1,0 +1,14 @@
+dust 0: as white dwarf T 11872 (11680 to 12466), chi2 3.8
+dust 0.05: as white dwarf T 13306 (12671 to 13972), chi2 2.4
+dust 0.1: as white dwarf T 14913 (14202 to 15917), chi2 1.4
+dust 0.15: as white dwarf T 17552 (16445 to 19354), chi2 0.8
+dust 0.19: as white dwarf T 20657 (19041 to 22778), chi2 0.5
+dust 0.22: as white dwarf T 23533 (21341 to 25949), chi2 0.4
+dust 0.25: as white dwarf T 26809 (24312 to 29561), chi2 0.4
+dust 0.28: as white dwarf T 31042 (27696 to 38364), chi2 0.4
+dust 0.3: as white dwarf T 37134 (30540 to 54901), chi2 0.4
+two nearest circles, 157 square degrees, G 19.2 to 20.0, good colour: 1220 stars bluer than 0.10; expected in the circle of the look: 0.98; bluer than -0.10: 0.59; of these moving 12 mas a year or more: 0.085; and with parallax below 0.6: 0.010
+far blue stars (parallax below 0.45, bluer than -0.05): 414 share moving faster than ours 0.019
+2.5 m mirror, half an hour, 5 angstrom, 20% of the light: signal to noise 31
+4 m mirror, half an hour, 5 angstrom, 20% of the light: signal to noise 52
+8 m mirror, half an hour, 5 angstrom, 20% of the light: signal to noise 107

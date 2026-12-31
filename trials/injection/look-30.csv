@@ -1,0 +1,33 @@
+look,signal,strength,unit,counted,found,places,share,low95,high95
+30,one_colour,0.02,magnitudes,all places,0,300,0.000,0.000,0.013
+30,one_colour,0.05,magnitudes,all places,0,300,0.000,0.000,0.013
+30,one_colour,0.1,magnitudes,all places,2,300,0.007,0.002,0.024
+30,one_colour,0.2,magnitudes,all places,36,300,0.120,0.088,0.162
+30,one_colour,0.3,magnitudes,all places,105,300,0.350,0.298,0.406
+30,one_colour,0.5,magnitudes,all places,149,300,0.497,0.440,0.553
+30,one_colour,1.0,magnitudes,all places,231,300,0.770,0.719,0.814
+30,one_colour,2.0,magnitudes,all places,236,300,0.787,0.737,0.829
+30,one_colour,0.02,magnitudes,only places that pass the rules for good data,0,242,0.000,0.000,0.016
+30,one_colour,0.05,magnitudes,only places that pass the rules for good data,0,242,0.000,0.000,0.016
+30,one_colour,0.1,magnitudes,only places that pass the rules for good data,2,242,0.008,0.002,0.030
+30,one_colour,0.2,magnitudes,only places that pass the rules for good data,36,242,0.149,0.109,0.199
+30,one_colour,0.3,magnitudes,only places that pass the rules for good data,105,242,0.434,0.373,0.497
+30,one_colour,0.5,magnitudes,only places that pass the rules for good data,149,242,0.616,0.553,0.675
+30,one_colour,1.0,magnitudes,only places that pass the rules for good data,231,242,0.955,0.920,0.974
+30,one_colour,2.0,magnitudes,only places that pass the rules for good data,236,242,0.975,0.947,0.989
+30,one_colour,0.02,magnitudes,"among the first three, all places",0,300,0.000,0.000,0.013
+30,one_colour,0.05,magnitudes,"among the first three, all places",0,300,0.000,0.000,0.013
+30,one_colour,0.1,magnitudes,"among the first three, all places",0,300,0.000,0.000,0.013
+30,one_colour,0.2,magnitudes,"among the first three, all places",9,300,0.030,0.016,0.056
+30,one_colour,0.3,magnitudes,"among the first three, all places",45,300,0.150,0.114,0.195
+30,one_colour,0.5,magnitudes,"among the first three, all places",114,300,0.380,0.327,0.436
+30,one_colour,1.0,magnitudes,"among the first three, all places",214,300,0.713,0.660,0.762
+30,one_colour,2.0,magnitudes,"among the first three, all places",236,300,0.787,0.737,0.829
+30,one_colour,0.02,magnitudes,"opened, limit not asked",0,300,0.000,0.000,0.013
+30,one_colour,0.05,magnitudes,"opened, limit not asked",0,300,0.000,0.000,0.013
+30,one_colour,0.1,magnitudes,"opened, limit not asked",12,300,0.040,0.023,0.069
+30,one_colour,0.2,magnitudes,"opened, limit not asked",106,300,0.353,0.301,0.409
+30,one_colour,0.3,magnitudes,"opened, limit not asked",161,300,0.537,0.480,0.592
+30,one_colour,0.5,magnitudes,"opened, limit not asked",213,300,0.710,0.656,0.758
+30,one_colour,1.0,magnitudes,"opened, limit not asked",236,300,0.787,0.737,0.829
+30,one_colour,2.0,magnitudes,"opened, limit not asked",238,300,0.793,0.744,0.835

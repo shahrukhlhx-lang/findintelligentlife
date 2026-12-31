@@ -1,0 +1,8 @@
+# small numbers for the report: dust that hot white dwarfs would need; what our choice of the bluest does; light left for a cool companion; light for a spectrum
+import runpy,pathlib,csv,numpy as np; P=pathlib.Path(__file__).resolve(); A=runpy.run_path(str(P.with_name('blue-light.py'))); R=A['R']; m=np.array([19.5769,19.8207,20.05,20.2332,20.3491]); e=np.hypot([.0046,.0066,.0115,.02,.0446],.015)
+for E in (0,.05,.1,.15,.19,.22,.25,.28,.30): c,T,_,X,_2=A['fit'](m,e,'white dwarf',E+.004,E-.004); ok=(X<X.min()+4).any(1); g=A['GR']['white dwarf'][0][ok]; print(f'dust {E}: as white dwarf T {T:.0f} ({g.min():.0f} to {g.max():.0f}), chi2 {c:.1f}')
+L=[]; [L.extend(csv.DictReader(open(p))) for p in (R/'irsa_0.csv',R/'irsa_1.csv')]; f=lambda k:np.array([float(x[k]) for x in L]); c,pm,p,s=f('bp_rp'),np.hypot(f('pmra'),f('pmdec')),f('parallax')+.03,f('parallax_error'); a=2*np.pi*25; k=.12566/a; far=(p<.6)
+print(f'two nearest circles, {a:.0f} square degrees, G 19.2 to 20.0, good colour: {len(L)} stars bluer than 0.10; expected in the circle of the look: {len(L)*k:.2f}; bluer than -0.10: {(c<-.1).sum()*k:.2f}; of these moving 12 mas a year or more: {((c<-.1)&(pm>12)).sum()*k:.3f}; and with parallax below 0.6: {((c<-.1)&(pm>12)&far).sum()*k:.3f}')
+q=(c<-.05)&(p<.45)&(s<.45); print('far blue stars (parallax below 0.45, bluer than -0.05):',q.sum(),'share moving faster than ours',np.mean(pm[q]>13.07).round(3))
+F=3631e-23*10**(-.4*19.58)/(6.626e-27*4500); 
+for D_ in(2.5,4,8): n=F*np.pi*(D_*50)**2*.8*.2*1800*5; sky=3631e-23*10**(-.4*22.3)/(6.626e-27*4500)*np.pi*(D_*50)**2*.8*.2*1800*5*1.5; print(f'{D_} m mirror, half an hour, 5 angstrom, 20% of the light: signal to noise {n/np.sqrt(n+sky+200):.0f}')

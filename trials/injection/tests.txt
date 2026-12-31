@@ -1,0 +1,144 @@
+Checks of 31 December 2026. 1. The look's own unchanged program on untouched copies: printed lists and tables of looks 13 (picked.csv), 19, 22, 24, 30 came out the same as the saved ones (two warning lines in the saved text of look 22 aside).
+2. Fast copy against the look's own unchanged program, places with made-up signals. The second tests of 13, 24, 30 (stronger signals) were not in the plan; added because the first ones held few hits.
+First test of look 13: 1 of 12 different (place 4356). Cause: my reading of the program's output asked for the limit of the same list, the plan asks for any written limit plus any opened list. Numbers were equal (5.707 spreads, 282.511 km/s). Test repaired, not the search; after it 0 of 12 different. The shares did not change.
+Look 19: the rhythm search was left out where the limit fails (cannot change a hit); this was decided before look 19 was run, only to save time. For those places 'opened' in look-19-places-*.csv is not exact.
+
+--- first test of 13, before the repair
+look 13 untouched data: fast copy gives the same lists as the look: True ; pool 4492
+motion 12 place 383 fast copy 0 own program 0 
+motion 25 place 4059 fast copy 0 own program 0 
+motion 12 place 2809 fast copy 0 own program 0 
+motion 25 place 689 fast copy 1 own program 1 
+motion 12 place 4356 fast copy 1 own program 0 DIFFERENT
+motion 25 place 3619 fast copy 1 own program 1 
+motion 12 place 1871 fast copy 0 own program 0 
+motion 25 place 1605 fast copy 0 own program 0 
+motion 12 place 2078 fast copy 0 own program 0 
+motion 25 place 830 fast copy 1 own program 1 
+motion 12 place 2925 fast copy 0 own program 0 
+motion 25 place 400 fast copy 0 own program 0 
+different 1 of 12
+--- test 12 12 2.txt
+look 13 untouched data: fast copy gives the same lists as the look: True ; pool 4492
+motion 50 place 3428 fast copy 1 own program 1 
+motion 100 place 1588 fast copy 1 own program 1 
+motion 50 place 4290 fast copy 1 own program 1 
+motion 100 place 4216 fast copy 1 own program 1 
+motion 50 place 1306 fast copy 1 own program 1 
+motion 100 place 2987 fast copy 1 own program 1 
+motion 50 place 4493 fast copy 1 own program 1 
+motion 100 place 2447 fast copy 1 own program 1 
+motion 50 place 1201 fast copy 1 own program 1 
+motion 100 place 2574 fast copy 1 own program 1 
+motion 50 place 3309 fast copy 1 own program 1 
+motion 100 place 3908 fast copy 1 own program 1 
+different 0 of 12
+--- test 12.txt
+look 13 untouched data: fast copy gives the same lists as the look: True ; pool 4492
+motion 12 place 383 fast copy 0 own program 0 
+motion 25 place 4059 fast copy 0 own program 0 
+motion 12 place 2809 fast copy 0 own program 0 
+motion 25 place 689 fast copy 1 own program 1 
+motion 12 place 4356 fast copy 1 own program 1 
+motion 25 place 3619 fast copy 1 own program 1 
+motion 12 place 1871 fast copy 0 own program 0 
+motion 25 place 1605 fast copy 0 own program 0 
+motion 12 place 2078 fast copy 0 own program 0 
+motion 25 place 830 fast copy 1 own program 1 
+motion 12 place 2925 fast copy 0 own program 0 
+motion 25 place 400 fast copy 0 own program 0 
+different 0 of 12
+--- 30_test_12_12_2.txt
+look 30 untouched data: fast copy gives the same lists as the look: True ; pool 1410
+one_colour 0.5 place 1310 fast copy 1 own program 1 
+one_colour 1 place 303 fast copy 1 own program 1 
+one_colour 0.5 place 436 fast copy 1 own program 1 
+one_colour 1 place 277 fast copy 1 own program 1 
+one_colour 0.5 place 242 fast copy 0 own program 0 
+one_colour 1 place 1426 fast copy 1 own program 1 
+one_colour 0.5 place 553 fast copy 1 own program 1 
+one_colour 1 place 1118 fast copy 1 own program 1 
+one_colour 0.5 place 1077 fast copy 1 own program 1 
+one_colour 1 place 804 fast copy 1 own program 1 
+one_colour 0.5 place 782 fast copy 1 own program 1 
+one_colour 1 place 353 fast copy 1 own program 1 
+different 0 of 12
+--- 24_test_12_12_2.txt
+AllWISE 3418 used stars 116 not alone 21
+look 24 untouched data: fast copy gives the same lists as the look: True ; pool 524
+extra_light 50 place (2437, 'D4') fast copy 0 own program 0 
+extra_light 100 place (2029, 'D6') fast copy 1 own program 1 
+extra_light 50 place (2661, 'D2') fast copy 1 own program 1 
+extra_light 100 place (2177, 'D2') fast copy 1 own program 1 
+extra_light 50 place (2564, 'D4') fast copy 1 own program 1 
+extra_light 100 place (2431, 'D3') fast copy 1 own program 1 
+extra_light 50 place (2431, 'D2') fast copy 1 own program 1 
+extra_light 100 place (2482, 'D3') fast copy 1 own program 1 
+extra_light 50 place (944, 'D2') fast copy 1 own program 1 
+extra_light 100 place (1920, 'D4') fast copy 1 own program 1 
+extra_light 50 place (1577, 'D6') fast copy 1 own program 1 
+extra_light 100 place (1002, 'D2') fast copy 1 own program 1 
+different 0 of 12
+--- 22_test_12.txt
+look 22 untouched data: fast copy gives the same lists as the look: True ; pool 461
+wave 2 place 354 fast copy 0 own program 0 
+flash 30 place 139 fast copy 0 own program 0 
+wave 5 place 163 fast copy 1 own program 1 
+flash 100 place 45 fast copy 0 own program 0 
+wave 2 place 31 fast copy 0 own program 0 
+flash 30 place 167 fast copy 0 own program 0 
+wave 5 place 78 fast copy 0 own program 0 
+flash 100 place 79 fast copy 0 own program 0 
+wave 2 place 224 fast copy 0 own program 0 
+flash 30 place 89 fast copy 0 own program 0 
+wave 5 place 250 fast copy 1 own program 1 
+flash 100 place 86 fast copy 0 own program 0 
+different 0 of 12
+--- 19_test_6.txt
+look 19 untouched data: fast copy gives the same lists as the look: True ; pool 447
+dips 10 place 162 fast copy 0 own program 0 
+fading 5 place 144 fast copy 0 own program 0 
+dips 20 place 351 fast copy 0 own program 0 
+fading 10 place 459 fast copy 1 own program 1 
+dips 10 place 51 fast copy 0 own program 0 
+fading 5 place 410 fast copy 0 own program 0 
+different 0 of 6
+--- 19_test_6_6.txt
+look 19 untouched data: fast copy gives the same lists as the look: True ; pool 447
+dips 20 place 280 fast copy 0 own program 0 
+fading 10 place 261 fast copy 1 own program 1 
+dips 10 place 46 fast copy 0 own program 0 
+fading 5 place 425 fast copy 0 own program 0 
+dips 20 place 97 fast copy 0 own program 0 
+fading 10 place 25 fast copy 1 own program 1 
+different 0 of 6
+
+3. Results (share found in %, by strength)
+look 13 motion | all places | half 22.3 | 90% 47.1 | 3:0 6:0 12:2 25:59 50:93 100:93 200:93
+look 13 motion | only places that pass the rules for good data | half 21.4 | 90% 41.4 | 3:0 6:0 12:2 25:63 50:100 100:100 200:100
+look 13 motion | among the first three, all places | half 61.3 | 90% 96.6 | 3:0 6:0 12:0 25:2 50:32 100:93 200:93
+look 13 motion | opened, limit not asked | half 22.3 | 90% 47.1 | 3:0 6:0 12:2 25:59 50:93 100:93 200:93
+look 19 dips | all places | half never reached | 90% never reached | 1:1 2:2 5:3 10:6 20:11 40:17 60:21 90:29
+look 19 dips | only places that pass the rules for good data | half never reached | 90% never reached | 1:1 2:2 5:4 10:7 20:13 40:20 60:24 90:33
+look 19 dips | among the first three, all places | half never reached | 90% never reached | 1:0 2:0 5:0 10:1 20:5 40:9 60:12 90:16
+look 19 dips | opened, limit not asked | half never reached | 90% never reached | 1:1 2:2 5:3 10:6 20:11 40:17 60:21 90:29
+look 19 fading | all places | half 15.8 | 90% never reached | 0.5:0 1:4 2:10 5:22 10:38 20:56 40:80 60:84
+look 19 fading | only places that pass the rules for good data | half 12.3 | 90% 37.4 | 0.5:0 1:5 2:11 5:25 10:44 20:65 40:93 60:97
+look 19 fading | among the first three, all places | half 24.4 | 90% never reached | 0.5:0 1:1 2:5 5:13 10:24 20:42 40:70 60:80
+look 19 fading | opened, limit not asked | half 15.8 | 90% never reached | 0.5:0 1:4 2:10 5:22 10:38 20:56 40:80 60:84
+look 22 wave | all places | half 5 | 90% never reached | 0.3:3 1:16 2:29 5:50 10:67 20:74 40:79
+look 22 wave | only places that pass the rules for good data | half 3.6 | 90% 26.6 | 0.3:4 1:19 2:34 5:59 10:80 20:87 40:94
+look 22 wave | among the first three, all places | half 5.44 | 90% never reached | 0.3:3 1:14 2:27 5:48 10:64 20:73 40:77
+look 22 wave | opened, limit not asked | half 5 | 90% never reached | 0.3:3 1:16 2:29 5:50 10:67 20:74 40:79
+look 22 flash | all places | half never reached | 90% never reached | 3:0 10:0 30:0 100:0 300:0 1000:0
+look 22 flash | only places that pass the rules for good data | half never reached | 90% never reached | 3:0 10:0 30:0 100:0 300:0 1000:0
+look 22 flash | among the first three, all places | half never reached | 90% never reached | 3:0 10:0 30:0 100:0 300:0 1000:0
+look 22 flash | opened, limit not asked | half never reached | 90% never reached | 3:0 10:0 30:0 100:0 300:0 1000:0
+look 24 extra_light | all places | half 44.2 | 90% never reached | 5:0 10:0 20:2 30:8 50:63 100:71 200:74
+look 24 extra_light | only places that pass the rules for good data | half 39.3 | 90% 70 | 5:0 10:0 20:2 30:10 50:85 100:95 200:99
+look 24 extra_light | among the first three, all places | half 84.9 | 90% never reached | 5:0 10:0 20:0 30:0 50:0 100:65 200:74
+look 24 extra_light | opened, limit not asked | half 44.2 | 90% never reached | 5:0 10:0 20:2 30:8 50:63 100:71 200:74
+look 30 one_colour | all places | half 0.504 | 90% never reached | 0.02:0 0.05:0 0.1:1 0.2:12 0.3:35 0.5:50 1:77 2:79
+look 30 one_colour | only places that pass the rules for good data | half 0.361 | 90% 0.894 | 0.02:0 0.05:0 0.1:1 0.2:15 0.3:43 0.5:62 1:95 2:98
+look 30 one_colour | among the first three, all places | half 0.642 | 90% never reached | 0.02:0 0.05:0 0.1:0 0.2:3 0.3:15 0.5:38 1:71 2:79
+look 30 one_colour | opened, limit not asked | half 0.277 | 90% never reached | 0.02:0 0.05:0 0.1:4 0.2:35 0.3:54 0.5:71 1:79 2:79

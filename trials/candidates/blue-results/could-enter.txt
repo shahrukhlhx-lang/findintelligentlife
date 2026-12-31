@@ -1,0 +1,14 @@
+{'source_id': '5948368081061985536', 'ra': '265.41682481370', 'dec': '-48.04885195737', 'parallax': '-0.0958', 'parallax_error': '0.3660', 'pmra': '-6.937', 'pmra_error': '0.382', 'pmdec': '-11.146', 'pmdec_error': '0.251', 'ruwe': '0.974', 'phot_g_mean_mag': '19.698166', 'bp_rp': '-0.150879', 'ipd_frac_multi_peak': '0', 'phot_bp_rp_excess_factor': '1.127', 'astrometric_sigma5d_max': '0.548626', 'astrometric_excess_noise': '0.000', 'astrometric_excess_noise_sig': '0.0000', 'phot_bp_n_obs': '52', 'phot_rp_n_obs': '54', 'ipd_gof_harmonic_amplitude': '0.093', 'phot_g_mean_flux': '248.70272'}
+H 15.29, colour -0.150879, excess corrected -0.0230 = -0.3 sigma, pm/err 45, sigma5d 0.548626, sources in 50 arcmin2: 3965
+white dwarf extension: H > 8.943847 True | parallax/error <=1 True | density < 800 False | sigma5d < 1.5 True | excess < 3 sigma True | pm/err > 10 True
+subdwarf list: H < 14.36 (against white dwarfs) False | neighbours within 5": 2, own share of light 0.46 (needs 0.70)
+  0.00" G 19.698166 bp_rp -0.150879 plx -0.0958 pm -6.937 -11.146
+  3.94" G 20.916868 bp_rp 1.233429 plx  pm  
+  4.86" G 19.881056 bp_rp 1.389641 plx -0.3169 pm 0.181 -8.172
+  5.18" G 20.057539 bp_rp 1.941223 plx 0.1464 pm -0.998 -3.926
+  7.59" G 20.377159 bp_rp 1.364172 plx 0.3474 pm 4.137 -4.814
+  9.66" G 20.248716 bp_rp 1.071388 plx -0.2020 pm -6.429 -4.796
+  11.93" G 19.288061 bp_rp 1.538877 plx 0.7920 pm 0.868 1.798
+  12.88" G 20.250332 bp_rp 1.046753 plx 0.3679 pm -3.357 -6.507
+  12.92" G 20.886280 bp_rp  plx  pm  
+field mean motion [-1.451 -4.516] spread [2.4107076 3.0778776] n 835 star minus field -5.486000000000001 -6.630000000000001

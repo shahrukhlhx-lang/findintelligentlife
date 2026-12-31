@@ -1,0 +1,5 @@
+# known single red dwarfs (West 2011, SDSS spectra) near the known pairs, so that they may stand in the same kept pages; GALEX and Swift observations at HEASARC (MAST did not answer its one question)
+import runpy,pathlib; D=pathlib.Path(__file__).resolve().parent; X=runpy.run_path(str(D/'red-net.py')); tap,viz=X['tap'],X['viz']
+for n,r,d in (('P1',11.3158,.0139),('P2',39.5077,.1772),('P3',37.4588,-.9616),('P4',129.6256,43.2627),('P5',17.2991,-.7113),('P6',36.5655,-1.0734)):
+    a=viz(f'west_{n}.tsv',[('-source','J/AJ/141/97/catalog'),*[('-out',c) for c in('RAJ2000','DEJ2000','_RAJ2000','_DEJ2000','SpT','gmag','rmag','imag','zmag')],('RAJ2000',f'{r-1.2:.3f}..{r+1.2:.3f}'),('DEJ2000',f'{d-1:.3f}..{d+1:.3f}'),('imag','16.5..19'),('-out.max','99')],timeout=110); print(n,None if a is None else len(a),a[:1] if a else '',flush=True)
+a=tap(X['N']['HEA'],'hea_tables.csv',"SELECT table_name FROM tap_schema.tables WHERE table_name LIKE '%galex%' OR table_name LIKE '%swiftmastr%' OR table_name LIKE '%swuvot%'",timeout=60); print([x['table_name'] for x in a or []])

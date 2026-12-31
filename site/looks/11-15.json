@@ -1,0 +1,201 @@
+[
+ {
+  "look": 11,
+  "title": "Two probable close pairs, and two stars that were measured as one",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: our table of Gaia stars was incomplete, about a quarter of the bright ones; for the first two stars Gaia itself lists a second star right beside them, which we had missed. The third thing is likely, where our note had proven.",
+  "place": "296.4154 +35.3897",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "Hubble or Euclid pictures",
+  "used": "Gaia DR4, brightness over time, against Pan-STARRS. We found no Hubble or Euclid picture here, so the first kind on the list was taken. For the comparison: ZTF",
+  "way": "Two archives that contradict each other",
+  "seen": "A part of the Gaia stars in a circle of 0.2 degrees: about 2,500 were compared with Pan-STARRS or by how much they scatter. The agent looked at 68 stars, each with a picture and its curve.",
+  "missing": "About three quarters of the Gaia stars here: our table was incomplete, and we noticed it only one day later. A sharper picture of the first two stars.",
+  "odd": [
+   {
+    "where": [
+     "296.29930 +35.43363"
+    ],
+    "what": "A star with two brightnesses. Gaia sees it now at magnitude 15.8, now at 17.7, and hardly ever between.",
+    "cause": "Most probably two stars very close together. When Gaia passes along the line between them, it measures both; when it passes across, it measures one bright spot. ZTF sees no such jumps. No other telescope has shown the two apart yet.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "296.47856 +35.46026"
+    ],
+    "what": "A star that Gaia measures at magnitude 18.4, but twice at about 17.",
+    "cause": "Most probably the same: a close pair. The two bright moments came when Gaia passed across the line between the two. ZTF stays at one level.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "296.20738 +35.42883"
+    ],
+    "what": "A steady star for Gaia, but more than one magnitude fainter in the list of Pan-STARRS.",
+    "cause": "Two stars that touch in the picture; Gaia sees both. Pan-STARRS measured them mostly as one star. Most probably it gave this one too little light when it had to part them. We cannot rebuild the exact value of its list.",
+    "state": "explained"
+   }
+  ]
+ },
+ {
+  "look": 12,
+  "title": "A fine pattern from the handling of the pictures, and a needle that is a galaxy",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: the steps of the fine pattern depend on how we asked for the picture; they are not a property of the survey, as we had written. The old photographs could not have shown so fine a pattern, so they prove nothing here.",
+  "place": "334.1274 +64.8894",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "Pan-STARRS or Legacy Survey pictures",
+  "used": "Pan-STARRS DR1. For the comparison: 2MASS, AllWISE and old photographs",
+  "way": "What is too regular",
+  "seen": "The whole field in 16 pieces by eye, and a list of 2,829 stars searched for straight rows with equal steps. Also 10 rows, 30 random objects and one picture of all repeating patterns.",
+  "missing": "The Legacy Surveys were not asked. Rings and squares of stars were searched only by eye.",
+  "odd": [
+   {
+    "where": [
+     "The whole picture"
+    ],
+    "what": "A very weak, regular pattern of fine lines over the whole picture. The eye does not see it, the computer does.",
+    "cause": "Most probably made by the handling of the pictures, not by the sky. Our cut-out changes the steps we see. Where exactly the pattern begins, in the camera or later, we do not know.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "334.01163 +64.84191"
+    ],
+    "what": "A thin, straight orange needle, about 17 arcsec long. No other object we saw here is so stretched.",
+    "cause": "A galaxy. It is on two public lists, and four surveys show it. Its shape suggests a flat disc of stars that we see nearly from its edge.",
+    "state": "explained"
+   }
+  ]
+ },
+ {
+  "look": 13,
+  "title": "Two probable red giants at uncertain distances, and a star with two brightnesses",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: the third star is not settled, where we had written weak; the largest motions belong to stars at 97 to 2,421 parsec, not only to near ones; we do not call the first star old any more. 31 December 2026, later: a test with made-up signals was added; it shows how much this look misses.",
+  "place": "271.2712 -7.8492",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "Gaia DR4, brightness over time",
+  "used": "Gaia DR4. For the comparison: Gaia DR3, 2MASS, ZTF and Pan-STARRS",
+  "way": "What moves differently from its neighbours",
+  "seen": "4,523 Gaia stars in a circle of 0.2 degrees. The motion of 4,207 was compared with their neighbours. The agent looked at 61 stars, each with a picture and its curve.",
+  "missing": "The planned ranking by change of brightness, and a planned test that removes known false rhythms of Gaia. Stars fainter than magnitude 19.",
+  "odd": [
+   {
+    "where": [
+     "271.28194 -7.99009"
+    ],
+    "what": "A red star that seems to move at about 720 km per second across the sky.",
+    "cause": "Most probably a red giant very far away. The motion on the sky is well measured, the distance is not. With other distances from Gaia the same star has about 470 km per second.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "271.24945 -7.68553"
+    ],
+    "what": "A second red star, at about 460 km per second.",
+    "cause": "Most probably a red giant too. Depending on the distance, its speed is about 320 to 460 km per second. Both speeds are measured against the Sun. How fast the stars go around the Milky Way we do not know.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "271.14535 -7.91499"
+    ],
+    "what": "A small near star with two brightnesses, a tenth of a magnitude apart.",
+    "cause": "Open. The brightness depends on the direction in which Gaia passes, and perhaps on the date. A second star too close to see, a change in how Gaia fits the picture, or a change of the star itself are possible; light of the listed neighbour is very unlikely.",
+    "state": "not_settled",
+    "open": "A small near star with two brightnesses, seen by Gaia alone. It depends on the direction of the pass and perhaps on the date. A second star too close to see, a change in the handling by Gaia, or the star itself. Not settled."
+   }
+  ]
+ },
+ {
+  "look": 14,
+  "title": "Two marks probably made in a scan, and a dark spot on an old plate",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: the bar and the arc are likely, not proven: the second scan does not have them, but what they are we have not shown. Known asteroids were asked for again. The dark spot is likely a flaw, not proven.",
+  "place": "132.5070 -64.0686",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "Old photographs: DSS or Harvard plates",
+  "used": "Digitized Sky Survey, three plates of 1976, 1986 and 1991. For the comparison: other scans of the same plates from Edinburgh",
+  "way": "What is too regular",
+  "seen": "Three plates of a square of 0.4 degrees: whole, in 16 pieces, and searched for straight rows of stars. The agent also looked at 48 things that are on one plate only and at 30 random ones.",
+  "missing": "The Harvard plates: the archive refused three times. Rows were counted only on the red plate.",
+  "odd": [
+   {
+    "where": [
+     "132.45239 -63.97070"
+    ],
+    "what": "A straight, even bar, 24 arcsec long, on the red photograph of 1991 only.",
+    "cause": "Most probably dirt in the scan, such as a fibre. A second machine in Edinburgh scanned the same plate, and there the bar is missing. So it was hardly something in the sky. The dirt itself nobody has seen.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "132.61985 -64.02398"
+    ],
+    "what": "A round dark spot with a pale ring around it, on the infrared photograph of 1986 only.",
+    "cause": "Most probably a flaw of the photograph. Two machines scanned this plate, and both show the same spot. It is darker than the empty sky, so it is no light from above. When and how it came about is not known.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "132.38937 -64.22842"
+    ],
+    "what": "A thin, bent line, about 23 arcsec long, on the red photograph of 1991 only.",
+    "cause": "Most probably dirt in the scan, like the bar. It is missing in the Edinburgh scan of the same plate.",
+    "state": "explained"
+   }
+  ]
+ },
+ {
+  "look": 15,
+  "title": "A galaxy with an active centre, a quasar and a faint red spot",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: for the first galaxy the measured light of its gas was compared, which shows an active centre; the third thing is not settled, where we had written likely; the SDSS survey gave us only pictures of it, no spectrum. 31 December 2026, second look: the third thing was measured with SPHEREx. It stays not settled.",
+  "place": "41.2172 +1.7447",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "NEOWISE, infrared over time",
+  "used": "NEOWISE, infrared over time. For the comparison: AllWISE, Legacy Surveys, SDSS and DESI",
+  "way": "The strangest colour",
+  "seen": "279,273 single measurements in a circle of 0.2 degrees, January 2014 to January 2024. The computer grouped them into 2,177 objects. The agent looked at 70 places in five lists, each with a picture and its curves.",
+  "missing": "Colours of about 1,500 objects that are too faint for this. In the first look no other infrared telescope was asked.",
+  "odd": [
+   {
+    "where": [
+     "41.16670 +1.75789"
+    ],
+    "what": "A galaxy seen from its edge that glows much too red in the infrared.",
+    "cause": "DESI finds an active centre: gas lit up in a way that new stars alone hardly manage. Most probably warm dust around this centre makes the infrared so red. New stars could add to it; how much, we have not shown.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "41.28674 +1.76654"
+    ],
+    "what": "A small blue point that is very red in the infrared.",
+    "cause": "A quasar, the bright middle of a far galaxy. Two surveys have its spectrum and call it a quasar.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "41.26321 +1.74944"
+    ],
+    "what": "Almost nothing in the picture, but clear in the infrared.",
+    "cause": "Second look, 31 December 2026: Open, but narrower. Probably two far galaxies share the light. It rises smoothly from 1 to 5 micrometres (SPHEREx). At the distance their colours suggest, starlight alone does not fit in our rough test; warm dust would, heated by a feeding black hole or by new stars. No spectral lines were found, so the distance is not measured.",
+    "state": "not_settled",
+    "open": "Probably two far galaxies with warm dust. A black hole or new stars may heat it. Not settled."
+   }
+  ]
+ }
+]

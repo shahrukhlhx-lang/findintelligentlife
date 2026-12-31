@@ -1,0 +1,5 @@
+what,true_brightness_mag,parallax_low_mas,parallax_mas,parallax_high_mas,errors_away_from_measurement,speed_across_sky_km_s
+Gaia DR4 measured,,0.274,0.329,0.384,,
+white dwarf,8.0 to 12.0,1.520,,12.131,21.8,1 to 10
+hot subdwarf,3.5 to 5.5,0.191,,0.608,0.0,24 to 78
+hot star of ordinary size,-0.5 to 1.5,0.030,,0.096,4.3,154 to 491

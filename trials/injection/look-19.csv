@@ -1,0 +1,65 @@
+look,signal,strength,unit,counted,found,places,share,low95,high95
+19,dips,1.0,percent of the light,all places,2,300,0.007,0.002,0.024
+19,dips,2.0,percent of the light,all places,5,300,0.017,0.007,0.038
+19,dips,5.0,percent of the light,all places,10,300,0.033,0.018,0.060
+19,dips,10.0,percent of the light,all places,18,300,0.060,0.038,0.093
+19,dips,20.0,percent of the light,all places,34,300,0.113,0.082,0.154
+19,dips,40.0,percent of the light,all places,52,300,0.173,0.135,0.220
+19,dips,60.0,percent of the light,all places,62,300,0.207,0.165,0.256
+19,dips,90.0,percent of the light,all places,86,300,0.287,0.238,0.340
+19,dips,1.0,percent of the light,only places that pass the rules for good data,2,259,0.008,0.002,0.028
+19,dips,2.0,percent of the light,only places that pass the rules for good data,5,259,0.019,0.008,0.044
+19,dips,5.0,percent of the light,only places that pass the rules for good data,10,259,0.039,0.021,0.070
+19,dips,10.0,percent of the light,only places that pass the rules for good data,18,259,0.069,0.044,0.107
+19,dips,20.0,percent of the light,only places that pass the rules for good data,34,259,0.131,0.095,0.178
+19,dips,40.0,percent of the light,only places that pass the rules for good data,52,259,0.201,0.157,0.254
+19,dips,60.0,percent of the light,only places that pass the rules for good data,62,259,0.239,0.191,0.295
+19,dips,90.0,percent of the light,only places that pass the rules for good data,86,259,0.332,0.278,0.391
+19,dips,1.0,percent of the light,"among the first three, all places",0,300,0.000,0.000,0.013
+19,dips,2.0,percent of the light,"among the first three, all places",0,300,0.000,0.000,0.013
+19,dips,5.0,percent of the light,"among the first three, all places",0,300,0.000,0.000,0.013
+19,dips,10.0,percent of the light,"among the first three, all places",4,300,0.013,0.005,0.034
+19,dips,20.0,percent of the light,"among the first three, all places",14,300,0.047,0.028,0.077
+19,dips,40.0,percent of the light,"among the first three, all places",28,300,0.093,0.065,0.132
+19,dips,60.0,percent of the light,"among the first three, all places",37,300,0.123,0.091,0.165
+19,dips,90.0,percent of the light,"among the first three, all places",48,300,0.160,0.123,0.206
+19,dips,1.0,percent of the light,"opened, limit not asked",2,300,0.007,0.002,0.024
+19,dips,2.0,percent of the light,"opened, limit not asked",5,300,0.017,0.007,0.038
+19,dips,5.0,percent of the light,"opened, limit not asked",10,300,0.033,0.018,0.060
+19,dips,10.0,percent of the light,"opened, limit not asked",18,300,0.060,0.038,0.093
+19,dips,20.0,percent of the light,"opened, limit not asked",34,300,0.113,0.082,0.154
+19,dips,40.0,percent of the light,"opened, limit not asked",52,300,0.173,0.135,0.220
+19,dips,60.0,percent of the light,"opened, limit not asked",62,300,0.207,0.165,0.256
+19,dips,90.0,percent of the light,"opened, limit not asked",86,300,0.287,0.238,0.340
+19,fading,0.5,percent of the light,all places,1,300,0.003,0.001,0.019
+19,fading,1.0,percent of the light,all places,13,300,0.043,0.025,0.073
+19,fading,2.0,percent of the light,all places,29,300,0.097,0.068,0.135
+19,fading,5.0,percent of the light,all places,66,300,0.220,0.177,0.270
+19,fading,10.0,percent of the light,all places,113,300,0.377,0.324,0.433
+19,fading,20.0,percent of the light,all places,169,300,0.563,0.507,0.618
+19,fading,40.0,percent of the light,all places,240,300,0.800,0.751,0.841
+19,fading,60.0,percent of the light,all places,251,300,0.837,0.791,0.874
+19,fading,0.5,percent of the light,only places that pass the rules for good data,1,259,0.004,0.001,0.022
+19,fading,1.0,percent of the light,only places that pass the rules for good data,13,259,0.050,0.030,0.084
+19,fading,2.0,percent of the light,only places that pass the rules for good data,29,259,0.112,0.079,0.156
+19,fading,5.0,percent of the light,only places that pass the rules for good data,66,259,0.255,0.206,0.311
+19,fading,10.0,percent of the light,only places that pass the rules for good data,113,259,0.436,0.377,0.497
+19,fading,20.0,percent of the light,only places that pass the rules for good data,169,259,0.653,0.593,0.708
+19,fading,40.0,percent of the light,only places that pass the rules for good data,240,259,0.927,0.888,0.953
+19,fading,60.0,percent of the light,only places that pass the rules for good data,251,259,0.969,0.940,0.984
+19,fading,0.5,percent of the light,"among the first three, all places",0,300,0.000,0.000,0.013
+19,fading,1.0,percent of the light,"among the first three, all places",2,300,0.007,0.002,0.024
+19,fading,2.0,percent of the light,"among the first three, all places",14,300,0.047,0.028,0.077
+19,fading,5.0,percent of the light,"among the first three, all places",38,300,0.127,0.094,0.169
+19,fading,10.0,percent of the light,"among the first three, all places",71,300,0.237,0.192,0.288
+19,fading,20.0,percent of the light,"among the first three, all places",126,300,0.420,0.366,0.477
+19,fading,40.0,percent of the light,"among the first three, all places",210,300,0.700,0.646,0.749
+19,fading,60.0,percent of the light,"among the first three, all places",240,300,0.800,0.751,0.841
+19,fading,0.5,percent of the light,"opened, limit not asked",1,300,0.003,0.001,0.019
+19,fading,1.0,percent of the light,"opened, limit not asked",13,300,0.043,0.025,0.073
+19,fading,2.0,percent of the light,"opened, limit not asked",29,300,0.097,0.068,0.135
+19,fading,5.0,percent of the light,"opened, limit not asked",66,300,0.220,0.177,0.270
+19,fading,10.0,percent of the light,"opened, limit not asked",113,300,0.377,0.324,0.433
+19,fading,20.0,percent of the light,"opened, limit not asked",169,300,0.563,0.507,0.618
+19,fading,40.0,percent of the light,"opened, limit not asked",240,300,0.800,0.751,0.841
+19,fading,60.0,percent of the light,"opened, limit not asked",251,300,0.837,0.791,0.874

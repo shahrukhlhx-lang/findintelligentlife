@@ -1,0 +1,12 @@
+J/MNRAS/508/3877/rpm_ext here5sec, within 0.08333333333333333 arcmin of 265.41683-48.04885: 0
+J/MNRAS/508/3877/rpm_ext here, within 120 arcmin of 265.41683-48.04885: 0
+J/MNRAS/508/3877/rpm_ext control, within 120 arcmin of 180.0-30.0: 21, nearest 15.0 arcmin
+J/A+A/662/A40/hotsd here, within 60 arcmin of 265.41683-48.04885: 37, nearest 21.6 arcmin
+II/335/galex_ais here, within 60 arcmin of 265.41683-48.04885: 0
+II/335/galex_ais control, within 30 arcmin of 180.0-30.0: 0
+II/339/uvotssc1 here, within 30 arcmin of 265.41683-48.04885: 0
+II/378/xmmom6s here, within 30 arcmin of 265.41683-48.04885: 0
+IX/69/xmm4d13s here, within 30 arcmin of 265.41683-48.04885: 0
+IX/70/csc21mas here, within 30 arcmin of 265.41683-48.04885: 0
+II/341/vphasp here, within 10 arcmin of 265.41683-48.04885: 0
+II/376/vvv4 here, within 3 arcmin of 265.41683-48.04885: 0

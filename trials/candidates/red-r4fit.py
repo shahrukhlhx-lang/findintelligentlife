@@ -1,0 +1,5 @@
+# R4: the fit of red-fit.py with the numbers of R4 (g r i z of DR10, Gaia DR4 parallax 1.204 + 0.037 +- 0.434), gravity 8.0; and how many red stars of the field share the colours of R3 and R4 with known pairs
+import runpy,pathlib,numpy as np,csv; D=pathlib.Path(__file__).resolve().parent; F=runpy.run_path(str(D/'red-fit.py'),run_name='x'); q=F['best'].__globals__
+T=[r for r in csv.DictReader(open(D.parents[1]/'data/random/s10/tr.csv')) if abs(float(r['ra'])-296.63567)<1e-3 and abs(float(r['dec'])+56.41587)<5e-4][0]
+q['obs']=np.array([float(T['mag_'+b]) for b in 'griz']); q['par'],q['ep']=1.241,.434
+r=F['best'](); print('one red dwarf chi2 %.1f'%r.fun); R=[(F['best'](w),w) for w in F['W'] if w[0]<=60000]; c=np.array([x[0].fun for x in R]); W=np.array([x[1] for x in R]); k=c<c.min()+2.3; j=c.argmin(); print('pair: best chi2 %.2f T %.0f logg %.1f parallax %.2f; within 68%%: T %.0f-%.0f'%(c[j],W[j,0],W[j,1],R[j][0].x[2],W[k,0].min(),W[k,0].max())); n=W[:,1]==8; j=np.flatnonzero(n)[c[n].argmin()]; print('gravity 8: chi2 %.2f T %.0f parallax %.2f M_g %.2f'%(c[j],W[j,0],R[j][0].x[2],W[j,26]))

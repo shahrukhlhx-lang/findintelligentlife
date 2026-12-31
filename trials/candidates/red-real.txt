@@ -1,0 +1,54 @@
+line g-i of i-z [-0.59   3.487  1.067] scatter 0.073 | r-i [-1.128  3.547 -0.303] scatter 0.036 stars 552
+shift per exposure {'g338300': '1.000 (0)', 'g338301': '1.000 (0)', 'g338302': '1.000 (0)', 'g754808': '1.004 (6)', 'g755442': '0.989 (6)', 'g907744': '1.000 (0)', 'g908106': '0.958 (7)', 'g944306': '0.986 (7)', 'r338303': '1.000 (1)', 'r338304': '1.000 (0)', 'r338305': '1.000 (1)', 'r754809': '1.004 (6)', 'r757162': '0.998 (7)', 'r757163': '1.000 (1)', 'r758547': '0.989 (10)', 'r758549': '0.994 (6)'}
+light c per exposure {754808: np.float64(1.48), 755442: np.float64(1.27), 338300: np.float64(1.35)}
+fit c per exposure {754808: np.float64(1.24), 755442: np.float64(1.13), 338300: np.float64(1.19)}
+
+== way: light
+g comparison 64 middle 0.11, scatter 1.28, highest [1.8 2.3 3.2 4.9] lowest [-4.  -3.9 -2.9]
+   R1 g normal 0.074 exposures [(754808, 0.163, 0.041), (338300, -0.021, 0.13)] E 0.072 +- 0.040 = 1.8 errors, stretched 1.4; chi2 1.8 for 1; strongest left out: -0.6 | comparison stars as strange: 3 | in light 1.96 of normal
+   R2 g normal 0.071 exposures [(754808, 0.223, 0.043), (908106, 0.122, 0.201), (944306, 0.266, 0.122)] E 0.152 +- 0.040 = 3.8 errors, stretched 3.0; chi2 0.4 for 2; strongest left out: 1.2 | comparison stars as strange: 1 | in light 3.14 of normal
+   R3 g normal 2.905 exposures [(754808, 5.681, 0.12), (755442, 5.569, 0.138), (908106, 5.177, 0.23), (944306, 5.264, 0.165)] E 2.604 +- 0.210 = 12.4 errors, stretched 9.7; chi2 6.5 for 3; strongest left out: 9.0 | comparison stars as strange: 0 | in light 1.90 of normal
+   R4 g normal 1.876 exposures [(754808, 4.455, 0.098), (755442, 4.458, 0.12), (908106, 4.549, 0.22), (944306, 4.72, 0.151)] E 2.637 +- 0.142 = 18.6 errors, stretched 14.5; chi2 2.5 for 3; strongest left out: 13.7 | comparison stars as strange: 0 | in light 2.41 of normal
+r comparison 37 middle -0.46, scatter 1.64, highest [ 1.5  1.8  1.8 10.9] lowest [-5.2 -4.  -4. ]
+   R1 r no exposure
+   R2 r normal 0.329 exposures [(754809, 0.42, 0.069), (757162, 0.398, 0.093), (758547, 0.479, 0.129), (758549, 0.532, 0.126)] E 0.109 +- 0.048 = 2.2 errors, stretched 1.4; chi2 0.9 for 3; strongest left out: 1.1 | comparison stars as strange: 1 | in light 1.33 of normal
+   R3 r normal 11.743 exposures [(754809, 12.653, 0.264), (757162, 12.946, 0.271), (758549, 12.172, 0.284)] E 0.861 +- 0.421 = 2.0 errors, stretched 1.2; chi2 3.9 for 2; strongest left out: 1.0 | comparison stars as strange: 1 | in light 1.07 of normal
+   R4 r normal 7.216 exposures [(754809, 8.037, 0.175), (757162, 8.114, 0.186), (758547, 5.059, 0.206)] E 0.023 +- 0.263 = 0.1 errors, stretched 0.1; chi2 155.3 for 2; strongest left out: -0.9 | comparison stars as strange: 16 | in light 1.00 of normal
+
+== way: fit
+g comparison 64 middle 0.26, scatter 1.00, highest [1.5 1.7 3.4 4.8] lowest [-4.2 -2.9 -2.3]
+   R1 g normal 0.074 exposures [(754808, 0.171, 0.036), (338300, -0.003, 0.114)] E 0.081 +- 0.035 = 2.3 errors, stretched 2.3; chi2 2.1 for 1; strongest left out: -0.7 | comparison stars as strange: 2 | in light 2.09 of normal
+   R2 g normal 0.071 exposures [(754808, 0.248, 0.038), (908106, 0.18, 0.176), (944306, 0.278, 0.107)] E 0.177 +- 0.035 = 5.0 errors, stretched 5.0; chi2 0.2 for 2; strongest left out: 2.0 | comparison stars as strange: 0 | in light 3.48 of normal
+   R3 g normal 2.905 exposures [(754808, 5.654, 0.118), (755442, 5.648, 0.132), (908106, 5.529, 0.209), (944306, 5.531, 0.155)] E 2.707 +- 0.208 = 13.0 errors, stretched 13.0; chi2 0.6 for 3; strongest left out: 12.4 | comparison stars as strange: 0 | in light 1.93 of normal
+   R4 g normal 1.876 exposures [(754808, 4.461, 0.096), (755442, 4.463, 0.114), (908106, 4.611, 0.197), (944306, 4.667, 0.139)] E 2.640 +- 0.141 = 18.8 errors, stretched 18.8; chi2 2.0 for 3; strongest left out: 17.9 | comparison stars as strange: 0 | in light 2.41 of normal
+r comparison 37 middle 0.02, scatter 2.10, highest [1.6 2.  2.5 8.2] lowest [-5.1 -4.7 -4. ]
+   R1 r no exposure
+   R2 r normal 0.329 exposures [(754809, 0.414, 0.06), (757162, 0.386, 0.082), (758547, 0.445, 0.114), (758549, 0.459, 0.111)] E 0.088 +- 0.043 = 2.1 errors, stretched 1.0; chi2 0.4 for 3; strongest left out: 0.8 | comparison stars as strange: 2 | in light 1.27 of normal
+   R3 r normal 11.743 exposures [(754809, 12.654, 0.262), (757162, 12.989, 0.267), (758549, 12.405, 0.278)] E 0.946 +- 0.420 = 2.3 errors, stretched 1.1; chi2 2.3 for 2; strongest left out: 0.9 | comparison stars as strange: 2 | in light 1.08 of normal
+   R4 r normal 7.216 exposures [(754809, 8.064, 0.172), (757162, 8.099, 0.18), (758547, 3.527, 0.196)] E -0.439 +- 0.262 = -1.7 errors, stretched -0.8; chi2 383.8 for 2; strongest left out: -2.1 | comparison stars as strange: 29 | in light 0.94 of normal
+DR10 red point sources z 15.00-20.00: 180, middle -0.27, scatter 1.39, above +3: 1, below -3: 1, above +4: 0, below -4: 0
+DR10 red point sources z 20.00-20.75: 130, middle -0.36, scatter 1.39, above +3: 0, below -3: 1, above +4: 0, below -4: 1
+DR10 red point sources z 20.75-21.50: 186, middle -0.09, scatter 1.22, above +3: 5, below -3: 3, above +4: 3, below -4: 2
+   296.81788 -56.46601 g 24.08 r 23.42 i 21.91 z 21.12 E 0.162 = 5.3 errors
+   296.85097 -56.44754 g 23.87 r 22.87 i 21.47 z 20.79 E 0.144 = 5.1 errors
+   296.62154 -56.28355 g 23.69 r 23.19 i 21.85 z 20.80 E 0.291 = 4.2 errors
+   296.72093 -56.49125 g 24.06 r 22.95 i 21.58 z 20.94 E 0.097 = 3.4 errors
+   297.19628 -56.30694 g 24.39 r 24.00 i 22.15 z 21.31 E 0.123 = 3.3 errors
+   296.82367 -56.11161 g 23.15 r 21.69 i 20.20 z 19.50 E 0.128 = 3.1 errors
+   297.04772 -56.43828 g 24.21 r 23.19 i 21.19 z 20.33 E 0.089 = 3.0 errors
+   297.19677 -56.18081 g 23.85 r 22.47 i 21.07 z 20.38 E 0.087 = 2.8 errors
+   296.81278 -56.15552 g 24.09 r 22.86 i 21.21 z 20.45 E 0.086 = 2.8 errors
+   297.20013 -56.24021 g 24.28 r 22.94 i 21.48 z 20.75 E 0.071 = 2.7 errors
+   296.74885 -56.18826 g 24.46 r 23.25 i 21.57 z 20.71 E 0.080 = 2.7 errors
+   296.90936 -56.30495 g 24.66 r 23.58 i 21.87 z 21.05 E 0.068 = 2.4 errors
+R1 DR10: normal g light 0.074, measured 0.139 +- 0.027, E 2.3 errors
+R2 DR10: normal g light 0.071, measured 0.233 +- 0.030, E 5.3 errors
+R3 DR10: normal g light 2.905, measured 5.589 +- 0.041, E 13.4 errors
+R4 DR10: normal g light 1.876, measured 4.440 +- 0.038, E 19.4 errors
+
+exposure 754808 alone, star-shape fit: 60 comparison stars fainter than z 20, middle 0.014, scatter 0.041 nMgy, highest [0.056 0.06  0.082 0.1  ] lowest [-0.172 -0.082 -0.075 -0.071]
+   R2 E 0.177 = 4.0 scatters; as strange: 0; centre in green -0.05 0.05 arcsec
+   R3 E 2.771 = 67.6 scatters; as strange: 0; centre in green 0.02 0.01 arcsec
+   R4 E 2.601 = 63.4 scatters; as strange: 0; centre in green 0.02 -0.03 arcsec
+   R1 E 0.098 = 2.1 scatters; as strange: 1; centre in green -0.05 -0.18 arcsec
+   centres of 17 comparison stars with green light 0.15 to 0.4: scatter 0.09 0.07 arcsec

@@ -1,0 +1,8 @@
+# g_eye.py : what I saw by eye, one line per source in the circle (first look, before any list was opened)
+import csv
+D={1:('point','Chandra, same place as 4'),2:('point','Chandra, same place as 5'),3:('doubtful','Chandra, 5 sigma, broad'),4:('stretched point','long across the radius, like its neighbours'),5:('stretched point','beside a gap between chips'),6:('stretched point','longest in the circle, across the radius; fits the blur at the edge'),7:('stretched point','hard, faint'),8:('wide spot','two lumps, each few counts'),9:('stretched point','only the two MOS cameras cover it'),10:('edge of camera','lies on the edge of the pn camera'),11:('point','20 arcsec from the edge of pn, faint'),12:('point','soft, beside a gap'),13:('edge of camera','nothing separate to see'),14:('stretched point','soft, beside a gap'),15:('edge of camera','nothing separate to see'),16:('point','faint'),17:('point','faint'),18:('edge of camera','step in brightness, no spot in the middle'),19:('noise','two or three pixels beside a gap'),20:('edge of camera','step in brightness, no spot in the middle'),21:('edge of camera','nothing separate to see'),22:('edge of camera','step, no spot'),23:('point','faint'),24:('edge of camera','same as 13'),25:('noise','chain of single pixels'),26:('noise','chain of single pixels, same as 25'),27:('noise','same as 19')}
+R=list(csv.DictReader(open('xsrc.csv'))); W=csv.writer(open('eye.csv','w')); W.writerow('id obs ra dec class reason'.split()); n={}
+for r in R:
+    i=int(r['id'])
+    if i in D: W.writerow([i,r['obs'],r['ra'],r['dec'],*D[i]]); n[D[i][0]]=n.get(D[i][0],0)+1
+print(n)

@@ -1,0 +1,5 @@
+https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2458598.65252&-ra=129.66273&-dec=34.66742&-rs=60&-mime=text&-output=all&-loc=I41&-filter=0
+# Flag: 1
+# Ticket: 188603746729638908
+# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) | dRA(arcsec/h) | dDEC(arcsec/h) | Dg(ua) | Dh(ua) | Phase(deg) | SunElong(deg) | x(au) | y(au) | z(au) | vx(au/d) | vy(au/d) | vz(au/d) | Ref. Epoch(JD) 
+ 52736 | 1998 HA61 | 08 38 39.1238 | +34 40 2.713 | MB>Outer | 19.3 | 0.092 | 0.846 | 22.6199 | -21.369 | 2.97579742243 | 3.11929846622 | 18.81 | 91.31 | -2.334750947 | 1.414799018 | 1.499726113 | -0.006737991 | -0.005974279 | -0.003768552 | 2458590

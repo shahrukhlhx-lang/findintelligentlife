@@ -1,0 +1,8 @@
+# f_line.py : the green streak: best straight line through the r light, its length, and its thickness against that of a star in the same picture
+import numpy as np,pathlib; from PIL import Image; from scipy.ndimage import map_coordinates,gaussian_filter
+H=pathlib.Path(__file__).resolve().parent; P=np.asarray(Image.open(H/'raw/two_green.jpg')).astype(float)[:,:,1]; P-=np.median(P); h=79.5; px=.262; sm=1.4826*np.median(abs(P)); t=np.arange(-20,20.5,.5); best=(0,)
+for a in np.arange(0,180,1):
+    for o in np.arange(-15,15.1,.5):
+        for c in (0,): u=np.array([np.sin(np.radians(a)),np.cos(np.radians(a))]); x=h-(t*u[0]-o*u[1])/1+4; y=h-(t*u[1]+o*u[0])-6; s=map_coordinates(P,[y,x],order=1).sum(); best=max(best,(s,a,o))
+s,a,o=best; u=np.array([np.sin(np.radians(a)),np.cos(np.radians(a))]); line=lambda t,o:map_coordinates(P,[h-(t*u[1]+o*u[0])-6,h-(t*u[0]-o*u[1])+4],order=1); L=np.arange(-30,30.5,.5); p=gaussian_filter(line(L,o),1.5); on=L[p>.5*np.percentile(p,85)]; near=on[abs(on)<25]; T=np.arange(-8,8.1,.25); prof=np.array([np.mean(line(L[(L>near.min()+2)&(L<near.max()-2)],o+q)) for q in T]); w=T[prof>prof.max()/2]
+S=np.asarray(Image.open(H/'raw/two_green.jpg')).astype(float)[:,:,1]-np.median(np.asarray(Image.open(H/'raw/two_green.jpg'))[:,:,1]); y0,x0=[int(v) for v in np.unravel_index(gaussian_filter(np.where((np.mgrid[:160,:160][0]>30)&(np.mgrid[:160,:160][0]<60)&(np.mgrid[:160,:160][1]<30),S,0),1).argmax(),S.shape)]; q=S[y0,max(x0-8,0):x0+9]; print(f'streak: direction {a} deg north to east, length {np.ptp(near)*px:.1f}", full width at half {np.ptp(w)*px+.25*px:.2f}", light {prof.max():.0f} (noise {sm:.1f}); faint star at pixel {x0},{y0}: full width at half about {(q>q.max()/2).sum()*px:.2f}"')

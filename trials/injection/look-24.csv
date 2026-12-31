@@ -1,0 +1,29 @@
+look,signal,strength,unit,counted,found,places,share,low95,high95
+24,extra_light,5.0,percent of the expected light,all places,0,300,0.000,0.000,0.013
+24,extra_light,10.0,percent of the expected light,all places,0,300,0.000,0.000,0.013
+24,extra_light,20.0,percent of the expected light,all places,5,300,0.017,0.007,0.038
+24,extra_light,30.0,percent of the expected light,all places,23,300,0.077,0.052,0.112
+24,extra_light,50.0,percent of the expected light,all places,190,300,0.633,0.577,0.686
+24,extra_light,100.0,percent of the expected light,all places,212,300,0.707,0.653,0.755
+24,extra_light,200.0,percent of the expected light,all places,221,300,0.737,0.684,0.783
+24,extra_light,5.0,percent of the expected light,only places that pass the rules for good data,0,223,0.000,0.000,0.017
+24,extra_light,10.0,percent of the expected light,only places that pass the rules for good data,0,223,0.000,0.000,0.017
+24,extra_light,20.0,percent of the expected light,only places that pass the rules for good data,5,223,0.022,0.010,0.051
+24,extra_light,30.0,percent of the expected light,only places that pass the rules for good data,23,223,0.103,0.070,0.150
+24,extra_light,50.0,percent of the expected light,only places that pass the rules for good data,190,223,0.852,0.799,0.893
+24,extra_light,100.0,percent of the expected light,only places that pass the rules for good data,212,223,0.951,0.914,0.972
+24,extra_light,200.0,percent of the expected light,only places that pass the rules for good data,221,223,0.991,0.968,0.998
+24,extra_light,5.0,percent of the expected light,"among the first three, all places",0,300,0.000,0.000,0.013
+24,extra_light,10.0,percent of the expected light,"among the first three, all places",0,300,0.000,0.000,0.013
+24,extra_light,20.0,percent of the expected light,"among the first three, all places",0,300,0.000,0.000,0.013
+24,extra_light,30.0,percent of the expected light,"among the first three, all places",0,300,0.000,0.000,0.013
+24,extra_light,50.0,percent of the expected light,"among the first three, all places",1,300,0.003,0.001,0.019
+24,extra_light,100.0,percent of the expected light,"among the first three, all places",196,300,0.653,0.598,0.705
+24,extra_light,200.0,percent of the expected light,"among the first three, all places",221,300,0.737,0.684,0.783
+24,extra_light,5.0,percent of the expected light,"opened, limit not asked",0,300,0.000,0.000,0.013
+24,extra_light,10.0,percent of the expected light,"opened, limit not asked",0,300,0.000,0.000,0.013
+24,extra_light,20.0,percent of the expected light,"opened, limit not asked",5,300,0.017,0.007,0.038
+24,extra_light,30.0,percent of the expected light,"opened, limit not asked",23,300,0.077,0.052,0.112
+24,extra_light,50.0,percent of the expected light,"opened, limit not asked",190,300,0.633,0.577,0.686
+24,extra_light,100.0,percent of the expected light,"opened, limit not asked",212,300,0.707,0.653,0.755
+24,extra_light,200.0,percent of the expected light,"opened, limit not asked",221,300,0.737,0.684,0.783

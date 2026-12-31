@@ -1,0 +1,5 @@
+# (c) did GALEX or Swift UVOT look here? Listed sources in a box, asked by ranges of the coordinates (wide circles came back empty in this copy, ranges work). Control: the same box size where SkyMapper is known to have stars.
+import runpy,pathlib; D=pathlib.Path(__file__).resolve().parent; X=runpy.run_path(str(D/'red-net.py')); viz=X['viz']
+for n,s,cols,a,d,dr,dd in (('ctrl','II/379/smssdr4',('RAICRS','DEICRS'),296.85,-56.44,.05,.03),('galex','II/335/galex_ais',('RAJ2000','DEJ2000'),296.85,-56.44,1.0,.5),('galex_wide','II/335/galex_ais',('RAJ2000','DEJ2000'),296.85,-56.44,4.0,2.0),('uvot','II/339/uvotssc1',('RAJ2000','DEJ2000'),296.85,-56.44,.6,.3)):
+    b=viz(f'uvbox_{n}.tsv',[('-source',s),*[('-out',c) for c in(*cols,'FUVmag','NUVmag','tile')],(cols[0],f'{a-dr:.3f}..{a+dr:.3f}'),(cols[1],f'{d-dd:.3f}..{d+dd:.3f}'),('-out.max','400')],timeout=110)
+    r=[(float(m[cols[0]]),float(m[cols[1]])) for _,m in b or []]; print(n,None if b is None else len(b),'nearest %.0f arcmin'%min(((x-a)**2*.305+(y-d)**2)**.5*60 for x,y in r) if r else '',b[:1] if b else '')

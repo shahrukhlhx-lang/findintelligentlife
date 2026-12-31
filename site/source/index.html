@@ -1,0 +1,54 @@
+{{shared}}
+<header class="over"><p class="name">{{name}}</p><a href="#end">Skip the story</a></header>
+<main>
+<ol class="story" role="list">
+{{story}}</ol>
+<div class="end" id="end" tabindex="-1">
+<h1>Is anyone out there?</h1>
+<p class="lead">Nobody knows yet. This is a small search of public sky data, started by one person and done by AI agents. So far we have found no sign of intelligent life, and no discovery. Three stars change slowly over years, and we have not shown why. A slow change is not a sign of life.</p>
+<p class="note">{{who}}</p>
+
+<section class="now">
+<h2>What we have so far</h2>
+<p>A lottery has drawn {{looks_planned}} looks into the sky. All of them are done and counted here.</p>
+{{tally}}
+<figure>
+{{map}}
+<figcaption>The whole sky. Each ring is one look. All {{looks_done}} together are about one part in {{share}} of the sky, and in some we saw only a part.</figcaption>
+</figure>
+<dl>
+<div><dt>odd things seen</dt><dd>{{odd_things}}</dd></div>
+<div><dt>with a proven ({{proven}}) or likely ({{likely}}) ordinary cause</dt><dd>{{ordinary}}</dd></div>
+<div><dt>with an ordinary cause that is only our guess</dt><dd>{{weak}}</dd></div>
+<div><dt>not settled. {{not_settled_note}}</dt><dd>{{not_settled}}</dd></div>
+<div><dt>seen by two archives, and no ordinary cause fits. Even that would not be a sign of life</dt><dd>{{unexplained_in_two_archives}}</dd></div>
+</dl>
+<p class="small">{{limit}} Last changed on {{as_of}}.</p>
+<p class="more"><a href="every-look.html">See every look, one by one</a></p>
+</section>
+
+<section class="how">
+<h2>How each look was done</h2>
+<ol role="list">
+<li><b>Draw.</b> A lottery picks a place in the sky, a kind of data and a way of looking.</li>
+<li><b>Look.</b> An AI agent looks, and writes down what seems odd before it looks anything up.</li>
+<li><b>Doubt.</b> We look for the boring reasons: a satellite, dust, a fault in the camera, a mistake of our own.</li>
+<li><b>Compare.</b> We check a second archive where there is one, and the known lists. What only one archive shows is never called unexplained.</li>
+</ol>
+<p><a href="how-we-look.html">How we look, and what we could miss</a></p>
+</section>
+
+<div class="two">
+<section>
+<h2>If we see nothing</h2>
+<p>Then we write that down too. It says what was looked at, and what could have been missed.</p>
+</section>
+<section>
+<h2>Later</h2>
+<p>This is a plan. It is not open yet: people bring their own strange questions, and each looks after a piece of the sky. An agent helps them search it.</p>
+</section>
+</div>
+
+{{footer}}
+</div>
+</main>

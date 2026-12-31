@@ -1,0 +1,3 @@
+import runpy,pathlib; X=runpy.run_path(str(pathlib.Path(__file__).with_name('follow-up-lists.py'))); show=X['show']
+for w in ('blue1','blue2'):
+    show(w,'J/A+A/682/A34/erass1-m',30,'erass1'); show(w,'II/339/uvotssc1',5,'uvot'); show(w,'II/370/xmmom6s',5,'xmmom'); show(w,'II/341/vphasp',3,'vphas'); show(w,'II/246/out',3,'2mass'); show(w,'II/367/vhs_dr5',3,'vhs'); show(w,'J/A+A/662/A40',5,'culpan2022'); show(w,'J/MNRAS/508/3877/maincat',5,'gentile2021'); show(w,'J/MNRAS/508/3877',5,'gentile2021all'); show(w,'II/328/allwise',3,'allwise'); show(w,'IX/69',30,'4xmm'); show(w,'IX/68',20,'2sxps'); show(w,'IX/57',10,'csc2')

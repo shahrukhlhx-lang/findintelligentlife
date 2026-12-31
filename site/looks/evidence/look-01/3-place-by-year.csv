@@ -1,0 +1,10 @@
+source,year,arcsec_north_of_gaia_place,error_arcsec,remark
+photograph,1955.226,14.35,0.15,15 neighbour star(s) used to set the plate straight; shift taken out -1.74 arcsec; without it 12.61; error = scatter of the neighbours
+photograph,1989.177,6.61,0.1,15 neighbour star(s) used to set the plate straight; shift taken out -0.04 arcsec; without it 6.56; error = scatter of the neighbours
+Gaia,2017.5,0,0.0001,reference
+ZTF,2018.52,-0.107,0.019,median of 102 red measurements
+ZTF,2019.33,-0.31,0.013,median of 101 red measurements
+ZTF,2020.35,-0.54,0.006,median of 246 red measurements
+ZTF,2021.39,-0.779,0.006,median of 187 red measurements
+ZTF,2022.48,-1.035,0.011,median of 88 red measurements
+ZTF,2023.33,-1.155,0.032,median of 15 red measurements

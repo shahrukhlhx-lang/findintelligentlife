@@ -1,0 +1,196 @@
+[
+ {
+  "look": 16,
+  "title": "A fast star, a faint red one, and a point that grew brighter",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: the words are the same, all three likely. New: another survey does not see the westward motion of the faint star; and we say that the name \"active galaxy\" for the third comes from Gaia itself.",
+  "place": "180.2996 -32.8667",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "Hubble or Euclid pictures. There are none here, so the next kind on our list was taken: Gaia DR4",
+  "used": "Gaia DR4. For the comparison: old photographs, Legacy Surveys, CatWISE, NEOWISE",
+  "way": "What moves differently from its neighbours",
+  "seen": "1,531 Gaia sources in a circle of 0.2 degrees. The motion of 1,396 was compared with their neighbours. The agent looked at up to 65 of them: 191 small sky pictures, and their curves.",
+  "missing": "126 of the light curves were not loaded. Four failed answers of archives were deleted, against our own rule; the questions are kept.",
+  "odd": [
+   {
+    "where": [
+     "180.32286 -32.94792"
+    ],
+    "what": "A star that moves across the sky at about 556 km per second, seen from the Sun.",
+    "cause": "Most probably an old star of the halo of the Milky Way. Such stars do not turn with the disc, so a large part of the speed is our own. Whether it can leave the Milky Way we do not know: we have found no measurement of its speed towards or away from us.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "180.41208 -32.91365"
+    ],
+    "what": "A very faint star that moves apart from the crowd.",
+    "cause": "Most probably a small cool star. It is red enough for that. Its distance is not known, and one of three surveys does not see the westward part of its motion.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "180.37566 -33.00972"
+    ],
+    "what": "A blue point that more than doubled its light between 2017 and 2020.",
+    "cause": "Most probably a quasar: the bright centre of a far galaxy, where matter falls towards a black hole. They change like this. The infrared rose too, later and less. The class “quasar” in the lists comes from Gaia itself. A spectrum is missing.",
+    "state": "explained"
+   }
+  ]
+ },
+ {
+  "look": 17,
+  "title": "A grey band made in the camera, an asteroid we passed over, and a weak hint",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: an asteroid was added. It has long been known; we had missed it, and the repeat test found it. The band was tested in 82 further exposures, not 84. For the second star we now show that part of its difference comes from its place in the field.",
+  "place": "129.5285 +34.7125",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "ZTF, pictures of the sky night by night",
+  "used": "ZTF, twelve nights from 2018 to 2026. For the comparison: Gaia DR3, CatWISE, Legacy Surveys, SDSS",
+  "way": "What moves differently from its neighbours",
+  "seen": "319 stars in twelve star lists; 304 were kept. The agent looked at 144 small pictures and 53 light curves, and sorted 48 points that are there on one or two nights only.",
+  "missing": "The planned test for known asteroids was not made during the look, and our note did not say so. It was made the next day. The planned removal of false rhythms was not done, and one planned error test neither.",
+  "odd": [
+   {
+    "where": [
+     "129.66700 +34.58600"
+    ],
+    "what": "A flat grey band, about one arcminute long, on some nights in 2018 and 2019 and on none of our later ones.",
+    "cause": "Most probably made in the camera, not in the sky. Another part of the camera does not see it on the same night. Perhaps two bright stars at the very edge of the chip cause it. That idea came after we had seen the data, and it does not explain every night. A change of the camera in 2019 would look the same.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "129.42233 +34.81673"
+    ],
+    "what": "A star whose motion in ZTF differs a little from its motion in Gaia.",
+    "cause": "Probably chance or a small error of place in ZTF. Among 266 stars one had to be the most extreme. A third survey does not support the difference.",
+    "state": "explained",
+    "open": "A star whose motion differs a little between two surveys. Probably chance or a small error of place. Nothing more was shown."
+   }
+  ],
+  "second": [
+   "We gave Codex, an AI of another company, 84 small pictures of the place of the band, without our explanation. It found the band clearly in 15 of them, and weaker in 3 more, only in one of the three fields of ZTF. It first sees it on 1 November 2018 and last on 6 May 2019.",
+   "It noticed that the band moves over the chip together with the stars. So it is no fixed fault of the chip. Its best guess is a disturbance when the chip is read out; next, a bright star that leaks into another part of the picture. It gave 1% to a thing in the sky. These are its guesses, not measurements.",
+   "After that we looked for a bright star that could do it, and found the two stars at the edge of the chip. Our own, stricter test found the band in 10 of 40 exposures, on 8 of 31 dates."
+  ]
+ },
+ {
+  "look": 18,
+  "title": "A steady radio point, probably a far galaxy, and a source that one list leaves out",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: the second source is likely, not proven; its width alone does not explain why it is missing. One frequency was wrong in our note: 0.89 GHz, not 0.94. New: we measured the RACS pictures themselves, not only the lists. 31 December 2026, second look: the radio point goes from not settled to likely: the centre of a far galaxy.",
+  "place": "253.3258 -31.7403",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "Radio surveys",
+  "used": "VLASS, four passes from 2018 to 2026, and RACS. For the comparison: Gaia DR3, DECaPS2, CatWISE",
+  "way": "What moves differently from its neighbours",
+  "seen": "3 radio points in VLASS, 18 places from the RACS lists and 30 drawn at random. 16 of the 18 and 28 of the 30 were covered in the four passes. We saw no clear motion of the three points.",
+  "missing": "A strip in the east of the circle. Only two points could be used to line up the passes; that is thin.",
+  "odd": [
+   {
+    "where": [
+     "253.20447 -31.66721"
+    ],
+    "what": "A steady radio point that VLASS sees in all four passes and no RACS list has.",
+    "cause": "Second look, 31 December 2026: Most probably the small bright centre of a far galaxy. It is steady and seems stronger at high frequency, and we found no star at the place. Hot gas should shine about a hundred times brighter in red light than the picture’s limit, unless thick dust hides it. Only one telescope has seen it; a second is the missing test.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "253.18726 -31.67684"
+    ],
+    "what": "A radio source that three RACS lists have and a fourth does not.",
+    "cause": "Most probably it is just at the limit of that list. In the picture behind the list there is a faint spot at the place, close to the limit. Why exactly the list left it out, we do not know.",
+    "state": "explained"
+   }
+  ],
+  "second": [
+   "We gave Codex, an AI of another company, the pictures of the four passes, without our explanation. It found the same point, about 17 times above the noise in all passes together. It says: very likely real, steady, and not moving.",
+   "It thinks a far active galaxy is most likely (90%, in two forms). It gives 5% to hot gas in the Milky Way, 3% to a flaw and 2% to a star. These are its guesses; we did not recalculate them. At that time it stayed not settled; after our own second look it is “likely”."
+  ]
+ },
+ {
+  "look": 19,
+  "title": "A probable quasar that brightened once, false flashes, and a rhythm that probably comes from the telescope",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: the hump is likely a quasar, no more. The false flashes are likely, not proven: pictures from another telescope fit two stars, but cannot show what Gaia counted. New: the light of the four stars follows the direction in which Gaia passes. 31 December 2026, later: a test with made-up signals was added; it shows how much this look misses.",
+  "place": "54.6027 -44.5419",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "Gaia DR4, brightness over time",
+  "used": "Gaia DR4. For the comparison: Gaia DR3, NEOWISE, CatWISE, Legacy Surveys",
+  "way": "The strangest shape or pattern",
+  "seen": "468 light curves in a circle of 0.2 degrees; 399 were judged. The agent looked at 21 strange curves, 30 drawn at random, and sky pictures of eight stars.",
+  "missing": "About 26 sources of the circle, to stay within our limit for downloads.",
+  "odd": [
+   {
+    "where": [
+     "54.44346 -44.41818"
+    ],
+    "what": "A faint point with one great hump: up in 2015, down to less than half by 2017.",
+    "cause": "Most probably a quasar: the bright centre of a far galaxy, which had a strong year. The infrared was a little brighter in 2016, but nearly as bright years later, so it proves no link. A star torn apart by a black hole, or a lens in front of it, is not ruled out. The class “quasar” in the lists comes from Gaia itself. A spectrum is missing.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "54.73062 -44.65970"
+    ],
+    "what": "A star that seems to flash six times, up to 1.8 times its light.",
+    "cause": "Most probably nothing flashed. A second star stands 0.6 arcsec away. In those six passes Gaia did not measure it, and probably counted a part of its light for this star.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "54.74393 -44.67380",
+     "54.56809 -44.59772",
+     "54.51114 -44.46967",
+     "54.67749 -44.69862"
+    ],
+    "what": "Four stars far apart that share one rhythm of about 47 days.",
+    "cause": "Most probably the rhythm of the telescope. Their light depends on the direction in which Gaia passes over them, and that direction comes back in a regular way. A close second star would do this. Another telescope did not test it.",
+    "state": "explained"
+   }
+  ]
+ },
+ {
+  "look": 20,
+  "title": "A double radio source, and the weak radio light of a galaxy",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: the words are the same. That the double is there is sure; that it is one radio galaxy is likely. A chance pair is now named. One frequency was wrong in our note: 0.89 GHz, not 0.94.",
+  "place": "133.2220 -55.1530",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "Pan-STARRS or Legacy Surveys pictures. There are none here, so the next kind on our list was taken: radio",
+  "used": "RACS. For the comparison: SUMSS, DECaPS2, NED",
+  "way": "The strangest shape or pattern",
+  "seen": "14 radio places in a circle of 0.2 degrees, 30 places drawn at random, and the whole circle at two frequencies: 90 small pictures.",
+  "missing": "No picture at 1.66 GHz was found, only the list.",
+  "odd": [
+   {
+    "where": [
+     "133.27200 -55.08840"
+    ],
+    "what": "Two radio spots side by side, 23 to 24 arcsec apart.",
+    "cause": "Most probably the two ends of one radio galaxy, fed by jets from its centre. But no galaxy between them can be picked out among the many stars, and no bridge is seen. Two separate galaxies, near each other or only in the same direction, are not ruled out.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "133.42187 -55.23751"
+    ],
+    "what": "A wide, pale radio patch, just above the noise.",
+    "cause": "Most probably the weak radio light of a galaxy that we see nearly from its edge. It is at the same place and roughly along the same line. Whether gas, young stars or its centre shine is not shown.",
+    "state": "explained"
+   }
+  ]
+ }
+]

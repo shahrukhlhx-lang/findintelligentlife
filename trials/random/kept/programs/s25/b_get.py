@@ -1,0 +1,6 @@
+# b_get.py : object lists of Legacy Survey DR10 (NOIRLab) and Gaia DR3 (IRSA), and the field picture
+from fetch import get; import io; from PIL import Image
+R,D=161.0882,-30.9389
+a=get('https://irsa.ipac.caltech.edu/TAP/sync','raw/gaia3.csv','Gaia DR3 at IRSA',dict(FORMAT='csv',QUERY=f"SELECT source_id,ra,dec,parallax,parallax_error,pmra,pmra_error,pmdec,pmdec_error,ruwe,phot_g_mean_mag,bp_rp FROM gaia_dr3_source WHERE CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',{R},{D},0.201))=1"),timeout=200); print('Gaia',len(a or b''),(a or b'').count(b'\n')-1)
+b=get('https://datalab.noirlab.edu/tap/sync','raw/tractor.csv','Legacy Survey DR10 tractor at NOIRLab',dict(REQUEST='doQuery',LANG='ADQL',FORMAT='csv',MAXREC=20000,QUERY=f"SELECT ra,dec,type,mag_g,mag_r,mag_i,mag_z,maskbits,shape_r,ref_cat,fracflux_r FROM ls_dr10.tractor WHERE q3c_radial_query(ra,dec,{R},{D},0.201) AND mag_r<21"),timeout=110); print('Legacy',len(b or b''),(b or b'').count(b'\n')-1); print((b or b'')[:300].decode())
+c=get('https://www.legacysurvey.org/viewer/jpeg-cutout','raw/field.jpg','Legacy Survey DR10',dict(ra=R,dec=D,layer='ls-dr10',pixscale=1.0,size=1460),timeout=150); print('picture',len(c or b''),Image.open(io.BytesIO(c)).size if c else '')

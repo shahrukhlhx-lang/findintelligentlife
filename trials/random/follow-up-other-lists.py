@@ -1,0 +1,5 @@
+import runpy,pathlib; X=runpy.run_path(str(pathlib.Path(__file__).with_name('follow-up-lists.py'))); show=X['show']
+show('look2','J/A+A/588/A103/cat2rxs',40,'2rxs'); show('look2','V/164/dr5',5,'lamost'); show('look2','I/358/vrot',3,'gaiarot')
+show('look18','J/A+A/682/A34/erass1-m',30,'erass1'); show('look18','II/328/allwise',12,'allwise'); show('look18','II/246/out',10,'2mass'); show('look18','II/367/vhs_dr5',5,'vhs'); show('look18','VIII/65/nvss',60,'nvss'); show('look18','J/A+A/598/A78/table3',60,'tgss'); show('look18','V/127A/mash1',60,'mash'); show('look18','VIII/85/spfluxes',60,'specfind'); show('look18','J/ApJS/255/30/comp',20,'vlass'); show('look18','II/389/ps1_dr2',5,'ps1')
+show('look9','V/164/dr5',5,'lamost'); show('look9','II/328/allwise',4,'allwise'); show('look9','II/246/out',4,'2mass'); show('look9','J/A+A/588/A103/cat2rxs',60,'2rxs')
+show('look15','J/ApJS/255/30/comp',15,'vlass'); show('look15','VIII/92/first14',30,'first'); show('look15','VIII/65/nvss',60,'nvss'); show('look15','II/367/vhs_dr5',5,'vhs'); show('look15','II/319/las9',5,'ukidss'); show('look15','VIII/110/catalog',30,'racsmid'); show('look15','VIII/103/spire250',30,'spire')

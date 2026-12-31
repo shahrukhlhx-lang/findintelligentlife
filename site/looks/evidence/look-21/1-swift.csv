@@ -1,0 +1,4 @@
+what,photons_over_background,error,who
+"large patch, expected from eROSITA",27.7,4.5,"Codex, with an assumed response"
+"large patch, seen by Swift",7.4,5.8,Codex
+"our ring, seen by Swift",11.7,5.2,our count

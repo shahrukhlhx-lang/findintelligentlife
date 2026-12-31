@@ -1,0 +1,22 @@
+which,mjd,median_magnitude,error,measurements
+"this pair, ZTF red",58257.0177,16.676,0.0039,27.0
+"this pair, ZTF red",58546.3961,16.697,0.0064,30.0
+"this pair, ZTF red",58995.3655,16.711,0.0078,25.0
+"this pair, ZTF red",59254.6665,16.723,0.0038,54.0
+"this pair, ZTF red",59718.6369,16.736,0.0053,22.0
+"this pair, ZTF red",60046.2971,16.7535,0.0044,28.0
+"this pair, ZTF red",60372.6339,16.78,0.01,25.0
+"this pair, ZTF red",60710.0231,16.786,0.0064,30.0
+"this pair, Gaia",57163.4732,16.7279,0.0058,10.0
+"this pair, Gaia",57552.7214,16.7134,0.0062,15.0
+"this pair, Gaia",57863.3318,16.7474,0.0038,25.0
+"this pair, Gaia",58286.4698,16.7388,0.003,15.0
+"this pair, Gaia",58666.263,16.8335,0.0408,10.0
+"calm star (thing 1), ZTF",58257.0177,15.692,0.0025,27.0
+"calm star (thing 1), ZTF",58501.8942,15.683,0.0068,24.0
+"calm star (thing 1), ZTF",59071.0015,15.678,0.0072,13.0
+"calm star (thing 1), ZTF",59255.1236,15.686,0.002,57.0
+"calm star (thing 1), ZTF",59733.0017,15.683,0.0023,24.0
+"calm star (thing 1), ZTF",60049.8522,15.683,0.0037,31.0
+"calm star (thing 1), ZTF",60370.4302,15.6905,0.0026,26.0
+"calm star (thing 1), ZTF",60709.7481,15.681,0.0019,33.0

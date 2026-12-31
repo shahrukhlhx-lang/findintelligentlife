@@ -1,0 +1,19 @@
+
+plate J epoch 1975.605 date 1975-08-08 shape (536, 536) range [ 5940.  7176. 18844.]
+  270 isolated Gaia stars, 263 measured, scale 0.671", date 1975.61, first shift 0.05 -0.01"
+  255 stars in the fit, scatter [0.06310562 0.06856818]; star: height 9052 (sky noise 796), width 1.01" (stars 1.17); offset from Gaia path -0.06 -0.03"; 585 equal stars scatter [0.07427537 0.077946  ], wild 12%; motion -5.4 +- 1.8, -10.5 +- 1.9; from Gaia -0.8 -0.4 errors, from zero -3.0 -5.4
+
+plate E epoch 1985.387 date 1985-05-20 shape (536, 536) range [ 3271.  4452. 18135.]
+  270 isolated Gaia stars, 256 measured, scale 0.674", date 1985.39, first shift 0.00 0.06"
+  243 stars in the fit, scatter [0.07234552 0.09534096]; star: height 2300 (sky noise 807), width 1.45" (stars 1.27); offset from Gaia path -0.65 -0.06"; 377 equal stars scatter [0.29482382 0.33736644], wild 19%; motion 14.3 +- 9.6, -9.3 +- 11.0; from Gaia -2.2 -0.2 errors, from zero 1.5 -0.8
+
+plate R epoch 1992.586 date 1992-08-01 shape (536, 536) range [ 6098.  7721. 20124.]
+  270 isolated Gaia stars, 254 measured, scale 0.671", date 1992.59, first shift 0.19 0.14"
+  236 stars in the fit, scatter [0.07940711 0.09242531]; star: height 2827 (sky noise 1007), width 0.92" (stars 1.30); offset from Gaia path 0.07 0.08"; 430 equal stars scatter [0.31115936 0.30370588], wild 27%; motion -10.0 +- 13.3, -14.6 +- 13.0; from Gaia 0.2 0.3 errors, from zero -0.8 -1.1
+
+plate I epoch 1979.374 date 1979-05-15 shape (536, 536) range [ 4244.  5644. 17299.]
+  270 isolated Gaia stars, 261 measured, scale 0.671", date 1979.37, first shift 0.10 0.00"
+  205 stars in the fit, scatter [0.08805743 0.09132249]; star: height 742 (sky noise 672), width 2.09" (stars 1.15); offset from Gaia path -0.76 -2.95"; 265 equal stars scatter [1.9608085 2.339782 ], wild 7%; motion 13.7 +- 53.5, 69.3 +- 63.9; from Gaia -0.4 -1.3 errors, from zero 0.3 1.1
+
+DECam: 30 pictures 2017.7 to 2019.3, stars per fit 61; motion -22.4 +- 7.0, -14.0 +- 11.1 (path of Gaia not used)
+  control, 31 equally bright neighbours: DECam minus Gaia, scatter [26.00072201 30.81038941] middle [1.6534051  4.83473673]

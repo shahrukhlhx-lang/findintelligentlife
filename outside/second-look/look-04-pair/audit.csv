@@ -1,0 +1,616 @@
+star,band (p=pooled),test,decision method,permutations as extreme,permutations done,p for decision,adjusted p,passed
+1,g,scatter,binomial,,,0.9572947054435978,1,False
+1,g,period,stopped for futility (assigned 1),200,516,1,1,False
+1,g,trend,stopped for futility (assigned 1),200,267,1,1,False
+1,g,interval,stopped for futility (assigned 1),200,235,1,1,False
+1,g,residual interval,stopped for futility (assigned 1),200,1339,1,1,False
+1,r,scatter,binomial,,,0.7286949209770627,1,False
+1,r,period,stopped for futility (assigned 1),200,200,1,1,False
+1,r,trend,stopped for futility (assigned 1),200,221,1,1,False
+1,r,interval,stopped for futility (assigned 1),200,407,1,1,False
+1,r,residual interval,stopped for futility (assigned 1),200,505,1,1,False
+1,p,scatter,binomial,,,0.9992209146945972,1,False
+1,p,period,stopped for futility (assigned 1),200,231,1,1,False
+1,p,trend,stopped for futility (assigned 1),200,808,1,1,False
+1,p,interval,too few nights,,,1,1,False
+1,p,residual interval,too few nights,,,1,1,False
+2,g,scatter,binomial,,,0.9572947054435978,1,False
+2,g,period,stopped for futility (assigned 1),200,271,1,1,False
+2,g,trend,stopped for futility (assigned 1),200,1508,1,1,False
+2,g,interval,stopped for futility (assigned 1),200,1718,1,1,False
+2,g,residual interval,too few nights,,,1,1,False
+2,r,scatter,binomial,,,0.7286949209770627,1,False
+2,r,period,stopped for futility (assigned 1),200,264,1,1,False
+2,r,trend,stopped for futility (assigned 1),200,350,1,1,False
+2,r,interval,stopped for futility (assigned 1),200,536,1,1,False
+2,r,residual interval,stopped for futility (assigned 1),200,2473,1,1,False
+2,p,scatter,binomial,,,0.8088228393219326,1,False
+2,p,period,stopped for futility (assigned 1),200,641,1,1,False
+2,p,trend,stopped for futility (assigned 1),200,1054,1,1,False
+2,p,interval,stopped for futility (assigned 1),200,761,1,1,False
+2,p,residual interval,stopped for futility (assigned 1),200,459,1,1,False
+3,g,scatter,binomial,,,0.9728047208614558,1,False
+3,g,period,stopped for futility (assigned 1),200,304,1,1,False
+3,g,trend,stopped for futility (assigned 1),200,430,1,1,False
+3,g,interval,stopped for futility (assigned 1),200,1017,1,1,False
+3,g,residual interval,stopped for futility (assigned 1),200,1102,1,1,False
+3,r,scatter,binomial,,,0.9999532965644988,1,False
+3,r,period,stopped for futility (assigned 1),200,279,1,1,False
+3,r,trend,stopped for futility (assigned 1),200,358,1,1,False
+3,r,interval,stopped for futility (assigned 1),200,630,1,1,False
+3,r,residual interval,stopped for futility (assigned 1),200,1093,1,1,False
+3,p,scatter,binomial,,,0.9995839789527309,1,False
+3,p,period,stopped for futility (assigned 1),200,424,1,1,False
+3,p,trend,stopped for futility (assigned 1),200,307,1,1,False
+3,p,interval,stopped for futility (assigned 1),200,491,1,1,False
+3,p,residual interval,stopped for futility (assigned 1),200,624,1,1,False
+4,g,scatter,binomial,,,0.016680014448471003,1,False
+4,g,period,stopped for futility (assigned 1),200,3306,1,1,False
+4,g,trend,stopped for futility (assigned 1),200,266,1,1,False
+4,g,interval,stopped for futility (assigned 1),200,715,1,1,False
+4,g,residual interval,stopped for futility (assigned 1),200,686,1,1,False
+4,r,scatter,binomial,,,0.7286949209770627,1,False
+4,r,period,stopped for futility (assigned 1),200,383,1,1,False
+4,r,trend,stopped for futility (assigned 1),200,1795,1,1,False
+4,r,interval,stopped for futility (assigned 1),200,2254,1,1,False
+4,r,residual interval,stopped for futility (assigned 1),200,551,1,1,False
+4,p,scatter,binomial,,,0.11055800958149768,1,False
+4,p,period,stopped for futility (assigned 1),200,309,1,1,False
+4,p,trend,stopped for futility (assigned 1),200,459,1,1,False
+4,p,interval,stopped for futility (assigned 1),200,808,1,1,False
+4,p,residual interval,stopped for futility (assigned 1),200,306,1,1,False
+5,g,scatter,binomial,,,0.8183229061679734,1,False
+5,g,period,stopped for futility (assigned 1),200,302,1,1,False
+5,g,trend,stopped for futility (assigned 1),200,738,1,1,False
+5,g,interval,stopped for futility (assigned 1),200,4033,1,1,False
+5,g,residual interval,stopped for futility (assigned 1),200,457,1,1,False
+5,r,scatter,binomial,,,0.5,1,False
+5,r,period,stopped for futility (assigned 1),200,977,1,1,False
+5,r,trend,stopped for futility (assigned 1),200,634,1,1,False
+5,r,interval,stopped for futility (assigned 1),200,314,1,1,False
+5,r,residual interval,stopped for futility (assigned 1),200,504,1,1,False
+5,p,scatter,binomial,,,0.8088228393219326,1,False
+5,p,period,stopped for futility (assigned 1),200,241,1,1,False
+5,p,trend,stopped for futility (assigned 1),200,480,1,1,False
+5,p,interval,stopped for futility (assigned 1),200,536,1,1,False
+5,p,residual interval,stopped for futility (assigned 1),200,18660,1,1,False
+6,g,scatter,binomial,,,0.9984056607475981,1,False
+6,g,period,stopped for futility (assigned 1),200,300,1,1,False
+6,g,trend,stopped for futility (assigned 1),200,328,1,1,False
+6,g,interval,stopped for futility (assigned 1),200,555,1,1,False
+6,g,residual interval,stopped for futility (assigned 1),200,212,1,1,False
+6,r,scatter,binomial,,,0.5,1,False
+6,r,period,stopped for futility (assigned 1),200,699,1,1,False
+6,r,trend,stopped for futility (assigned 1),200,461,1,1,False
+6,r,interval,stopped for futility (assigned 1),200,3209,1,1,False
+6,r,residual interval,stopped for futility (assigned 1),200,745,1,1,False
+6,p,scatter,binomial,,,0.9992209146945972,1,False
+6,p,period,stopped for futility (assigned 1),200,601,1,1,False
+6,p,trend,stopped for futility (assigned 1),200,423,1,1,False
+6,p,interval,stopped for futility (assigned 1),200,422,1,1,False
+6,p,residual interval,stopped for futility (assigned 1),200,556,1,1,False
+7,g,scatter,binomial,,,0.016680014448471003,1,False
+7,g,period,stopped for futility (assigned 1),200,279,1,1,False
+7,g,trend,stopped for futility (assigned 1),200,302,1,1,False
+7,g,interval,stopped for futility (assigned 1),200,224,1,1,False
+7,g,residual interval,stopped for futility (assigned 1),200,216,1,1,False
+7,r,scatter,binomial,,,0.26919701314608413,1,False
+7,r,period,stopped for futility (assigned 1),200,373,1,1,False
+7,r,trend,stopped for futility (assigned 1),200,232,1,1,False
+7,r,interval,stopped for futility (assigned 1),200,205,1,1,False
+7,r,residual interval,stopped for futility (assigned 1),200,204,1,1,False
+7,p,scatter,binomial,,,0.07932685709616127,1,False
+7,p,period,stopped for futility (assigned 1),200,307,1,1,False
+7,p,trend,stopped for futility (assigned 1),200,299,1,1,False
+7,p,interval,stopped for futility (assigned 1),200,1486,1,1,False
+7,p,residual interval,too few nights,,,1,1,False
+8,g,scatter,binomial,,,0.9728047208614558,1,False
+8,g,period,stopped for futility (assigned 1),200,310,1,1,False
+8,g,trend,stopped for futility (assigned 1),200,2287,1,1,False
+8,g,interval,stopped for futility (assigned 1),200,788,1,1,False
+8,g,residual interval,stopped for futility (assigned 1),200,621,1,1,False
+8,r,scatter,binomial,,,0.05188469143635893,1,False
+8,r,period,stopped for futility (assigned 1),200,992,1,1,False
+8,r,trend,stopped for futility (assigned 1),200,225,1,1,False
+8,r,interval,stopped for futility (assigned 1),200,1310,1,1,False
+8,r,residual interval,too few nights,,,1,1,False
+8,p,scatter,binomial,,,0.5693155344744223,1,False
+8,p,period,stopped for futility (assigned 1),200,726,1,1,False
+8,p,trend,stopped for futility (assigned 1),200,14086,1,1,False
+8,p,interval,stopped for futility (assigned 1),200,2150,1,1,False
+8,p,residual interval,stopped for futility (assigned 1),200,846,1,1,False
+9,g,scatter,binomial,,,0.38101810976462164,1,False
+9,g,period,stopped for futility (assigned 1),200,595,1,1,False
+9,g,trend,stopped for futility (assigned 1),200,492,1,1,False
+9,g,interval,stopped for futility (assigned 1),200,1058,1,1,False
+9,g,residual interval,too few nights,,,1,1,False
+9,r,scatter,binomial,,,0.6575706113927984,1,False
+9,r,period,stopped for futility (assigned 1),200,230,1,1,False
+9,r,trend,stopped for futility (assigned 1),200,8961,1,1,False
+9,r,interval,stopped for futility (assigned 1),200,220,1,1,False
+9,r,residual interval,stopped for futility (assigned 1),200,276,1,1,False
+9,p,scatter,binomial,,,0.5693155344744223,1,False
+9,p,period,stopped for futility (assigned 1),200,340,1,1,False
+9,p,trend,stopped for futility (assigned 1),200,1931,1,1,False
+9,p,interval,stopped for futility (assigned 1),200,366,1,1,False
+9,p,residual interval,too few nights,,,1,1,False
+10,g,scatter,binomial,,,0.7601537502162565,1,False
+10,g,period,stopped for futility (assigned 1),200,218,1,1,False
+10,g,trend,stopped for futility (assigned 1),200,273,1,1,False
+10,g,interval,stopped for futility (assigned 1),200,246,1,1,False
+10,g,residual interval,stopped for futility (assigned 1),200,213,1,1,False
+10,r,scatter,binomial,,,0.7916125794554504,1,False
+10,r,period,stopped for futility (assigned 1),200,2908,1,1,False
+10,r,trend,stopped for futility (assigned 1),200,736,1,1,False
+10,r,interval,stopped for futility (assigned 1),200,603,1,1,False
+10,r,residual interval,stopped for futility (assigned 1),200,395,1,1,False
+10,p,scatter,binomial,,,0.6998526911448663,1,False
+10,p,period,stopped for futility (assigned 1),200,7220,1,1,False
+10,p,trend,stopped for futility (assigned 1),200,261,1,1,False
+10,p,interval,too few nights,,,1,1,False
+10,p,residual interval,stopped for futility (assigned 1),200,406,1,1,False
+11,g,scatter,binomial,,,0.9969536851639677,1,False
+11,g,period,stopped for futility (assigned 1),200,235,1,1,False
+11,g,trend,stopped for futility (assigned 1),200,271,1,1,False
+11,g,interval,stopped for futility (assigned 1),200,901,1,1,False
+11,g,residual interval,stopped for futility (assigned 1),200,572,1,1,False
+11,r,scatter,binomial,,,0.7286949209770627,1,False
+11,r,period,stopped for futility (assigned 1),200,235,1,1,False
+11,r,trend,stopped for futility (assigned 1),200,796,1,1,False
+11,r,interval,too few nights,,,1,1,False
+11,r,residual interval,stopped for futility (assigned 1),200,362,1,1,False
+11,p,scatter,binomial,,,0.9999476529135671,1,False
+11,p,period,stopped for futility (assigned 1),200,684,1,1,False
+11,p,trend,stopped for futility (assigned 1),200,253,1,1,False
+11,p,interval,stopped for futility (assigned 1),200,953,1,1,False
+11,p,residual interval,stopped for futility (assigned 1),200,784,1,1,False
+12,g,scatter,binomial,,,0.016680014448471003,1,False
+12,g,period,stopped for futility (assigned 1),200,258,1,1,False
+12,g,trend,stopped for futility (assigned 1),200,89938,1,1,False
+12,g,interval,exact rank sum,110,200000,0.000541965780604145,0.3333089550715492,False
+12,g,residual interval,stopped for futility (assigned 1),200,6399,1,1,False
+12,r,scatter,binomial,,,0.11143882729168814,1,False
+12,r,period,stopped for futility (assigned 1),200,272,1,1,False
+12,r,trend,stopped for futility (assigned 1),200,8883,1,1,False
+12,r,interval,stopped for futility (assigned 1),200,1138,1,1,False
+12,r,residual interval,stopped for futility (assigned 1),200,136980,1,1,False
+12,p,scatter,binomial,,,0.027085400193616507,1,False
+12,p,period,stopped for futility (assigned 1),200,322,1,1,False
+12,p,trend,permutation,90,200000,0.00045499772501137495,0.2798236008819956,False
+12,p,interval,exact rank sum,33,200000,0.00015924462774093655,0.09793544606067597,False
+12,p,residual interval,stopped for futility (assigned 1),200,154362,1,1,False
+13,g,scatter,binomial,,,0.8183229061679734,1,False
+13,g,period,stopped for futility (assigned 1),200,229,1,1,False
+13,g,trend,stopped for futility (assigned 1),200,465,1,1,False
+13,g,interval,stopped for futility (assigned 1),200,1564,1,1,False
+13,g,residual interval,stopped for futility (assigned 1),200,2118,1,1,False
+13,r,scatter,binomial,,,0.8475574046488621,1,False
+13,r,period,stopped for futility (assigned 1),200,228,1,1,False
+13,r,trend,stopped for futility (assigned 1),200,265,1,1,False
+13,r,interval,stopped for futility (assigned 1),200,741,1,1,False
+13,r,residual interval,stopped for futility (assigned 1),200,644,1,1,False
+13,p,scatter,binomial,,,0.669415158430592,1,False
+13,p,period,stopped for futility (assigned 1),200,360,1,1,False
+13,p,trend,stopped for futility (assigned 1),200,419,1,1,False
+13,p,interval,stopped for futility (assigned 1),200,3855,1,1,False
+13,p,residual interval,stopped for futility (assigned 1),200,15112,1,1,False
+14,g,scatter,binomial,,,0.5401965845389791,1,False
+14,g,period,stopped for futility (assigned 1),200,222,1,1,False
+14,g,trend,stopped for futility (assigned 1),200,351,1,1,False
+14,g,interval,stopped for futility (assigned 1),200,465,1,1,False
+14,g,residual interval,stopped for futility (assigned 1),200,723,1,1,False
+14,r,scatter,binomial,,,0.11143882729168814,1,False
+14,r,period,stopped for futility (assigned 1),200,277,1,1,False
+14,r,trend,stopped for futility (assigned 1),200,649,1,1,False
+14,r,interval,stopped for futility (assigned 1),200,234,1,1,False
+14,r,residual interval,stopped for futility (assigned 1),200,531,1,1,False
+14,p,scatter,binomial,,,0.5,1,False
+14,p,period,stopped for futility (assigned 1),200,927,1,1,False
+14,p,trend,stopped for futility (assigned 1),200,401,1,1,False
+14,p,interval,stopped for futility (assigned 1),200,1220,1,1,False
+14,p,residual interval,stopped for futility (assigned 1),200,2018,1,1,False
+15,g,scatter,binomial,,,0.9055766400955487,1,False
+15,g,period,stopped for futility (assigned 1),200,1346,1,1,False
+15,g,trend,stopped for futility (assigned 1),200,656,1,1,False
+15,g,interval,stopped for futility (assigned 1),200,1826,1,1,False
+15,g,residual interval,too few nights,,,1,1,False
+15,r,scatter,binomial,,,0.8885611727083118,1,False
+15,r,period,stopped for futility (assigned 1),200,526,1,1,False
+15,r,trend,stopped for futility (assigned 1),200,3632,1,1,False
+15,r,interval,stopped for futility (assigned 1),200,374,1,1,False
+15,r,residual interval,stopped for futility (assigned 1),200,297,1,1,False
+15,p,scatter,binomial,,,0.6998526911448663,1,False
+15,p,period,stopped for futility (assigned 1),200,6089,1,1,False
+15,p,trend,stopped for futility (assigned 1),200,2015,1,1,False
+15,p,interval,stopped for futility (assigned 1),200,219,1,1,False
+15,p,residual interval,stopped for futility (assigned 1),200,271,1,1,False
+16,g,scatter,binomial,,,0.9984056607475981,1,False
+16,g,period,stopped for futility (assigned 1),200,2540,1,1,False
+16,g,trend,stopped for futility (assigned 1),200,686,1,1,False
+16,g,interval,stopped for futility (assigned 1),200,352,1,1,False
+16,g,residual interval,stopped for futility (assigned 1),200,922,1,1,False
+16,r,scatter,binomial,,,0.9978870980391586,1,False
+16,r,period,stopped for futility (assigned 1),200,501,1,1,False
+16,r,trend,stopped for futility (assigned 1),200,284,1,1,False
+16,r,interval,stopped for futility (assigned 1),200,231,1,1,False
+16,r,residual interval,stopped for futility (assigned 1),200,205,1,1,False
+16,p,scatter,binomial,,,0.9998921117376094,1,False
+16,p,period,stopped for futility (assigned 1),200,825,1,1,False
+16,p,trend,stopped for futility (assigned 1),200,280,1,1,False
+16,p,interval,stopped for futility (assigned 1),200,344,1,1,False
+16,p,residual interval,stopped for futility (assigned 1),200,240,1,1,False
+17,g,scatter,binomial,,,0.7601537502162565,1,False
+17,g,period,stopped for futility (assigned 1),200,282,1,1,False
+17,g,trend,stopped for futility (assigned 1),200,201,1,1,False
+17,g,interval,stopped for futility (assigned 1),200,389,1,1,False
+17,g,residual interval,stopped for futility (assigned 1),200,576,1,1,False
+17,r,scatter,binomial,,,0.2713050790229373,1,False
+17,r,period,stopped for futility (assigned 1),200,379,1,1,False
+17,r,trend,stopped for futility (assigned 1),200,741,1,1,False
+17,r,interval,stopped for futility (assigned 1),200,4419,1,1,False
+17,r,residual interval,stopped for futility (assigned 1),200,1422,1,1,False
+17,p,scatter,binomial,,,0.5,1,False
+17,p,period,stopped for futility (assigned 1),200,646,1,1,False
+17,p,trend,stopped for futility (assigned 1),200,217,1,1,False
+17,p,interval,stopped for futility (assigned 1),200,389,1,1,False
+17,p,residual interval,stopped for futility (assigned 1),200,398,1,1,False
+18,g,scatter,binomial,,,0.04270529455640217,1,False
+18,g,period,stopped for futility (assigned 1),200,249,1,1,False
+18,g,trend,stopped for futility (assigned 1),200,1255,1,1,False
+18,g,interval,stopped for futility (assigned 1),200,626,1,1,False
+18,g,residual interval,stopped for futility (assigned 1),200,800,1,1,False
+18,r,scatter,binomial,,,0.9373271514057537,1,False
+18,r,period,stopped for futility (assigned 1),200,200,1,1,False
+18,r,trend,stopped for futility (assigned 1),200,201,1,1,False
+18,r,interval,stopped for futility (assigned 1),200,377,1,1,False
+18,r,residual interval,stopped for futility (assigned 1),200,213,1,1,False
+18,p,scatter,binomial,,,0.2697097761408595,1,False
+18,p,period,stopped for futility (assigned 1),200,4150,1,1,False
+18,p,trend,stopped for futility (assigned 1),200,17247,1,1,False
+18,p,interval,stopped for futility (assigned 1),200,2117,1,1,False
+18,p,residual interval,stopped for futility (assigned 1),200,5278,1,1,False
+19,g,scatter,binomial,,,0.0003849413203636323,0.23673891202363387,False
+19,g,period,stopped for futility (assigned 1),200,230,1,1,False
+19,g,trend,stopped for futility (assigned 1),200,13411,1,1,False
+19,g,interval,stopped for futility (assigned 1),200,12567,1,1,False
+19,g,residual interval,stopped for futility (assigned 1),200,7161,1,1,False
+19,r,scatter,binomial,,,0.3424293886072016,1,False
+19,r,period,stopped for futility (assigned 1),200,310,1,1,False
+19,r,trend,stopped for futility (assigned 1),200,3991,1,1,False
+19,r,interval,stopped for futility (assigned 1),200,424,1,1,False
+19,r,residual interval,stopped for futility (assigned 1),200,585,1,1,False
+19,p,scatter,binomial,,,0.011371634064122485,1,False
+19,p,period,stopped for futility (assigned 1),200,250,1,1,False
+19,p,trend,permutation,126,200000,0.0006349968250158749,0.39052304738476307,False
+19,p,interval,stopped for futility (assigned 1),200,78921,1,1,False
+19,p,residual interval,stopped for futility (assigned 1),200,5213,1,1,False
+20,g,scatter,binomial,,,0.7601537502162565,1,False
+20,g,period,stopped for futility (assigned 1),200,200,1,1,False
+20,g,trend,stopped for futility (assigned 1),200,1681,1,1,False
+20,g,interval,stopped for futility (assigned 1),200,307,1,1,False
+20,g,residual interval,stopped for futility (assigned 1),200,342,1,1,False
+20,r,scatter,binomial,,,0.5,1,False
+20,r,period,stopped for futility (assigned 1),200,580,1,1,False
+20,r,trend,stopped for futility (assigned 1),200,1492,1,1,False
+20,r,interval,stopped for futility (assigned 1),200,579,1,1,False
+20,r,residual interval,stopped for futility (assigned 1),200,577,1,1,False
+20,p,scatter,binomial,,,0.19117716067806748,1,False
+20,p,period,stopped for futility (assigned 1),200,1304,1,1,False
+20,p,trend,stopped for futility (assigned 1),200,1500,1,1,False
+20,p,interval,stopped for futility (assigned 1),200,273,1,1,False
+20,p,residual interval,stopped for futility (assigned 1),200,844,1,1,False
+21,g,scatter,binomial,,,0.9055766400955487,1,False
+21,g,period,stopped for futility (assigned 1),200,1939,1,1,False
+21,g,trend,stopped for futility (assigned 1),200,17881,1,1,False
+21,g,interval,exact rank sum,170,200000,0.0008381775905605607,0.5154792181947448,False
+21,g,residual interval,exact rank sum,19,200000,0.0001119531243512334,0.06885117147600854,False
+21,r,scatter,binomial,,,0.7286949209770627,1,False
+21,r,period,stopped for futility (assigned 1),200,207,1,1,False
+21,r,trend,stopped for futility (assigned 1),200,325,1,1,False
+21,r,interval,stopped for futility (assigned 1),200,376,1,1,False
+21,r,residual interval,stopped for futility (assigned 1),200,1143,1,1,False
+21,p,scatter,binomial,,,0.7576398909357347,1,False
+21,p,period,stopped for futility (assigned 1),200,613,1,1,False
+21,p,trend,stopped for futility (assigned 1),200,1240,1,1,False
+21,p,interval,stopped for futility (assigned 1),200,3802,1,1,False
+21,p,residual interval,stopped for futility (assigned 1),200,2302,1,1,False
+22,g,scatter,binomial,,,0.18167709383202657,1,False
+22,g,period,stopped for futility (assigned 1),200,200,1,1,False
+22,g,trend,stopped for futility (assigned 1),200,234,1,1,False
+22,g,interval,stopped for futility (assigned 1),200,2888,1,1,False
+22,g,residual interval,stopped for futility (assigned 1),200,2186,1,1,False
+22,r,scatter,binomial,,,0.003979727711223341,1,False
+22,r,period,stopped for futility (assigned 1),200,445,1,1,False
+22,r,trend,stopped for futility (assigned 1),200,586,1,1,False
+22,r,interval,stopped for futility (assigned 1),200,314,1,1,False
+22,r,residual interval,stopped for futility (assigned 1),200,246,1,1,False
+22,p,scatter,binomial,,,0.0007790853054027827,0.47913746282271136,False
+22,p,period,stopped for futility (assigned 1),200,257,1,1,False
+22,p,trend,stopped for futility (assigned 1),200,296,1,1,False
+22,p,interval,stopped for futility (assigned 1),200,448,1,1,False
+22,p,residual interval,stopped for futility (assigned 1),200,338,1,1,False
+23,g,scatter,binomial,,,0.9225921074827856,1,False
+23,g,period,stopped for futility (assigned 1),200,3444,1,1,False
+23,g,trend,stopped for futility (assigned 1),200,235,1,1,False
+23,g,interval,stopped for futility (assigned 1),200,402,1,1,False
+23,g,residual interval,stopped for futility (assigned 1),200,258,1,1,False
+23,r,scatter,binomial,,,0.41960683092204165,1,False
+23,r,period,stopped for futility (assigned 1),200,475,1,1,False
+23,r,trend,stopped for futility (assigned 1),200,279,1,1,False
+23,r,interval,stopped for futility (assigned 1),200,203,1,1,False
+23,r,residual interval,stopped for futility (assigned 1),200,202,1,1,False
+23,p,scatter,binomial,,,0.6365619485167722,1,False
+23,p,period,stopped for futility (assigned 1),200,1254,1,1,False
+23,p,trend,stopped for futility (assigned 1),200,223,1,1,False
+23,p,interval,stopped for futility (assigned 1),200,204,1,1,False
+23,p,residual interval,stopped for futility (assigned 1),200,246,1,1,False
+24,g,scatter,binomial,,,0.4598034154610208,1,False
+24,g,period,stopped for futility (assigned 1),200,621,1,1,False
+24,g,trend,stopped for futility (assigned 1),200,375,1,1,False
+24,g,interval,too few nights,,,1,1,False
+24,g,residual interval,stopped for futility (assigned 1),200,702,1,1,False
+24,r,scatter,binomial,,,0.9907833235342687,1,False
+24,r,period,stopped for futility (assigned 1),200,630,1,1,False
+24,r,trend,stopped for futility (assigned 1),200,688,1,1,False
+24,r,interval,stopped for futility (assigned 1),200,442,1,1,False
+24,r,residual interval,stopped for futility (assigned 1),200,506,1,1,False
+24,p,scatter,binomial,,,0.7576398909357347,1,False
+24,p,period,stopped for futility (assigned 1),200,761,1,1,False
+24,p,trend,stopped for futility (assigned 1),200,691,1,1,False
+24,p,interval,stopped for futility (assigned 1),200,257,1,1,False
+24,p,residual interval,stopped for futility (assigned 1),200,206,1,1,False
+25,g,scatter,binomial,,,0.06464629197678662,1,False
+25,g,period,stopped for futility (assigned 1),200,738,1,1,False
+25,g,trend,stopped for futility (assigned 1),200,1119,1,1,False
+25,g,interval,stopped for futility (assigned 1),200,225,1,1,False
+25,g,residual interval,stopped for futility (assigned 1),200,2029,1,1,False
+25,r,scatter,binomial,,,0.06267284859424625,1,False
+25,r,period,stopped for futility (assigned 1),200,1755,1,1,False
+25,r,trend,stopped for futility (assigned 1),200,230,1,1,False
+25,r,interval,stopped for futility (assigned 1),200,906,1,1,False
+25,r,residual interval,stopped for futility (assigned 1),200,268,1,1,False
+25,p,scatter,binomial,,,0.04762670571625904,1,False
+25,p,period,stopped for futility (assigned 1),200,818,1,1,False
+25,p,trend,stopped for futility (assigned 1),200,628,1,1,False
+25,p,interval,stopped for futility (assigned 1),200,381,1,1,False
+25,p,residual interval,stopped for futility (assigned 1),200,432,1,1,False
+26,g,scatter,binomial,,,0.3068672338150695,1,False
+26,g,period,stopped for futility (assigned 1),200,235,1,1,False
+26,g,trend,stopped for futility (assigned 1),200,2698,1,1,False
+26,g,interval,stopped for futility (assigned 1),200,27635,1,1,False
+26,g,residual interval,stopped for futility (assigned 1),200,4172,1,1,False
+26,r,scatter,binomial,,,0.948115308563641,1,False
+26,r,period,stopped for futility (assigned 1),200,600,1,1,False
+26,r,trend,stopped for futility (assigned 1),200,22548,1,1,False
+26,r,interval,stopped for futility (assigned 1),200,5691,1,1,False
+26,r,residual interval,stopped for futility (assigned 1),200,1535,1,1,False
+26,p,scatter,binomial,,,0.7576398909357347,1,False
+26,p,period,stopped for futility (assigned 1),200,259,1,1,False
+26,p,trend,stopped for futility (assigned 1),200,31243,1,1,False
+26,p,interval,exact rank sum,36,200000,0.00014724440441723694,0.09055530871660071,False
+26,p,residual interval,exact rank sum,17,200000,8.689499213333005e-05,0.05344042016199798,False
+27,g,scatter,binomial,,,0.009845092399923422,1,False
+27,g,period,stopped for futility (assigned 1),200,3341,1,1,False
+27,g,trend,stopped for futility (assigned 1),200,338,1,1,False
+27,g,interval,stopped for futility (assigned 1),200,873,1,1,False
+27,g,residual interval,stopped for futility (assigned 1),200,1187,1,1,False
+27,r,scatter,binomial,,,0.2713050790229373,1,False
+27,r,period,stopped for futility (assigned 1),200,342,1,1,False
+27,r,trend,stopped for futility (assigned 1),200,407,1,1,False
+27,r,interval,stopped for futility (assigned 1),200,303,1,1,False
+27,r,residual interval,stopped for futility (assigned 1),200,269,1,1,False
+27,p,scatter,binomial,,,0.43068446552557776,1,False
+27,p,period,stopped for futility (assigned 1),200,320,1,1,False
+27,p,trend,stopped for futility (assigned 1),200,354,1,1,False
+27,p,interval,stopped for futility (assigned 1),200,222,1,1,False
+27,p,residual interval,stopped for futility (assigned 1),200,206,1,1,False
+28,g,scatter,binomial,,,0.012495368296299015,1,False
+28,g,period,stopped for futility (assigned 1),200,358,1,1,False
+28,g,trend,stopped for futility (assigned 1),200,1543,1,1,False
+28,g,interval,stopped for futility (assigned 1),200,7653,1,1,False
+28,g,residual interval,stopped for futility (assigned 1),200,2402,1,1,False
+28,r,scatter,binomial,,,0.2713050790229373,1,False
+28,r,period,stopped for futility (assigned 1),200,279,1,1,False
+28,r,trend,stopped for futility (assigned 1),200,594,1,1,False
+28,r,interval,stopped for futility (assigned 1),200,442,1,1,False
+28,r,residual interval,stopped for futility (assigned 1),200,574,1,1,False
+28,p,scatter,binomial,,,0.11055800958149768,1,False
+28,p,period,stopped for futility (assigned 1),200,375,1,1,False
+28,p,trend,stopped for futility (assigned 1),200,639,1,1,False
+28,p,interval,stopped for futility (assigned 1),200,850,1,1,False
+28,p,residual interval,stopped for futility (assigned 1),200,605,1,1,False
+29,g,scatter,binomial,,,0.9944127278926144,1,False
+29,g,period,stopped for futility (assigned 1),200,256,1,1,False
+29,g,trend,stopped for futility (assigned 1),200,928,1,1,False
+29,g,interval,stopped for futility (assigned 1),200,630,1,1,False
+29,g,residual interval,stopped for futility (assigned 1),200,1268,1,1,False
+29,r,scatter,binomial,,,0.7916125794554504,1,False
+29,r,period,stopped for futility (assigned 1),200,1266,1,1,False
+29,r,trend,stopped for futility (assigned 1),200,1033,1,1,False
+29,r,interval,stopped for futility (assigned 1),200,248,1,1,False
+29,r,residual interval,stopped for futility (assigned 1),200,200,1,1,False
+29,p,scatter,binomial,,,0.9822000070647209,1,False
+29,p,period,stopped for futility (assigned 1),200,79668,1,1,False
+29,p,trend,stopped for futility (assigned 1),200,856,1,1,False
+29,p,interval,stopped for futility (assigned 1),200,1395,1,1,False
+29,p,residual interval,stopped for futility (assigned 1),200,242,1,1,False
+30,g,scatter,binomial,,,0.2398462497837435,1,False
+30,g,period,stopped for futility (assigned 1),200,744,1,1,False
+30,g,trend,stopped for futility (assigned 1),200,415,1,1,False
+30,g,interval,stopped for futility (assigned 1),200,240,1,1,False
+30,g,residual interval,stopped for futility (assigned 1),200,245,1,1,False
+30,r,scatter,binomial,,,0.11143882729168814,1,False
+30,r,period,stopped for futility (assigned 1),200,244,1,1,False
+30,r,trend,stopped for futility (assigned 1),200,279,1,1,False
+30,r,interval,stopped for futility (assigned 1),200,322,1,1,False
+30,r,residual interval,too few nights,,,1,1,False
+30,p,scatter,binomial,,,0.19117716067806748,1,False
+30,p,period,stopped for futility (assigned 1),200,748,1,1,False
+30,p,trend,stopped for futility (assigned 1),200,792,1,1,False
+30,p,interval,stopped for futility (assigned 1),200,431,1,1,False
+30,p,residual interval,stopped for futility (assigned 1),200,463,1,1,False
+31,g,scatter,binomial,,,0.6931327661849305,1,False
+31,g,period,stopped for futility (assigned 1),200,1895,1,1,False
+31,g,trend,stopped for futility (assigned 1),200,303,1,1,False
+31,g,interval,stopped for futility (assigned 1),200,305,1,1,False
+31,g,residual interval,stopped for futility (assigned 1),200,433,1,1,False
+31,r,scatter,binomial,,,0.6575706113927984,1,False
+31,r,period,stopped for futility (assigned 1),200,265,1,1,False
+31,r,trend,stopped for futility (assigned 1),200,544,1,1,False
+31,r,interval,stopped for futility (assigned 1),200,548,1,1,False
+31,r,residual interval,stopped for futility (assigned 1),200,2304,1,1,False
+31,p,scatter,binomial,,,0.8088228393219326,1,False
+31,p,period,stopped for futility (assigned 1),200,339,1,1,False
+31,p,trend,stopped for futility (assigned 1),200,942,1,1,False
+31,p,interval,stopped for futility (assigned 1),200,616,1,1,False
+31,p,residual interval,stopped for futility (assigned 1),200,224,1,1,False
+32,g,scatter,binomial,,,0.38101810976462164,1,False
+32,g,period,stopped for futility (assigned 1),200,596,1,1,False
+32,g,trend,stopped for futility (assigned 1),200,1646,1,1,False
+32,g,interval,stopped for futility (assigned 1),200,270,1,1,False
+32,g,residual interval,stopped for futility (assigned 1),200,1755,1,1,False
+32,r,scatter,binomial,,,0.979135339399357,1,False
+32,r,period,stopped for futility (assigned 1),200,229,1,1,False
+32,r,trend,stopped for futility (assigned 1),200,722,1,1,False
+32,r,interval,stopped for futility (assigned 1),200,264,1,1,False
+32,r,residual interval,stopped for futility (assigned 1),200,252,1,1,False
+32,p,scatter,binomial,,,0.8894419904185024,1,False
+32,p,period,stopped for futility (assigned 1),200,944,1,1,False
+32,p,trend,stopped for futility (assigned 1),200,20496,1,1,False
+32,p,interval,stopped for futility (assigned 1),200,313,1,1,False
+32,p,residual interval,stopped for futility (assigned 1),200,315,1,1,False
+33,g,scatter,binomial,,,0.18167709383202657,1,False
+33,g,period,stopped for futility (assigned 1),200,204,1,1,False
+33,g,trend,stopped for futility (assigned 1),200,262,1,1,False
+33,g,interval,stopped for futility (assigned 1),200,4272,1,1,False
+33,g,residual interval,stopped for futility (assigned 1),200,490,1,1,False
+33,r,scatter,binomial,,,0.5,1,False
+33,r,period,stopped for futility (assigned 1),200,1719,1,1,False
+33,r,trend,stopped for futility (assigned 1),200,257,1,1,False
+33,r,interval,stopped for futility (assigned 1),200,647,1,1,False
+33,r,residual interval,stopped for futility (assigned 1),200,1508,1,1,False
+33,p,scatter,binomial,,,0.19117716067806748,1,False
+33,p,period,stopped for futility (assigned 1),200,1518,1,1,False
+33,p,trend,stopped for futility (assigned 1),200,408,1,1,False
+33,p,interval,stopped for futility (assigned 1),200,2445,1,1,False
+33,p,residual interval,stopped for futility (assigned 1),200,784,1,1,False
+34,g,scatter,binomial,,,0.5401965845389791,1,False
+34,g,period,stopped for futility (assigned 1),200,336,1,1,False
+34,g,trend,stopped for futility (assigned 1),200,320,1,1,False
+34,g,interval,stopped for futility (assigned 1),200,258,1,1,False
+34,g,residual interval,stopped for futility (assigned 1),200,243,1,1,False
+34,r,scatter,binomial,,,0.8450332328804965,1,False
+34,r,period,stopped for futility (assigned 1),200,1620,1,1,False
+34,r,trend,stopped for futility (assigned 1),200,5259,1,1,False
+34,r,interval,stopped for futility (assigned 1),200,439,1,1,False
+34,r,residual interval,stopped for futility (assigned 1),200,235,1,1,False
+34,p,scatter,binomial,,,0.5693155344744223,1,False
+34,p,period,stopped for futility (assigned 1),200,8415,1,1,False
+34,p,trend,stopped for futility (assigned 1),200,858,1,1,False
+34,p,interval,stopped for futility (assigned 1),200,343,1,1,False
+34,p,residual interval,stopped for futility (assigned 1),200,430,1,1,False
+35,g,scatter,binomial,,,0.9728047208614558,1,False
+35,g,period,stopped for futility (assigned 1),200,402,1,1,False
+35,g,trend,stopped for futility (assigned 1),200,257,1,1,False
+35,g,interval,stopped for futility (assigned 1),200,450,1,1,False
+35,g,residual interval,stopped for futility (assigned 1),200,279,1,1,False
+35,r,scatter,binomial,,,0.948115308563641,1,False
+35,r,period,stopped for futility (assigned 1),200,211,1,1,False
+35,r,trend,stopped for futility (assigned 1),200,65120,1,1,False
+35,r,interval,stopped for futility (assigned 1),200,249,1,1,False
+35,r,residual interval,stopped for futility (assigned 1),200,270,1,1,False
+35,p,scatter,binomial,,,0.8527969217382433,1,False
+35,p,period,stopped for futility (assigned 1),200,204,1,1,False
+35,p,trend,stopped for futility (assigned 1),200,202,1,1,False
+35,p,interval,stopped for futility (assigned 1),200,244,1,1,False
+35,p,residual interval,stopped for futility (assigned 1),200,234,1,1,False
+36,g,scatter,binomial,,,0.18167709383202657,1,False
+36,g,period,stopped for futility (assigned 1),200,218,1,1,False
+36,g,trend,stopped for futility (assigned 1),200,225,1,1,False
+36,g,interval,stopped for futility (assigned 1),200,614,1,1,False
+36,g,residual interval,stopped for futility (assigned 1),200,694,1,1,False
+36,r,scatter,binomial,,,0.0774078925172143,1,False
+36,r,period,stopped for futility (assigned 1),200,286,1,1,False
+36,r,trend,stopped for futility (assigned 1),200,340,1,1,False
+36,r,interval,stopped for futility (assigned 1),200,517,1,1,False
+36,r,residual interval,stopped for futility (assigned 1),200,532,1,1,False
+36,p,scatter,binomial,,,0.05772724414612985,1,False
+36,p,period,stopped for futility (assigned 1),200,306,1,1,False
+36,p,trend,stopped for futility (assigned 1),200,1318,1,1,False
+36,p,interval,too few nights,,,1,1,False
+36,p,residual interval,stopped for futility (assigned 1),200,221,1,1,False
+37,g,scatter,binomial,,,0.6931327661849305,1,False
+37,g,period,stopped for futility (assigned 1),200,2044,1,1,False
+37,g,trend,stopped for futility (assigned 1),200,223,1,1,False
+37,g,interval,stopped for futility (assigned 1),200,888,1,1,False
+37,g,residual interval,stopped for futility (assigned 1),200,206,1,1,False
+37,r,scatter,binomial,,,0.7286949209770627,1,False
+37,r,period,stopped for futility (assigned 1),200,314,1,1,False
+37,r,trend,stopped for futility (assigned 1),200,559,1,1,False
+37,r,interval,stopped for futility (assigned 1),200,1049,1,1,False
+37,r,residual interval,too few nights,,,1,1,False
+37,p,scatter,binomial,,,0.43068446552557776,1,False
+37,p,period,stopped for futility (assigned 1),200,1166,1,1,False
+37,p,trend,stopped for futility (assigned 1),200,1345,1,1,False
+37,p,interval,stopped for futility (assigned 1),200,929,1,1,False
+37,p,residual interval,stopped for futility (assigned 1),200,566,1,1,False
+38,g,scatter,binomial,,,0.9984056607475981,1,False
+38,g,period,stopped for futility (assigned 1),200,415,1,1,False
+38,g,trend,stopped for futility (assigned 1),200,254,1,1,False
+38,g,interval,stopped for futility (assigned 1),200,212,1,1,False
+38,g,residual interval,stopped for futility (assigned 1),200,203,1,1,False
+38,r,scatter,binomial,,,0.8885611727083118,1,False
+38,r,period,stopped for futility (assigned 1),200,516,1,1,False
+38,r,trend,stopped for futility (assigned 1),200,424,1,1,False
+38,r,interval,stopped for futility (assigned 1),200,205,1,1,False
+38,r,residual interval,stopped for futility (assigned 1),200,710,1,1,False
+38,p,scatter,binomial,,,0.9929410623937421,1,False
+38,p,period,stopped for futility (assigned 1),200,240,1,1,False
+38,p,trend,stopped for futility (assigned 1),200,280,1,1,False
+38,p,interval,stopped for futility (assigned 1),200,294,1,1,False
+38,p,residual interval,stopped for futility (assigned 1),200,585,1,1,False
+39,g,scatter,binomial,,,1.8116233645587573e-11,1.1141483692036357e-08,True
+39,g,period,exact within 60-day groups,0,200000,2.1433470507544582e-07,0.0001318158436213992,True
+39,g,trend,permutation,0,200000,4.9999750001249995e-06,0.0030749846250768746,True
+39,g,interval,exact rank sum,0,200000,1.014789281105619e-06,0.0006240954078799557,True
+39,g,residual interval,exact rank sum,0,200000,3.205332167858051e-10,1.9712792832327014e-07,True
+39,r,scatter,binomial,,,7.383475728795415e-06,0.0045408375732091805,True
+39,r,period,exact within 60-day groups,200,211,0.9277777777777778,1,False
+39,r,trend,permutation,0,200000,4.9999750001249995e-06,0.0030749846250768746,True
+39,r,interval,exact rank sum,0,200000,4.606257426376423e-10,2.8328483172215e-07,True
+39,r,residual interval,exact rank sum,0,200000,2.9240314996157812e-08,1.7982793722637056e-05,True
+39,p,scatter,binomial,,,8.809307944540924e-17,5.4177243858926685e-14,True
+39,p,period,exact within 60-day groups,0,200000,5.207354350715398e-13,3.2025229256899703e-10,True
+39,p,trend,permutation,0,200000,4.9999750001249995e-06,0.0030749846250768746,True
+39,p,interval,exact rank sum,0,200000,4.552449369825238e-14,2.7997563624425215e-11,True
+39,p,residual interval,exact rank sum,0,200000,8.270888314498766e-17,5.086596313416741e-14,True
+40,g,scatter,binomial,,,0.7601537502162565,1,False
+40,g,period,stopped for futility (assigned 1),200,1063,1,1,False
+40,g,trend,stopped for futility (assigned 1),200,254,1,1,False
+40,g,interval,stopped for futility (assigned 1),200,1208,1,1,False
+40,g,residual interval,stopped for futility (assigned 1),200,504,1,1,False
+40,r,scatter,binomial,,,0.5803931690779583,1,False
+40,r,period,stopped for futility (assigned 1),200,907,1,1,False
+40,r,trend,stopped for futility (assigned 1),200,920,1,1,False
+40,r,interval,stopped for futility (assigned 1),200,717,1,1,False
+40,r,residual interval,stopped for futility (assigned 1),200,420,1,1,False
+40,p,scatter,binomial,,,0.30014730885513374,1,False
+40,p,period,stopped for futility (assigned 1),200,375,1,1,False
+40,p,trend,stopped for futility (assigned 1),200,481,1,1,False
+40,p,interval,stopped for futility (assigned 1),200,1596,1,1,False
+40,p,residual interval,stopped for futility (assigned 1),200,2671,1,1,False
+41,g,scatter,binomial,,,0.09442335990445122,1,False
+41,g,period,stopped for futility (assigned 1),200,456,1,1,False
+41,g,trend,stopped for futility (assigned 1),200,2937,1,1,False
+41,g,interval,stopped for futility (assigned 1),200,525,1,1,False
+41,g,residual interval,stopped for futility (assigned 1),200,665,1,1,False
+41,r,scatter,binomial,,,0.00668935151300197,1,False
+41,r,period,stopped for futility (assigned 1),200,591,1,1,False
+41,r,trend,stopped for futility (assigned 1),200,512,1,1,False
+41,r,interval,stopped for futility (assigned 1),200,233,1,1,False
+41,r,residual interval,stopped for futility (assigned 1),200,524,1,1,False
+41,p,scatter,binomial,,,0.0031643422553771345,1,False
+41,p,period,stopped for futility (assigned 1),200,308,1,1,False
+41,p,trend,stopped for futility (assigned 1),200,1119,1,1,False
+41,p,interval,stopped for futility (assigned 1),200,1987,1,1,False
+41,p,residual interval,stopped for futility (assigned 1),200,238,1,1,False

@@ -1,0 +1,239 @@
+@font-face{font-family:Sign;font-weight:400;font-display:swap;src:url(fonts/young-serif-400.woff2) format("woff2")}
+@font-face{font-family:Hall;font-weight:400;font-display:swap;src:url(fonts/alegreya-sans-400.woff2) format("woff2")}
+@font-face{font-family:Hall;font-weight:700;font-display:swap;src:url(fonts/alegreya-sans-700.woff2) format("woff2")}
+:root{color-scheme:dark;--g:max(24px,50vw - 560px);--chalk:#f6f9f5;--gold:#ffd25e;--line:#35606d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:#0a1f2b;color:var(--chalk);font:400 1.3125rem/1.42 Hall,"Trebuchet MS",sans-serif;overflow-wrap:break-word}
+h1,h2,.verse{font-family:Sign,Georgia,serif;font-weight:400;letter-spacing:-.008em}
+h1,h2,.verse{text-wrap:balance}
+a{color:inherit;text-underline-offset:.18em}
+a:hover{color:var(--gold)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:4px}
+#end:focus{outline:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.defs{position:absolute}
+
+header{padding:14px var(--g);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 20px}
+header.over{position:absolute;z-index:3;inset:0 0 auto}
+header a{display:inline-flex;align-items:center;min-height:44px;white-space:nowrap}
+.name{font-size:1.1875rem;font-weight:700;line-height:1;letter-spacing:-.01em;display:flex;align-items:center}
+.name a{gap:0}
+.name a{text-decoration:none}
+
+@media(max-width:359px){header{gap:0 10px}header a{font-size:1.15rem}.name,.name a{font-size:1.05rem}}
+
+/* The story. One sky: every scene stands still behind its own window, and scrolling only moves the window.
+   So the stars never move, and each new scene brings more of them. No script. */
+.story{list-style:none}
+.scene{position:relative;height:150vh;height:150lvh;clip-path:inset(0)}
+.scene:last-child{height:120vh;height:120lvh}
+.hold{position:fixed;inset:0;height:100vh;height:100lvh;overflow:hidden}
+/* --w: the width of the drawing. Its lowest part, about 1000 of 1600 units, holds the people and the stars that matter.
+   A window wider than 8:5 gets the whole of that part, and the sky goes on at the sides.
+   svh: the feet stay above the bar of a phone browser; the ground goes on below it. */
+.pic{--w:max(102vh,min(100vw,160vh));position:absolute;left:50%;top:calc(100vh - var(--w));width:var(--w);height:var(--w);transform:translateX(-50%);overflow:visible}
+@supports(height:1svh){.pic{--w:max(102svh,min(100vw,160svh));top:calc(100svh - var(--w))}}
+.l{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.verse{position:absolute;left:var(--g);top:106px;width:min(11.5em,100vw - 48px);font-size:clamp(1.75rem,7.6vw,2.125rem);line-height:1.1;text-shadow:0 0 18px #0b1644,0 0 6px #0b1644}
+.verse span{display:block;margin-top:.55em;font-size:.66em;line-height:1.22}
+@media(min-width:760px){
+  body{font-size:1.4375rem}
+  .name{font-size:1.4375rem}
+  .logo{width:66px;height:72px}
+  header{padding-top:18px}
+  .verse{top:max(17vh,136px);font-size:clamp(2.25rem,3.7vw,3.5rem);width:min(8.2em,40vw)}
+  .verse span{font-size:.54em}
+}
+/* a phone held sideways */
+@media(max-height:520px) and (min-width:481px){
+  header{padding-top:6px}
+  .verse{top:72px;font-size:1.6rem;width:min(8.6em,36vw)}
+  .verse span{font-size:.75em}
+}
+/* a very small window, or a page made four times larger: words first, picture below, nothing on top of anything */
+@media(max-height:400px) and (max-width:480px){
+  header.over{position:static;background:#070d30}
+  .scene,.scene:last-child{height:auto;clip-path:none;background:#101c4c}
+  .hold{position:static;height:auto;display:flex;flex-direction:column}
+  .verse{order:-1;position:static;width:auto;padding:20px 24px}
+  .art{position:relative;height:300px;overflow:hidden}
+  .pic{--w:480px;top:auto;bottom:0}
+}
+@media(prefers-reduced-motion:reduce){
+  .scene,.scene:last-child{height:100vh;height:100lvh}
+  .hold{position:absolute}
+}
+@media(prefers-reduced-motion:reduce) and (max-height:400px) and (max-width:480px){
+  .scene,.scene:last-child{height:auto}
+  .hold{position:static}
+}
+
+/* The words below the story */
+.end{position:relative;z-index:2;background:linear-gradient(#0c2735,#0a1f2b 420px);padding:72px var(--g) 40px}
+h1{font-size:clamp(2.25rem,1.35rem + 3.6vw,4.25rem);line-height:1.04}
+h2{font-size:clamp(1.6rem,1.3rem + 1.3vw,2.375rem);line-height:1.12;margin-bottom:.4em}
+.end p,.page p,.page li{max-width:32em;text-wrap:pretty}
+.lead{font-size:1.2em;margin-top:.7em}
+.small{font-size:1.125rem;color:#d5e0e4}
+.now,.how,.two{margin-top:72px}
+.tally{display:grid;grid-template-columns:repeat(10,1fr);gap:12px;max-width:330px;margin:26px 0 30px;padding:4px}
+.tally i{aspect-ratio:1;transform:rotate(45deg) scale(.78);border:2px solid #7fa6c9}
+.tally .done{background:var(--gold);border-color:var(--gold)}
+@media(min-width:760px){.tally{grid-template-columns:repeat(30,1fr);gap:8px;max-width:none}}
+dl{border-top:2px solid var(--line);margin-bottom:22px}
+dl div{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:baseline;gap:20px;padding:12px 0;border-bottom:2px solid var(--line)}
+dd{flex:none;width:1.5em;font:400 2.25rem/1 Sign,Georgia,serif;font-variant-numeric:lining-nums}
+dt{max-width:32em;min-width:0;overflow-wrap:anywhere}
+.how ol{list-style:none;display:grid;gap:22px;margin:26px 0 30px}
+.how li{max-width:32em}
+.how b{display:block;font:400 1.3em/1.2 Sign,Georgia,serif;color:var(--gold)}
+@media(min-width:760px){.how ol{grid-template-columns:1fr 1fr;gap:30px 64px}}
+.two{display:grid;gap:44px}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr;gap:64px}}
+footer{margin-top:72px;border-top:2px solid var(--line);padding-top:14px;display:flex;flex-wrap:wrap;gap:0 32px;justify-content:space-between;align-items:center}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+footer nav{display:flex;flex-wrap:wrap;gap:0 28px}
+.legal{flex-basis:100%;margin-top:14px}
+.more a{display:inline-flex;align-items:center;min-height:44px}
+.more{margin-top:14px}
+
+/* Every look: a table on a wide window, one block after the other on a phone */
+.at{display:inline-block;font-variant-numeric:lining-nums tabular-nums}
+.facts .at{display:inline}
+/* long words must not push the page wider than the window when the letters are large */
+.legal,.legal p,.grid>*,.list .t{min-width:0}
+.legal p,.legal a,figcaption,.list .t{overflow-wrap:anywhere}
+.look{margin-top:72px;border-top:2px solid var(--line)}
+.page .look h2{margin-top:26px}
+dl.facts{border:0;margin:0 0 26px}
+.facts div{display:grid;grid-template-columns:minmax(0,1fr);justify-content:stretch;gap:0 24px;padding:5px 0;border:0}
+.facts dt{color:var(--gold)}
+.facts dd{width:auto;font:inherit;max-width:32em}
+table{width:100%;border-collapse:collapse;text-align:left}
+th{font-weight:700}
+th,td{vertical-align:top;padding:14px 28px 14px 0}
+tr{border-top:2px solid var(--line)}
+tbody tr:last-child{border-bottom:2px solid var(--line)}
+.k{display:none}
+/* two columns while there is room, one when the letters are large */
+@media(min-width:760px){.facts div{display:flex;flex-flow:row wrap;justify-content:flex-start;align-items:flex-start}.facts dt{flex:0 0 11em}.facts dd{flex:1 1 17em;min-width:0}}
+@media(min-width:900px){tbody th{width:12em}td{width:40%}}
+@media(max-width:899px){
+  table,tbody,tr,tbody th,td{display:block}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  tr{padding:14px 0}
+  th,td{padding:0 0 8px}
+  .k{display:block;color:var(--gold);font-weight:400}
+}
+
+/* How we look, and the page for a wrong address */
+.page{padding:48px var(--g) 40px}
+.page h2{margin-top:56px}
+.page p+p,.page ul+p,.page ol+p{margin-top:.8em}
+.page ul,.page ol{margin:.8em 0 0 1.2em}
+.page li{padding-left:.3em;margin-bottom:.5em}
+.page li::marker{color:var(--gold)}
+.lost h1{max-width:12em}
+.lost a{display:inline-flex;align-items:center;min-height:44px}
+
+@media print{
+  .scene,.scene:last-child{height:100vh;clip-path:none;break-inside:avoid;overflow:hidden}
+  .hold{position:absolute}
+}
+.logo{flex:none;margin:0 .55em 0 -4px}
+@media(max-width:359px){.logo{width:48px;height:52px}.verse{top:92px}}
+/* the name above the first words grows with the letters */
+@media(max-width:480px){.s1 .verse{top:calc(106px + 6*(1rem - 16px))}}
+/* the other scenes have no name above them: large letters start higher, so that the last line stays in the window */
+@media(max-width:480px) and (min-height:401px){.scene:not(.s1) .verse{top:max(20px,106px - 5*(1rem - 16px))}}
+@media(max-width:359px) and (min-height:401px){.scene:not(.s1) .verse{top:max(20px,92px - 5*(1rem - 16px))}}
+@media(max-height:520px) and (min-width:481px){.logo{width:44px;height:48px}.name{font-size:1rem}}
+
+/* The map of the sky. Its letters are larger on a phone, because the drawing is smaller there. */
+figure{margin:34px 0}
+figcaption{margin-top:14px;max-width:34em;font-size:1.125rem;color:#d5e0e4}
+.map{display:block;width:100%;height:auto}
+.map .sky{fill:#0b1540}
+.map .grid,.map .rim,.map .way,.map .ring{fill:none}
+.map .grid{stroke:#33508c;stroke-width:1.2}
+.map .rim{stroke:#7fa6c9;stroke-width:2.5}
+.map .way{stroke:#8fa4ea;stroke-linecap:round;stroke-linejoin:round}
+.map .w1{stroke-width:46;opacity:.13}
+.map .w2{stroke-width:20;opacity:.17}
+.map .st{stroke:#f4f1e4;stroke-linecap:round;fill:none;opacity:.8}
+.map .hit{fill:transparent}
+.map .ring{stroke:var(--gold);stroke-width:4}
+.map .true{fill:var(--gold)}
+.map text{fill:var(--chalk);font-family:Hall,"Trebuchet MS",sans-serif;paint-order:stroke;stroke:#0b1540;stroke-width:7px;stroke-linejoin:round}
+.map .deg{font-size:46px;fill:#b9c9ea}
+.map .no{font-size:52px;font-weight:700;fill:var(--gold)}
+.map a:hover .ring,.map a:focus-visible .ring{stroke-width:9}
+.thanks p{font-size:1.125rem;color:#d5e0e4}
+@media(min-width:760px){.map .deg{font-size:17px}.map .no{font-size:28px}.map .ring{stroke-width:2.5}}
+@media(min-width:760px) and (max-width:1099px){.map .deg{font-size:23px}.map .no{font-size:34px}}
+@media(max-width:759px){.map .lat{display:none}}
+
+/* The report of each look */
+.note{border:2px solid var(--line);border-radius:8px;padding:14px 18px;margin-top:24px}
+.note+.lead{margin-top:28px}
+h3{font:700 1.1em/1.25 Hall,"Trebuchet MS",sans-serif;color:var(--gold);margin-bottom:8px}
+.odd{margin-top:26px;border-top:2px solid var(--line);padding-top:20px}
+.odd dl.facts{margin-bottom:0}
+.ev{margin:26px 0;max-width:720px}
+.ev img{display:block;width:100%;height:auto;border-radius:4px}
+.ev i{color:#a9c0cb;font-style:normal}
+.ev .rights{display:block;margin-top:8px;font-size:1rem}
+.ev details{margin-top:8px}
+.ev details p{font-size:1.0625rem;margin-top:.5em}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:.18em}
+summary:hover{color:var(--gold)}
+.checked,.credits{margin:6px 0 20px}
+.checked p{max-width:34em}
+.page .minor{margin-top:44px;font-size:1.3rem}
+.grid{display:grid;gap:0 28px}
+@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.odd:has(.ev){display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:0 48px;align-items:start}.odd h3{grid-column:1/-1}.odd .facts div{display:grid}.odd .ev{margin-top:4px;grid-column:2}.odd .said{grid-row:2;min-width:0}}
+.item+.item{margin-top:.45em}
+
+/* The list of all looks, and the page of one look */
+.list{list-style:none}
+.page .list{margin:20px 0 0}
+.page .list li{max-width:none;margin:0;padding:0;border-top:2px solid var(--line)}
+.list li:last-child{border-bottom:2px solid var(--line)}
+.list a{display:flex;gap:20px;align-items:center;padding:14px 0;text-decoration:none}
+.list a:hover b{text-decoration:underline}
+.list img,.list .none{flex:none;width:80px;height:80px;border-radius:4px;background:#0b1540}
+.list .t,.list .t>*{display:block}
+.list b{line-height:1.2}
+.list .t span{font-size:1.125rem;color:#d5e0e4}
+.list .sure{color:var(--gold)!important}
+@media(min-width:760px){.list img,.list .none{width:104px;height:104px}}
+.turn{display:flex;flex-wrap:wrap;gap:0 28px;margin:20px 0}
+.turn a{display:inline-flex;align-items:center;min-height:44px}
+.turn [aria-current]{color:var(--gold);text-decoration:none}
+.looktitle{font-size:clamp(1.9rem,1.3rem + 2.4vw,3.25rem);max-width:18em;line-height:1.1}
+.looktitle span{display:block;color:var(--gold);font-size:.6em;margin-bottom:.25em}
+.look.one{border:0;margin-top:28px}
+.page .look.one h2{margin:52px 0 12px;font-size:clamp(1.45rem,1.25rem + .8vw,2rem)}
+.page .look.one .abstract{font-size:1.12em}
+.page .refs{font-size:1.125rem}
+.page .refs li{max-width:38em}
+
+/* On paper: dark letters on white, pictures in one piece. Last, so that it wins. */
+@media print{
+  :root{color-scheme:light;--chalk:#14222b;--gold:#14222b;--line:#7d959e}
+  html{font-size:11pt}
+  body,.end{background:none}
+  .story,.map{--chalk:#f6f9f5;--gold:#ffd25e}
+  header.over{color:#f6f9f5}
+  .verse{color:var(--chalk)}
+  .story,.map,header.over{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .small,figcaption,.thanks p,.list .t span,.ev i{color:#33454f}
+  .tally .done{background:#14222b;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  /* what is folded on the screen stands open on paper: the checks and the thanks */
+  .checked::details-content,.credits::details-content{content-visibility:visible;display:block;height:auto}
+  .ev img,.map,.list li,.note{break-inside:avoid}
+  .ev img{width:auto;max-width:100%;max-height:200mm}
+  h1,h2,h3{break-after:avoid}
+}

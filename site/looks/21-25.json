@@ -1,0 +1,184 @@
+[
+ {
+  "look": 21,
+  "title": "A weak patch of soft X-rays, not settled",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: the note said that the patch is likely real. We take that back. How strong it looks depends on how one takes the background.",
+  "place": "131.0582 -70.4024",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "X-rays: eROSITA, Chandra or XMM",
+  "used": "eROSITA DR1. For the comparison: Swift, old photographs, unWISE and public lists",
+  "way": "The strangest shape or pattern",
+  "seen": "3,705 X-ray photons in and just around the circle. A program found 9 points of X-rays. The agent looked at the whole field in all colours, at the 9 points and at 21 empty places.",
+  "missing": "A planned test, whether the 9 points are wider than a point should be, was left out. It was made up for the day after: none is clearly wider. The list of galaxy clusters of eROSITA did not answer, so we could not ask it.",
+  "odd": [
+   {
+    "where": [
+     "131.2662 -70.4793"
+    ],
+    "what": "A weak, wide patch of soft X-rays, about 7 arcmin across, with no clear point in its middle.",
+    "cause": "Open. We count more photons here than just around it. But when pieces of the real sky are shuffled, chance makes a patch as strong quite often. Swift saw something in the same place, but weakly. It could be several weak points together, hot gas between galaxies or in the Milky Way, an uneven background, or chance.",
+    "state": "not_settled",
+    "open": "A weak, wide patch of soft X-rays. Two counts find too many photons there. A stricter test finds that chance is possible. Several weak points, hot gas, an uneven background or chance. Not settled."
+   }
+  ],
+  "second": [
+   "We gave Codex, an AI of another company, the raw photons of eROSITA and Swift. We did not say what we had seen. It was told not to read our notes, but nothing made that impossible.",
+   "It also found one wide patch here, but larger and 2.9 arcmin away from the middle of ours. Our place lies inside its patch. Counted only against rings around it, the patch looks strong: 631 photons where 459 were expected. But when Codex shuffled pieces of the sky, nothing was left after it had counted all its 9.4 million trials.",
+   "From eROSITA it expected about 28 photons from the patch in Swift, and saw 7, give or take 6. The expected number rests on assumptions; with others it is 11 to 63. That speaks a little against the patch.",
+   "Its guess: many weak points 40%, gas of a group of galaxies 30%, gas in the Milky Way 15%, chance or uneven background 10%, the camera 5%. These are guesses, not measurements. We took back “likely real” after this."
+  ]
+ },
+ {
+  "look": 22,
+  "title": "A false rhythm, and two objects that changed alike for some years",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: the two objects that changed alike are now likely by chance, not proven. New: the light of the first star follows the direction in which Gaia passes. New: DESI contradicts the distance of the quasar. 31 December 2026, later: a test with made-up signals was added; it shows how much this look misses.",
+  "place": "198.6280 +8.2451",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "Gaia DR4, brightness over time",
+  "used": "Gaia DR4. For the comparison: ZTF, SDSS, DESI and Legacy Surveys",
+  "way": "What is too regular",
+  "seen": "The curves of 382 objects, searched for rhythms, for too little change, for straight lines and for pairs that change alike (68,533 pairs). The agent looked at 30 random curves, 18 picked ones and one pair.",
+  "missing": "The full test against chance was made for the six best rhythms only. The two colours of Gaia were not loaded.",
+  "odd": [
+   {
+    "where": [
+     "198.58961 +8.41421"
+    ],
+    "what": "A faint red star whose light seems to swing every 53.9 days, by 15% up and down.",
+    "cause": "Most probably a false rhythm. The star looks brighter or fainter depending on the direction in which Gaia passes, and this direction itself repeats every 54 days. ZTF sees no such swing. Why the direction matters is not shown; a second star very close by is a good guess.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "198.77296 +8.24479",
+     "198.69037 +8.38024"
+    ],
+    "what": "Two objects, 9.5 arcmin apart, whose light fell and rose together for five years.",
+    "cause": "Most probably chance. Both change slowly and without a rhythm, and such curves look alike now and then. Later they were much less alike. One is a quasar in most lists; the other is probably one too.",
+    "state": "explained"
+   }
+  ]
+ },
+ {
+  "look": 23,
+  "title": "Three odd light curves, most probably from the way of measuring",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: new for all three: Gaia’s new list has a faint second source within one arcsec of each of these stars. The note only guessed at such neighbours. We also tested the direction of the passes. Corrected: each vanishing of the first star has a normal reading beside it, which we had overlooked and Codex found.",
+  "place": "285.9258 -12.3291",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "Hubble or Euclid pictures. There are none here, so the next kind on our list was taken: Gaia DR4",
+  "used": "Gaia DR4 and ZTF. For the comparison: Pan-STARRS",
+  "way": "Two archives that contradict each other",
+  "seen": "Curves of 16,849 stars, 14,165 of them compared with ZTF. The agent looked at 54 curves, 18 pictures and one chart. Only 61% of the circle was searched, because the files are large.",
+  "missing": "39% of the circle. Two more archives that we had planned to ask, ATLAS and ASAS-SN.",
+  "odd": [
+   {
+    "where": [
+     "285.85766 -12.30062"
+    ],
+    "what": "A star that seems to vanish twice, in October 2014 and in October 2015. Only 7 to 8% of its light was left.",
+    "cause": "Most probably a wrong measurement, not a change of the star. Both times Gaia lists two readings from the same pass, a faint one by a single camera chip and a normal one by eight or nine. All eleven such readings among the brighter, well-measured stars have a normal one beside them. For this star the faint one is most probably the faint neighbour 0.4 arcsec away, listed under the name of the star. The star itself did not fade. The neighbour is listed by Gaia too, so it is no independent proof.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "286.09977 -12.35416"
+    ],
+    "what": "A star that is half as bright again in some passes of Gaia and normal in others.",
+    "cause": "Most probably two stars so close that Gaia sometimes measures one and sometimes both. It depends on the direction of the pass. Gaia lists a second source 0.45 arcsec away. ZTF, corrected for colour, sees the higher light. One thing does not fit: the listed neighbour is too faint for the whole step.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "286.08113 -12.27083",
+     "285.84102 -12.32153"
+    ],
+    "what": "Two stars, 14 arcmin apart, that were both too bright on 24 November 2018, by 20% and 13%. The second was so already the day before; the first was not measured then.",
+    "cause": "Most probably faint close neighbours again. On these days Gaia passed both stars from a direction in which it cannot separate them from their neighbours. The neighbours have just the light that is needed. No other date had this direction, so the jump alone cannot tell direction from date.",
+    "state": "explained"
+   }
+  ]
+ },
+ {
+  "look": 24,
+  "title": "Three things that were too bright in the infrared: a galaxy, close neighbours and two stars side by side",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: no change of a cause. For the second one we now calculated the light of the neighbours picture by picture. For the two stars our calculation is about a tenth too high at longer waves. 31 December 2026, later: a test with made-up signals was added; it shows how much this look misses.",
+  "place": "141.9927 -28.0370",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "SPHEREx, infrared colours",
+  "used": "SPHEREx DR1. For the comparison: 2MASS, AllWISE, Pan-STARRS and Gaia",
+  "way": "Two archives that contradict each other",
+  "seen": "113 stars in 48 pictures of SPHEREx, compared with the older surveys 2MASS and WISE. The agent looked at 4 whole pictures, 28 close-ups, 30 random stars and the 6 that stood out.",
+  "missing": "The planned look at the infrared light over the years was left out. Our test for “no neighbour” used a list that joins close pairs, so it missed some.",
+  "odd": [
+   {
+    "where": [
+     "141.82442 -27.96995"
+    ],
+    "what": "An object 3.8 times brighter in SPHEREx than the older list lets expect.",
+    "cause": "A galaxy, listed as LEDA 139193. The older list gives only the light of its middle. The whole galaxy and a star beside it have 3.7 times that light. That fits.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "141.86772 -28.00104"
+    ],
+    "what": "A star that is about 3.8 times too bright, and jumps from picture to picture.",
+    "cause": "Two brighter stars stand just outside the circle in which we measured, and part of their light falls in. How much depends on where the star lies on the large picture points of SPHEREx. A calculation from their places gives the same jumps.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "142.16490 -28.01153"
+    ],
+    "what": "A star that is 1.9 times too bright.",
+    "cause": "Two stars of nearly equal light, 3.7 arcsec apart. The older list had the near infrared light of only one. Both together have 1.9 times that light. Gaia gives them different distances, so most probably they only look close.",
+    "state": "explained"
+   }
+  ]
+ },
+ {
+  "look": 25,
+  "title": "A blue smudge and a green line, each in one picture only",
+  "looked": "30 December 2026",
+  "version": "0.96, 31 December 2026",
+  "changes": "31 December 2026: first version for the site. Against our note of the look: the green line is much longer than we wrote: at least 31 arcsec, not 7.5. For each place only one single picture was taken shortly before or after, so “nothing in three others” was too strong.",
+  "place": "161.0882 -30.9389",
+  "shape": "circle",
+  "size": 0.2,
+  "drawn": "Pan-STARRS or Legacy Survey pictures",
+  "used": "Legacy Surveys DR10 and Gaia DR3. For the comparison: the single pictures of the Dark Energy Camera",
+  "way": "Two archives that contradict each other",
+  "seen": "1,295 stars of Gaia and 4,598 points of light in the picture. The agent looked at the whole field, 24 picks, 30 random points and 11 marks of one colour.",
+  "missing": "The survey’s own list did not come. For a short time we took an error message for data; then we measured on a coarse picture instead. So weak contradictions were missed.",
+  "odd": [
+   {
+    "where": [
+     "161.0640 -31.0301"
+    ],
+    "what": "A short blue smudge, about 6 arcsec long, seen in one colour only.",
+    "cause": "Most probably a particle that hit the camera, for example from cosmic rays. The smudge is in one picture of 90 seconds, where it is a sharp V. Two minutes later, in another colour, nothing is there.",
+    "state": "explained"
+   },
+   {
+    "where": [
+     "160.9384 -30.9622"
+    ],
+    "what": "A thin green line, less than half as wide as the star we compared it with.",
+    "cause": "Most probably a particle that hit the camera too. The line is in one picture only and is less than half as wide as a star there. A satellite is less likely: its light would be blurred like that of the stars.",
+    "state": "explained"
+   }
+  ]
+ }
+]
