@@ -23,3 +23,23 @@ o is redder than ZTF red; spots or dust would make D a little smaller than Z (du
 **Stars chosen, still before any ATLAS number:** the nearest 40 of the 61 stars left, after 34 of the 100 that lie outside our Gaia field and 5 that failed the neighbour test. Ours passes it, and Gaia shows no star 1 mag or more brighter within 1 arcmin. Test program: pair-atlas-test.py.
 
 **Read by another AI agent of ours before any data, 31 December 2026:** "ready after these changes"; all six are in the text above. If the four telescopes together disagree with the Hawaii two, that is reported; the main result stays.
+
+---
+# Change of the plan, 1 January 2027, 00:52, before any ATLAS number of our pair was loaded
+**What happened.** Four of the first eight requests, ours among them, stopped after four hours and went back into the queue without a result. One comparison star (5683296301698391040) came, also after four hours, and ends on 12 February 2025. So requests over all years seem to be cut at about four hours (our reading; ATLAS does not say so). Only this one comparison star was looked at. It shows two faults in the plan above:
+1. "chi/N under 10" removes most good points of stars this bright (middle chi/N about 20), and more in some years than in others.
+2. The two telescopes in Hawaii hold almost no nights in the seasons 2022 to 2024. The main test as planned could only have ended "too rough".
+
+**New, instead of the lines above; everything not named here stays:**
+- **Dates.** Not all years, but the same part of each season: 1 November to 31 March, seasons 2018 to 2024; longer in 2018 (1 October to 30 June), where one telescope has few nights, and in 2021 (to 31 May), where all four telescopes overlap. Seven short requests a star.
+- **Stars.** Ours and at least 30 of the 40. Out by Gaia only: five with a neighbour within 16 arcsec that is less than 2 mag fainter (the one star that came is among them: its light follows the star width). 35 remain. Every star that arrives complete is used; at least 25 must be complete, as in the first plan.
+- **Points.** The filter that ATLAS itself recommends, without a limit on chi/N: err 0; x and y between 100 and 10460; maj and min between 1.6 and 5; apfit between -1 and -0.1; limit fainter than 18.0; sky fainter than 17. Uncertainty under 0.1 mag. Eclipses out as before. One value (median) for each night and telescope.
+- **Value.** Filter o, all four telescopes. For each star one fit: a constant for each telescope and a value for each season, every night the same weight, robust (Huber, 1.5). A telescope counts for a star with 3 or more nights in each of 2 or more seasons; the telescopes must be tied together by common seasons. A season counts with 10 or more nights in all; 6 of 7 needed, among them 2018 and 2024. Ours minus the middle of the comparison stars, season by season; straight line, equal weights.
+- **Uncertainty of D:** the largest of: scatter around the line; leaving out one season; leaving out one telescope; nights redrawn within each telescope and season, 300 times; the scatter of the same number among the comparison stars.
+- **Rule:** the same table and the same words as above (Confirmed: above 5 times its uncertainty, at most 1 comparison star as much, within 3 combined uncertainties of Z). Added: if leaving out any one telescope brings D under 3 uncertainties, or if a telescope cannot be left out, "Confirmed" becomes "Fading seen, one telescope decides".
+- **Trial first,** on the comparison stars only: fadings of 0.05 and 0.10 mag planted; how many are found above 5 and 3 uncertainties is written down before ours is read. Fewer than half of the planted 0.10 above 5: we say beforehand that the test is weak.
+- Filter c: secondary, the same way.
+- The tie between the telescopes in Hawaii and those in Chile and South Africa rests on season 2021 alone. The paper says so.
+**Read by another AI agent of ours, 1 January 2027, before 00:57:** "not ready", seven points; all are in the text above and in the programs, before any request in the new form.
+The first plan is public (commit 57d8eea). The paper tells the change and its reason.
+**Program tried on made-up light, 00:57:** no fading put in: +0.001 +/- 0.012; 0.10 put in: +0.098 +/- 0.012. (Made-up noise is kinder than the real one; the trial on the real comparison stars comes before ours is read.)

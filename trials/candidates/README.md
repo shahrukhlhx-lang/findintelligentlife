@@ -20,6 +20,22 @@ python3 fetch_again.py fading-pair --only z_139.9510
 ```
 These numbers must come out: 100 comparison stars in both colours; over 7 years green 0.125 +/- 0.019 and red 0.106 +/- 0.006 mag; "as large as ours 0" twice.
 
+**Repeat the further parts of the fading pair** (after the main test; same folder, same way: `"$PY" trials/candidates/NAME`). The pair was measured with Python 3.13.3, numpy 2.4.0, scipy 1.17.0, astropy 8.0.3; `requirements.txt` gives the versions of the looks, which are newer in numpy and scipy.
+
+| Part | Programs in this order | Needs |
+|---|---|---|
+| Each night once; i band and second field; modulation; spots in the infrared | `pair-nights.py`, `pair-other-ztf.py`, `pair-wave-and-fade.py`, `pair-spot-infrared.py` | a few MB |
+| ZTF's source lists | `pair-ztf-lists-pull.py`, `pair-ztf-lists-test.py --ours` | IRSA, 374 files |
+| Our own measuring | `pair-decam-gaia.py`, `pair-ztf-own-pull.py 6`, `pair-ztf-own-measure.py`, `pair-ztf-own-test.py --ours` | about 300 MB from IRSA |
+| Conditions of the pictures | `pair-conditions.py --ours` | the two rows above |
+| DECam | `pair-decam-gaia.py`, `pair-decam-pull.py`, `pair-decam-measure.py`, `pair-decam-test.py --ours` | NOIRLab archive |
+| ASAS-SN | `pair-asassn-ztf.py`, `pair-asassn-test.py --ours`, `pair-asassn-cameras.py` | the source lists, and files loaded by hand, see below |
+| ATLAS | `pair-atlas-pull2.py 30 30`, `pair-atlas-test2.py`, later the same with `--ours` | a free ATLAS account; not finished |
+
+- **ASAS-SN by hand.** The old Sky Patrol (asas-sn.osu.edu) asks for proof of being human. Pair: 139.95098 -15.71917; the other stars: `pair-asassn-stars.csv`. Settings: 3000 days, aperture photometry, proper motion 0/0, epoch 2016.0. Save as `data/candidates/pair/asassn/ours.csv` and `data/candidates/pair/asassn/zip1/asassn-comparison/s01.csv` to `s11.csv`. Fingerprints of our files: `pair-asassn-files.txt`. A new download has newer nights, so it will differ.
+- **ATLAS key.** `pair-atlas-pull2.py` reads the key from the keychain of a Mac (line 7). On another system read it from a place only you can open. Never write it into the program.
+- The same without `--ours` is the trial on comparison stars.
+
 - The programs ask archives through `trials/random/follow-up-net.py` and keep the answers in `data/candidates/`, which is not here. The questions stand in `addresses.csv` as fading-pair, blue-star, red-stars and slow-stars.
 - The fourth red star was chosen after the fact, as the most extreme of 806. Two of 806 is no rate.
 - Left out: the programs that gave weights to the kinds of blue star (`blue-twins*`, `blue-weights.py`). The weights rested on guesses. Steps 4 and 5 of the plan in `blue-star.md` describe the way.

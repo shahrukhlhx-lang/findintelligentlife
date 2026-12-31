@@ -2,6 +2,10 @@
 
 Made by a program from the lines "What we changed later" on the page of each look, newest day first. Our own mistakes are in it. "Our note" is the working note of the look, `trials/random/shot-NN.md`. "Another AI" is Codex, made by OpenAI: an automated check, no peer review. A look without a line on a day was not changed on it.
 
+## 1 January 2027
+
+- **Look 4.** Two more tests added (ASAS-SN, and the conditions of the pictures). Our rule did not say what follows when no telescope has tested the later years. We now read it strictly, so the fading is called “probably real”. One of our control stars had changed as much as the pair, but it became brighter.
+
 ## 31 December 2026
 
 - **Look 1.** Corrected after another AI had searched this report for faults.

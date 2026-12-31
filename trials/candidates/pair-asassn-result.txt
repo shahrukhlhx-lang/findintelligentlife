@@ -1,0 +1,29 @@
+s06 g from Gaia: 17.59
+comparison stars usable 11 not tied together: []
+s01 g 16.89 points 4256 cameras 5 mean/expected flux 0.83 change -0.005 error 0.020 (line, camera, spread [0.02 0.01 0.01])
+s02 g 17.01 points 4281 cameras 5 mean/expected flux 0.85 change -0.030 error 0.023 (line, camera, spread [0.023 0.016 0.01 ])
+s03 g 17.52 points 4278 cameras 5 mean/expected flux 0.81 change -0.027 error 0.027 (line, camera, spread [0.022 0.027 0.01 ])
+s04 g 17.10 points 4205 cameras 5 mean/expected flux 0.85 change +0.015 error 0.018 (line, camera, spread [0.017 0.018 0.01 ])
+s05 g 17.33 points 4292 cameras 5 mean/expected flux 0.80 change -0.009 error 0.020 (line, camera, spread [0.02  0.016 0.01 ])
+s06 g 17.59 points 4458 cameras 6 mean/expected flux 0.83 change +0.008 error 0.027 (line, camera, spread [0.025 0.027 0.01 ])
+s07 g 17.31 points 4309 cameras 5 mean/expected flux 0.78 change -0.002 error 0.025 (line, camera, spread [0.025 0.016 0.01 ])
+s08 g 17.62 points 5218 cameras 8 mean/expected flux 0.73 change +0.002 error 0.028 (line, camera, spread [0.028 0.023 0.01 ])
+s09 g 17.47 points 4329 cameras 5 mean/expected flux 0.80 change +0.016 error 0.035 (line, camera, spread [0.035 0.02  0.01 ])
+s10 g 17.48 points 4256 cameras 5 mean/expected flux 0.82 change +0.002 error 0.018 (line, camera, spread [0.017 0.018 0.01 ])
+s11 g 17.18 points 4442 cameras 6 mean/expected flux 0.78 change +0.004 error 0.065 (line, camera, spread [0.065 0.037 0.01 ])
+spread of the changes 0.01
+planted 0.05: middle change +0.050, found above 3 errors 1 of 11
+planted 0.1: middle change +0.097, found above 3 errors 8 of 11
+flux of the comparison stars against the expected, middle 0.81
+like ours, eclipse nights out, planted 0 at 1.00 of the flux: middle -0.003, above 3 errors 0 of 11
+like ours, eclipse nights out, planted 0.05 at 1.00 of the flux: middle +0.046, above 3 errors 0 of 11
+like ours, eclipse nights out, planted 0.1 at 1.00 of the flux: middle +0.092, above 3 errors 7 of 11
+like ours, eclipse nights out, planted 0 at 0.81 of the flux: middle -0.003, above 3 errors 0 of 11
+like ours, eclipse nights out, planted 0.05 at 0.81 of the flux: middle +0.036, above 3 errors 0 of 11
+like ours, eclipse nights out, planted 0.1 at 0.81 of the flux: middle +0.074, above 3 errors 4 of 11
+
+OURS points 3177 cameras [np.str_('bA'), np.str_('bE'), np.str_('bi'), np.str_('bm'), np.str_('bq')] mean/expected flux 0.73
+season middles of limit and star width [(2018, 16.97, 1.47), (2019, 17.08, 1.5), (2020, 17.0, 1.49), (2021, 16.97, 1.49), (2022, 16.95, 1.51), (2023, 17.11, 1.5), (2024, 16.94, 1.53), (2025, 17.0, 1.54)]
+season values, ours minus comparison, mag (+ fainter) [-0.    -0.003  0.048  0.022  0.088  0.119  0.108  0.033]
+D +0.089 +- 0.064 (line, camera, spread [0.064 0.062 0.01 ]); without the worse half of the nights 0.09670857811516681; upper 95% 0.194; divided by 0.81 (information only) +0.111 +- 0.079; ZTF 0.108 +- 0.029; comparison stars as much 0
+ANSWER: TOO ROUGH

@@ -53,3 +53,7 @@ None of the 9 control stars changed as much (largest 0.015 and 0.009).
 **Limit:** same camera, same flattened pictures. No second witness.
 **Question 2 again, own measuring:** season 2025 minus 2024 +0.005 +/- 0.014: neither going on nor stopping is shown; same as with the lists.
 746 of 748 files loaded; 372 nights measured.
+
+**Added 23:37:** in the larger circle one of the 9 control stars changed as much as our pair, in both colours. In the main circle none did. The 9 also belong to the 23 setting stars.
+
+**Added 31 December 2026, after a recount by another AI agent of ours:** that control star became brighter, not fainter (green 0.137 +/- 0.122, red 0.218 +/- 0.295), and has a neighbour of G 15.7 at 7.3 arcsec.

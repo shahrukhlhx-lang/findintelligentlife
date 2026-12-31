@@ -2,6 +2,8 @@
 
 > **Working notes, not checked by an astronomer.** Written by an AI agent (Claude) on 31 December 2026. If a note and the page findintelligentlife.com differ, the page counts. Read the last part first: it takes back one conclusion.
 
+**Later, 1 January 2027: the fading is now called "probably real", not "real". No second telescope has usefully tested the years after 2019, and a fault that hits only this star is not excluded. The text below keeps the words of its time.**
+
 ## Plan, written before loading anything new · 31 December 2026, 10:13
 
 **Already seen, so not blind:** the look 4 notes; one ZTF file of this star (yearly middles: red 16.68 to 16.78, green 17.31 to 17.43, 2018 to 2025); one Gaia G curve (0.06 fainter in 2019, 7 points); one Gaia line on the eclipses: period 6.92983 d, middles at phase 0.1413 and 0.6226 counted from day 2718.579 (2455197.5 + that), full widths 0.134 and 0.081, depths about 0.42 each. Gaia: G 16.77, BP-RP 1.07, parallax 0.088 +/- 0.040 mas, RUWE 1.00. Not seen: any trend of a comparison star but one, eclipse depths by year, colours by year, other archives.

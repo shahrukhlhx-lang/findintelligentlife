@@ -16,3 +16,20 @@
 **Trial first:** a made-up fading of 0.05 and 0.10 mag is planted in each comparison star; the share found is written down before our pair is read. If a planted 0.10 is found in fewer than half of them, we say beforehand that the test is weak.
 With 10 to 14 comparison stars, "none as much" is a weak statement, so the best result is "supports", not "confirmed". The ATLAS test stays the main one.
 **Read by another AI agent of ours, 23:23:** "ready after these changes"; all six are in.
+
+## Trial, 1 January 2027, 00:23, before our brightness was read
+11 of 14 files came (s12 to s14: the browser failed). Settings: 3000 days, aperture photometry, proper motion 0/0, epoch 2016.0. No known variable star (VSX) within 75 arcsec of any of them. All 11 usable, all cameras tied together. Spread of their own changes 0.010 mag; errors of single stars 0.018 to 0.065; flux 0.73 to 0.85 of the expected. **Planted 0.10: middle +0.097, found above 3 errors in 8 of 11. Planted 0.05: +0.050, found in 1 of 11.** So the test can see 0.10 in most cases and is weak for 0.05.
+Settled while writing the program: see the first lines of pair-asassn-test.py.
+
+## Second trial and two changes, 1 January 2027, 00:26, before our brightness was read (asked by another AI agent of ours)
+The stars show only about 0.81 of the flux expected from their brightness; the cause is not known. With the eclipse nights out and 0.10 mag planted at that size, only **4 of 11** are found above 3 errors (middle +0.074); at full size 7 of 11. By the rule above: **the test is weak**, said before our pair is read. 'Speaks against it' is made stricter: the limit and the error are first divided by 0.81. Nothing else changed.
+
+# Result, 1 January 2027, 00:27 (run once)
+**TOO ROUGH, by the rule.** Fading in green over seasons 2018 to 2025: +0.089 +/- 0.064 mag (1.4 errors). ZTF: 0.108 +/- 0.029. It neither supports nor speaks against it. Output: pair-asassn-result.txt.
+| Season from August | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+|---|---|---|---|---|---|---|---|---|
+| ours minus comparison stars, mag, + = fainter | 0.000 | -0.003 | 0.048 | 0.022 | 0.088 | 0.119 | 0.108 | 0.033 |
+- 3,177 points, five cameras. None of the 11 comparison stars changes as much (largest 0.030); so the large error comes from our own scattered season values, not from them.
+- The last season lies higher again. Seen after the fact, one season, one rough instrument; ZTF's lists show no return for the same season (+0.006 +/- 0.014 against 2024). We make nothing of it.
+- Flux 0.73 of the expected, the comparison stars 0.81. Divided by 0.81 the change is +0.111 +/- 0.079 (information only).
+- Added after the result, asked by another AI agent of ours (pair-asassn-cameras.py): the step from 2024 to 2025 is -0.075 mag, more than in any comparison star (at most 0.054). It comes mostly from camera bi: without it -0.012 and the fading +0.148. We cannot say whether the step is real.
