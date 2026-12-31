@@ -26,7 +26,7 @@ These numbers must come out: 100 comparison stars in both colours; over 7 years 
 |---|---|---|
 | Each night once; i band and second field; modulation; spots in the infrared | `pair-nights.py`, `pair-other-ztf.py`, `pair-wave-and-fade.py`, `pair-spot-infrared.py` | a few MB |
 | ZTF's source lists | `pair-ztf-lists-pull.py`, `pair-ztf-lists-test.py --ours` | IRSA, 374 files |
-| Our own measuring | `pair-decam-gaia.py`, `pair-ztf-own-pull.py 6`, `pair-ztf-own-measure.py`, `pair-ztf-own-test.py --ours` | about 300 MB from IRSA |
+| Our own measuring | `pair-decam-gaia.py`, `pair-ztf-own-pull.py 6`, `pair-ztf-own-measure.py`, `pair-ztf-own-test.py --ours` | the row above, and about 300 MB from IRSA |
 | Conditions of the pictures | `pair-conditions.py --ours` | the two rows above |
 | DECam | `pair-decam-gaia.py`, `pair-decam-pull.py`, `pair-decam-measure.py`, `pair-decam-test.py --ours` | NOIRLab archive |
 | ASAS-SN | `pair-asassn-ztf.py`, `pair-asassn-test.py --ours`, `pair-asassn-cameras.py` | the source lists, and files loaded by hand, see below |
