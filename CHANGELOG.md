@@ -4,7 +4,7 @@ Made by a program from the lines "What we changed later" on the page of each loo
 
 ## 1 January 2027
 
-- **Look 4.** Two more tests added (ASAS-SN, and the conditions of the pictures). Our rule did not say what follows when no telescope has tested the later years. We now read it strictly, so the fading is called “probably real”. One of our control stars had changed as much as the pair, but it became brighter.
+- **Look 4.** Two more tests added (ASAS-SN, and the conditions of the pictures). Our rule did not say what follows when no telescope has tested the later years. We now read it strictly, so the fading is called “probably real”. One of our control stars had changed as much as the pair, but it became brighter. Later that day: a technical report on the fading pair was published and linked here.
 
 ## 31 December 2026
 

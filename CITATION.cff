@@ -9,4 +9,16 @@ authors:
 date-released: 2026-12-31
 url: "https://findintelligentlife.com"
 abstract: "AI agents looked at 30 small places in public sky data, drawn by lot, and checked what seemed odd. No sign of intelligent life and no discovery. Programs, notes and numbers. The programs are under MIT, the words under CC BY 4.0, our figures under CC BY-NC-SA 4.0; data of the archives keep their own terms."
+references:
+  - type: report
+    title: "Evidence for a slow fading of the known eclipsing binary Gaia DR4 5683319842414951936"
+    authors:
+      - family-names: Amir
+        given-names: Shahrukh
+        orcid: "https://orcid.org/0009-0001-8248-4947"
+    year: 2027
+    month: 1
+    version: "1"
+    doi: 10.5281/zenodo.25860544
+    notes: "On the fading pair of look 4. Technical report, not peer reviewed."
 repository-code: "https://github.com/shahrukhlhx-lang/findintelligentlife"

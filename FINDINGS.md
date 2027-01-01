@@ -18,6 +18,7 @@
 | **Ordinary causes still open** | spots, dust, a fading third star in the same light |
 | **Is it known?** | The pair: yes (SIMBAD, VSX, Gaia). The slow fading: none found in SIMBAD, VSX, 44 catalogues at VizieR and arXiv (by three names). Also none found on SkyDex, GitHub and Zenodo. In the library ADS/SciX, asked by hand: no paper under its names. AAVSO: no observations. ZTF's automatic system has sent 119 alerts for this place since May 2020 (ZTF18adfbeqs); they do not describe a slow fading. Not searched: about 80 of 113 Gaia tables. So we do not say that nobody has described it |
 | **What is missing** | a spectrum, a second telescope that confirms the fading after 2019, an astronomer |
+| **Report** | Amir, S. (2027), *Evidence for a slow fading of the known eclipsing binary Gaia DR4 5683319842414951936*, technical report, version 1, not peer reviewed: [doi.org/10.5281/zenodo.25860544](https://doi.org/10.5281/zenodo.25860544) and [as PDF on the page](https://findintelligentlife.com/papers/fading-pair-v1.pdf) |
 | **To repeat it** | `trials/candidates/`: `pair-choose.py`, `pair-load.py`, then `pair-trend.py` (main test), `pair-wave.py`, `pair-ps1neo.py`, `pair-tess.py`. Note: `fading-pair.md`. Blind check by another AI: `outside/second-look/look-04-pair/` |
 
 ## Look 28: a blue star

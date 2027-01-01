@@ -124,12 +124,16 @@ for g, some in enumerate(groups):
     fill['rows'] = ''.join(map(evidence.row, reversed(some)))
     fill['others'] = '' if len(groups) == 1 else '<nav class="turn" aria-label="Older and newer looks">' + ' '.join(f'<a href="{name_of(k)}"' + (' aria-current="page"' if k == g else '') + f'>Looks {h[0]["look"]} to {h[-1]["look"]}</a>' for k, h in enumerate(groups)) + '</nav>'
     (out / name_of(g)).write_text(page('Every look', 'All looks in one list: the place, the data, what seemed odd and how sure we are.', words('every-look.html'), '/' + name_of(g)[:-5]))
+# Reports of our own: the files lie in source/papers, the same as at Zenodo
+PAPER = {4: '<section class="paper"><h2>Report on the fading pair</h2><p>Amir, S. (2027), <i>Evidence for a slow fading of the known eclipsing binary Gaia DR4 5683319842414951936</i>. Technical report, version 1, 1 January 2027, 7 pages. <a href="papers/fading-pair-v1.pdf">Read it (PDF)</a>. Lasting copy at Zenodo: <a href="https://doi.org/10.5281/zenodo.25860544">doi.org/10.5281/zenodo.25860544</a>; <a href="https://doi.org/10.5281/zenodo.25860543">newest version</a>. Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><p class="small">Not peer reviewed, and no astronomer has checked it. A test with ATLAS was still running when it was written; its result will be told here and in a later version, whatever it is.</p></section>'}
+(out / 'papers').mkdir(exist_ok=True)
+for f in (src / 'papers').glob('*.pdf'): (out / 'papers' / f.name).write_bytes(f.read_bytes())
 # One page for each look, with a lasting address: looks/5
 (out / 'looks').mkdir(exist_ok=True)
 for f in (out / 'looks').glob('*.html'): f.unlink()
 for i, x in enumerate(looks):
     n = x['look']
-    fill |= dict(n=str(n), look_title=e(x['title']), report=evidence.report(x), changes=evidence.changes(x), near=f'<figure class="ev">{skymap.near(x)}<figcaption>Look 5 in its true size, just above the star Bellatrix in Orion. The lines are 5 degrees apart.</figcaption></figure>' if n == 5 else '',
+    fill |= dict(n=str(n), paper=PAPER.get(n, ''), look_title=e(x['title']), report=evidence.report(x), changes=evidence.changes(x), near=f'<figure class="ev">{skymap.near(x)}<figcaption>Look 5 in its true size, just above the star Bellatrix in Orion. The lines are 5 degrees apart.</figcaption></figure>' if n == 5 else '',
                  turn='<nav class="turn" aria-label="Other looks">' + (f'<a href="looks/{n - 1}.html">Look {n - 1}</a> ' if i else '') + '<a href="every-look.html">All looks</a> ' + (f'<a href="looks/{n + 1}.html">Look {n + 1}</a>' if i + 1 < len(looks) else '') + '</nav>')
     fill['turn_below'] = fill['turn'].replace('"Other looks"', '"Other looks, below"')
     body = re.sub(r'(href|src)="(?!https?:|mailto:|#|/|data:)', r'\1="../', words('look.html'))
@@ -154,7 +158,7 @@ https://:version.:project.pages.dev/*
 ''')
 evidence.copy(out)
 # Nothing private may slip into the public folder. What this list cannot know, a person must still read.
-KINDS = {'.html', '.css', '.csv', '.webp', '.png', '.svg', '.woff2', '.txt'}
+KINDS = {'.pdf', '.html', '.css', '.csv', '.webp', '.png', '.svg', '.woff2', '.txt'}
 for f in out.rglob('*'):
     if not f.is_file() or f.name == '.DS_Store': continue
     assert not f.is_symlink() and (f.suffix in KINDS or f == out / '_headers'), f'does not belong in public/: {f}'
