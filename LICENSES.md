@@ -7,6 +7,7 @@ The file `LICENSE` (MIT) is for the programs only. This page says what holds for
 | **Programs:** `.py`, `.sh`, `.c`, `.css`, and the page templates in `site/source/*.html` without their words | [MIT](LICENSE), holder findintelligentlife | use them for anything, keep the notice, no warranty |
 | **Our words:** notes, `.md` files, the words of the page, also where they stand inside a program, a template or a `.json` file | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | name findintelligentlife, link to the page or to this repository, say what you changed |
 | **Our drawings and our part of the figures:** the scenes, the map, plots, marks and labels | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | the same, and not for commercial use; changed versions only under the same licence |
+| **Exception: the two figures of the report "Evidence for a slow fading of the known eclipsing binary Gaia DR4 5683319842414951936"** (made by `trials/candidates/pair-paper-figure.py` and `pair-paper-figure-2.py`), and the report itself | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), where we hold rights | name the author and the report |
 | **Fonts** in `site/public/fonts/` | SIL Open Font License 1.1, texts beside them | they belong to their makers |
 | **Name and logo** (findintelligentlife, the chair in the stars) | **not given** | do not use them as your own, or as if we stood behind your work |
 

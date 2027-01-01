@@ -106,4 +106,4 @@ Author: Shahrukh Amir (<a href="https://orcid.org/0009-0001-8248-4947">ORCID</a>
 **A check by another AI is not a peer review.** Where a note says "checked", "second look" or "another agent", a program did it, not a human expert.
 
 ## Rights
-Programs: MIT (`LICENSE`). Our words: CC BY 4.0. Our drawings and our part of the figures: CC BY-NC-SA 4.0. Data from archives keep the rights of their archive, and we claim none in them. The name and the logo are not given. The details are in `LICENSES.md`. To cite: `CITATION.cff`.
+Programs: MIT (`LICENSE`). Our words: CC BY 4.0. Our drawings and our part of the figures: CC BY-NC-SA 4.0, except the two figures of the report on the fading pair: CC BY 4.0. Data from archives keep the rights of their archive, and we claim none in them. The name and the logo are not given. The details are in `LICENSES.md`. To cite: `CITATION.cff`.
