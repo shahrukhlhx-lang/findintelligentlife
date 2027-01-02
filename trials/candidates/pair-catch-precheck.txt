@@ -1,0 +1,2 @@
+ATLAS o: put in 0.090 before the correction, 27 comparison stars: came out middle 0.0874, smallest 0.0856, largest 0.0886
+CATALINA Mt. Bigelow: put in 0.090 before the correction, 26 comparison stars: came out middle 0.0922, smallest 0.0905, largest 0.0950

@@ -132,3 +132,31 @@ Existing spectra: ESO timed out for the pair; DESI DR1: none within 0.02 degrees
 
 ## Added, 31 December 2026, 23:29: wave and fading fitted together (pair-wave-and-fade.py)
 Seasons with 9 or more nights, corrected with the comparison stars (this note said "no comparison stars" until 1 January 2027; the program always used them). 2018 to 2024: red 0.089 +/- 0.007 without the wave, 0.092 +/- 0.011 with it (2021 left out, 8 nights); green 0.115 +/- 0.017 and 0.119 +/- 0.016. So the wave on few nights does not make the fading.
+
+## Added, 1 January 2027: other ways without the ATLAS queue (dates and names only, no brightness)
+| Archive | What there is | State |
+|---|---|---|
+| ATLAS-VAR (J/AJ/156/241, asked at the VizieR mirror in China; the main server was down) | our star is **not** in it (none within 5 arcsec; the nearest entry is 5.8 arcmin away). It also covers only the first two years of ATLAS, before the fading | done |
+| Las Cumbres (LCO) | 2 reduced pictures of 2025 without a filter, from a 0.4 m telescope; none from 2018 to 2024 | no series, not usable |
+| ESO archive | infrared pictures of 2012, NGTS of 2016, nothing later that covers the place | done, too early |
+The DECam pictures of 30 December 2026 (public from 29 March 2027) stay the best new second witness besides ATLAS.
+
+
+
+
+**More archives asked by place, 2 January 2027 (outside AI's list; coordinates only, no brightness).**
+| Archive | At our star | Does the search work? |
+|---|---|---|
+| KMTNet, KASI map of all pictures (30% of the sky) | **not covered**; nearest covered place about 0.8 degrees east | yes: galactic centre field covered |
+| Subaru (HSC and others), Kiso, MITSuME, Kanata through SMOKA | none within 0.5 degrees; nearest small pictures of 2016 and 2023, 0.7 to 0.9 degrees away; HSC none within 1 degree | yes: COSMOS |
+| Liverpool Telescope | none within 10 arcmin | yes: M51 |
+| Isaac Newton and William Herschel | none within 30 arcmin | yes for the INT: M31 |
+| CADC (CFHT, UKIRT and others) | one CFHT picture in i of 2006; DECam (known, 2017); infrared of 2006; NEOSSat 3 of May 2025, not looked at | answered |
+| ESO raw pictures (VST, VISTA) | no VST; VISTA 2011/12; one EFOSC of 2020 nearby; an air glow camera (OASIS), useless for one star | answered |
+| MAST (Hubble and others) | TESS, Pan-STARRS, GALEX, all known | answered |
+| Swift, XMM | no Swift UVOT and no XMM pointing within 0.5 degrees; three short Swift pointings nearby without UVOT entry | answered |
+| GOTO, MASTER, Rubin | no open search by place used: GOTO as the outside text says itself; the other two not looked at | - |
+Done before: LCO, AAVSO, ESO products, DECam. **Result: no series from 2018 to 2024 besides ZTF and ATLAS.** (Corrected the same day: NASA's archive of asteroid surveys also has Catalina since 2019, see below.)
+
+## 2 January 2027: two other surveys
+Images of ATLAS and Catalina from NASA's open archive (CATCH), measured by us, star opened only after all trials. Per six years: **ATLAS o 0.082 +/- 0.010 (2018 to 2024), Catalina 0.077 +/- 0.023 (2019 to 2024); ZTF red 0.087 over the same seasons.** 0 of 27 and 0 of 26 comparison stars as much. Both trials missed the required 80% (78.5% and 66%), so by our rule: too rough to decide, no confirmation, but support. Plan, trials and result: pair-catch-plan.md, pair-catch-result.txt.

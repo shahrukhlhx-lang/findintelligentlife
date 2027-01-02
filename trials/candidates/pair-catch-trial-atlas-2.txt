@@ -1,0 +1,9 @@
+
+## ATLAS o
+   atlas_haleakela o: pictures 670, kept 605, scatter of setting stars 0.030, nights {2015: 11, 2016: 9, 2017: 16, 2018: 18, 2019: 25, 2020: 28, 2021: 21, 2022: 7, 2023: 2, 2024: 4, 2025: 23, 2026: 4}
+   atlas_mauna_loa o: pictures 1240, kept 1085, scatter of setting stars 0.031, nights {2016: 10, 2017: 45, 2018: 39, 2019: 59, 2020: 43, 2021: 45, 2022: 4, 2023: 1, 2024: 15, 2025: 18, 2026: 2}
+   atlas_rio_hurtado o: pictures 1375, kept 1199, scatter of setting stars 0.030, nights {2021: 67, 2022: 71, 2023: 60, 2024: 63, 2025: 40}
+   atlas_sutherland o: pictures 1019, kept 916, scatter of setting stars 0.030, nights {2021: 23, 2022: 58, 2023: 53, 2024: 64, 2025: 33, 2026: 1}
+   comparison stars 27: change middle +0.002, spread 0.008, largest [0.015 0.014 0.013 0.009 0.009]
+   trial, added 0: found middle +0.000 scatter 0.008 usual E 0.012; answers in % {'CONTRADICTED': 69.0, 'TOO ROUGH': 31.0}
+   trial, added 0.09: found middle +0.087 scatter 0.008 usual E 0.010; answers in % {'CONFIRMED': 71.5, 'FADING SEEN, ONE TELESCOPE DECIDES': 7.0, 'TOO ROUGH': 21.5}

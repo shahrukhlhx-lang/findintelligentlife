@@ -1,0 +1,2 @@
+zr pairs 20 different pictures 40 different nights 40 as measured 0.0507 +- 0.0068 mean years 3.16 median 3.20 pairs later fainter 19
+zg pairs 13 different pictures 26 different nights 26 as measured 0.0583 +- 0.0083 mean years 2.92 median 2.16 pairs later fainter 13

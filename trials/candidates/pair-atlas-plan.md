@@ -43,3 +43,8 @@ o is redder than ZTF red; spots or dust would make D a little smaller than Z (du
 **Read by another AI agent of ours, 1 January 2027, before 00:57:** "not ready", seven points; all are in the text above and in the programs, before any request in the new form.
 The first plan is public (commit 57d8eea). The paper tells the change and its reason.
 **Program tried on made-up light, 00:57:** no fading put in: +0.001 +/- 0.012; 0.10 put in: +0.098 +/- 0.012. (Made-up noise is kinder than the real one; the trial on the real comparison stars comes before ours is read.)
+
+## The queue, read from the server's own code · 1 January 2027
+github.com/lukeshingles/atlasserver, commit d456ec0 (27 December 2026), file forcephot/queue.py. Lowest number goes first: run time already used (half counts after 7 days) + expected time of each own request before it - a quarter of the time waited. So waiting does help, slowly. An account younger than 7 days counts as having used at least the middle amount of all users: ours is that young until about 7 January. Shorter requests are not preferred as such, but cost less. A request sent again loses its waiting time.
+First request of ours: place 7,494 (12:55), 7,685 (13:10), 7,651 (15:55), 7,662 (16:14), 7,643 (16:21), local time.
+**Only early and late seasons?** Looked at, not done: season 2018 is mostly Hawaii, 2024 mostly Chile and South Africa, and only 2021 ties them. With three seasons, leaving one out is no longer possible. The saving is at the end of the line, not for our star's own requests. The plan stays.

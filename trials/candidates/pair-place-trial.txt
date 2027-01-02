@@ -1,0 +1,46 @@
+
+## zr
+ A no phase: pairs 20, years between 3.2 (1.6 to 5.7), late minus early x -4 y +16 px; early seasons {2018: 2, 2020: 18} late {2022: 8, 2023: 3, 2024: 9}
+    own: added 0: found middle +0.001, scatter 0.009, usual error 0.012, above 3 errors 0%
+    own: added 0.1: found middle +0.099, scatter 0.008, usual error 0.013, above 3 errors 100%
+    own: comparison stars 9 unchanged: middle +0.001 spread 0.008 largest [0.014 0.009 0.009 0.007]; ENOUGH POWER: True
+    lists: added 0: found middle +0.001, scatter 0.011, usual error 0.014, above 3 errors 0%
+    lists: added 0.1: found middle +0.099, scatter 0.010, usual error 0.014, above 3 errors 100%
+    lists: comparison stars 100 unchanged: middle -0.000 spread 0.008 largest [0.027 0.021 0.02  0.02 ]; ENOUGH POWER: True
+ B phase: pairs 13, years between 2.7 (1.7 to 4.3), late minus early x +4 y +16 px; early seasons {2020: 13} late {2022: 7, 2023: 2, 2024: 4}
+    own: added 0: found middle +0.003, scatter 0.014, usual error 0.014, above 3 errors 0%
+    own: added 0.1: found middle +0.105, scatter 0.014, usual error 0.013, above 3 errors 100%
+    own: comparison stars 9 unchanged: middle +0.002 spread 0.008 largest [0.017 0.016 0.016 0.014]; ENOUGH POWER: True
+    lists: added 0: found middle +0.000, scatter 0.015, usual error 0.016, above 3 errors 0%
+    lists: added 0.1: found middle +0.101, scatter 0.015, usual error 0.015, above 3 errors 100%
+    lists: comparison stars 100 unchanged: middle +0.001 spread 0.011 largest [0.036 0.029 0.029 0.026]; ENOUGH POWER: True
+ A, 20 px: pairs 8, years between 2.4 (1.6 to 4.0), late minus early x +1 y +9 px; early seasons {2020: 8} late {2022: 6, 2024: 2}
+    own: added 0: found middle -0.004, scatter 0.021, usual error 0.025, above 3 errors 0%
+    own: added 0.1: found middle +0.101, scatter 0.022, usual error 0.026, above 3 errors 70%
+    own: comparison stars 9 unchanged: middle -0.003 spread 0.012 largest [0.016 0.013 0.013 0.012]; ENOUGH POWER: False
+    lists: added 0: found middle -0.006, scatter 0.028, usual error 0.026, above 3 errors 0%
+    lists: added 0.1: found middle +0.102, scatter 0.030, usual error 0.027, above 3 errors 66%
+    lists: comparison stars 100 unchanged: middle -0.002 spread 0.020 largest [0.056 0.05  0.049 0.043]; ENOUGH POWER: False
+
+## zg
+ A no phase: pairs 13, years between 2.9 (1.6 to 5.8), late minus early x +2 y +19 px; early seasons {2018: 1, 2020: 12} late {2022: 7, 2023: 1, 2024: 5}
+    own: added 0: found middle +0.000, scatter 0.028, usual error 0.023, above 3 errors 0%
+    own: added 0.1: found middle +0.101, scatter 0.029, usual error 0.023, above 3 errors 85%
+    own: comparison stars 9 unchanged: middle +0.002 spread 0.023 largest [0.063 0.041 0.022 0.02 ]; ENOUGH POWER: True
+    lists: added 0: found middle +0.002, scatter 0.016, usual error 0.018, above 3 errors 0%
+    lists: added 0.1: found middle +0.102, scatter 0.015, usual error 0.018, above 3 errors 100%
+    lists: comparison stars 100 unchanged: middle +0.002 spread 0.014 largest [0.055 0.036 0.035 0.03 ]; ENOUGH POWER: True
+ B phase: pairs 5, years between 2.5 (1.6 to 4.0), late minus early x -4 y +11 px; early seasons {2020: 5} late {2022: 3, 2024: 2}
+    own: added 0: found middle +0.004, scatter 0.035, usual error 0.036, above 3 errors 0%
+    own: added 0.1: found middle +0.103, scatter 0.036, usual error 0.036, above 3 errors 31%
+    own: comparison stars 9 unchanged: middle +0.006 spread 0.036 largest [0.036 0.03  0.029 0.025]; ENOUGH POWER: False
+    lists: added 0: found middle -0.000, scatter 0.036, usual error 0.028, above 3 errors 0%
+    lists: added 0.1: found middle +0.102, scatter 0.042, usual error 0.028, above 3 errors 54%
+    lists: comparison stars 98 unchanged: middle +0.001 spread 0.028 largest [0.072 0.064 0.06  0.059]; ENOUGH POWER: False
+ A, 20 px: pairs 4, years between 1.8 (1.7 to 2.0), late minus early x +13 y +6 px; early seasons {2020: 4} late {2022: 4}
+    own: added 0: found middle +nan, scatter nan, usual error nan, above 3 errors nan%
+    own: added 0.1: found middle +nan, scatter nan, usual error nan, above 3 errors nan%
+    own: comparison stars 0 unchanged: middle +nan spread nan largest []; ENOUGH POWER: False
+    lists: added 0: found middle +nan, scatter nan, usual error nan, above 3 errors nan%
+    lists: added 0.1: found middle +nan, scatter nan, usual error nan, above 3 errors nan%
+    lists: comparison stars 0 unchanged: middle +nan spread nan largest []; ENOUGH POWER: False

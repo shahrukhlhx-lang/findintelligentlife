@@ -1,0 +1,6 @@
+
+## CATALINA Mt. Bigelow
+   catalina_bigelow open: pictures 483, kept 450, scatter of setting stars 0.036, nights {2019: 20, 2020: 28, 2021: 32, 2022: 24, 2023: 48, 2024: 56, 2025: 38, 2026: 2}
+   comparison stars 26: change middle +0.002, spread 0.036, largest [0.104 0.069 0.045 0.039 0.036]
+   trial, added 0: found middle +0.000 scatter 0.032 usual E 0.036; answers in % {'TOO ROUGH': 96.5, 'CONTRADICTED': 3.5}
+   trial, added 0.09: found middle +0.089 scatter 0.030 usual E 0.036; answers in % {'TOO ROUGH': 100.0}

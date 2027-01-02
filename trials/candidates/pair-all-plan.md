@@ -50,3 +50,11 @@ With about 1,200 countable others even zero finds give an upper end of 0.3%. So 
 
 ## What it cannot show
 Whether the pair's fading is in the star or in the camera, or what causes it. One field, one telescope. Rare does not mean new, and nothing here points to anything artificial. The result goes into version 2 whatever it is.
+
+## Result · 1 January 2027, run once at 12:16 UTC, after the plan was public (commit 7bad2b8)
+Numbers: `pair-all-result.txt`, `pair-all-changes.csv`. **Main group: 0 of 1,213 others change as much as the pair, by both counts and both thresholds** (95%: under 0.32%). Trial: 94% of the planted fadings found. Sentence by the rule: **"uncommon among the measurable objects of this field"**. Everything measurable: 9 or 10 of 3,150 by size (6 of them active galaxies by Gaia's class, all fainter than r 18), 1 of 3,139 by score (the probable quasar). Not countable in the main group: 69 without enough points or match, 201 with too few references of like colour.
+State: not yet recounted by a second program; not public.
+
+**Recounted with a second program (Codex, 1 January 2027): the same numbers, 0 of 1,213.** It found what the count cannot see: among the 201 main-group objects with too few references there is one that fades more than the pair, Gaia 5682962776013791104, +0.22 mag in g and +0.15 in r with only 13 and 8 references. By the rule it stays out of the count, but every text that gives "0 of 1,213" must name it. The 201 are mostly red, and 49 of the field's 108 stars of Gaia's class SOLARLIKE are among them: the count leaves out many spotted stars.
+
+**Added afterwards, 1 January 2027:** the hole near the pair is made by a very bright star (Gaia G 5.4, 7.8 arcmin from the pair). Version 1 of the report does not mention it. Of 80 main-group objects closer to it than 9 arcmin, none faded by more than 0.017 mag in either band, and their middle is -0.002. So no general effect of its light; a reflection that hits only the pair's place is not excluded.

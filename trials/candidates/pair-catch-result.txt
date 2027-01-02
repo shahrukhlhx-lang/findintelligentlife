@@ -1,0 +1,20 @@
+NOTE, added afterwards: the word CONFIRMED below is printed by the program, which does not know that the trial was not passed (78.5% of 80%). By the plan the answer of both tests is: too rough to decide. See pair-catch-plan.md.
+
+## ATLAS o
+   atlas_haleakela o: pictures 670, kept 605, scatter of setting stars 0.030, nights {2015: 11, 2016: 9, 2017: 16, 2018: 18, 2019: 25, 2020: 28, 2021: 21, 2022: 7, 2023: 2, 2024: 4, 2025: 23, 2026: 4}
+   atlas_mauna_loa o: pictures 1240, kept 1085, scatter of setting stars 0.031, nights {2016: 10, 2017: 45, 2018: 39, 2019: 59, 2020: 43, 2021: 45, 2022: 4, 2023: 1, 2024: 15, 2025: 18, 2026: 2}
+   atlas_rio_hurtado o: pictures 1375, kept 1199, scatter of setting stars 0.030, nights {2021: 67, 2022: 71, 2023: 60, 2024: 63, 2025: 40}
+   atlas_sutherland o: pictures 1019, kept 916, scatter of setting stars 0.030, nights {2021: 23, 2022: 58, 2023: 53, 2024: 64, 2025: 33, 2026: 1}
+   comparison stars 27: change middle +0.002, spread 0.008, largest [0.015 0.014 0.013 0.009 0.009]
+   OURS: D = +0.082 +- 0.010 (8.1 E); seasons {2018: 0.0, 2019: 0.022, 2020: 0.02, 2021: 0.036, 2022: 0.048, 2023: 0.082, 2024: 0.079}; parts {'line': np.float64(0.01), 'season_out': np.float64(0.01), 'telescope_out': np.float64(0.01), 'nights': 0.007, 'stars': np.float64(0.008)}; without one telescope {'atlas_haleakela': (np.float64(0.092), np.float64(0.01)), 'atlas_mauna_loa': (np.float64(0.071), np.float64(0.012)), 'atlas_rio_hurtado': (np.float64(0.082), np.float64(0.011)), 'atlas_sutherland': (np.float64(0.078), np.float64(0.01))}; comparison stars as much 0 of 27
+   OURS, circle m10: D = +0.083 +- 0.012 (7.1 E); seasons {2018: 0.0, 2019: 0.016, 2020: 0.021, 2021: 0.034, 2022: 0.048, 2023: 0.083, 2024: 0.075}; parts {'line': np.float64(0.01), 'season_out': np.float64(0.012), 'telescope_out': np.float64(0.005), 'nights': 0.006, 'stars': np.float64(0.003)}; without one telescope {'atlas_haleakela': (np.float64(0.088), np.float64(0.009)), 'atlas_mauna_loa': (np.float64(0.078), np.float64(0.013)), 'atlas_rio_hurtado': (np.float64(0.088), np.float64(0.012)), 'atlas_sutherland': (np.float64(0.079), np.float64(0.009))}; comparison stars as much 0 of 27
+   OURS, circle m20: D = +0.081 +- 0.012 (6.9 E); seasons {2018: 0.0, 2019: 0.019, 2020: 0.027, 2021: 0.04, 2022: 0.048, 2023: 0.078, 2024: 0.08}; parts {'line': np.float64(0.007), 'season_out': np.float64(0.006), 'telescope_out': np.float64(0.012), 'nights': 0.008, 'stars': np.float64(0.01)}; without one telescope {'atlas_haleakela': (np.float64(0.091), np.float64(0.01)), 'atlas_mauna_loa': (np.float64(0.068), np.float64(0.011)), 'atlas_rio_hurtado': (np.float64(0.08), np.float64(0.01)), 'atlas_sutherland': (np.float64(0.075), np.float64(0.01))}; comparison stars as much 0 of 26
+   ANSWER ATLAS o: CONFIRMED
+
+## CATALINA Mt. Bigelow
+   catalina_bigelow open: pictures 953, kept 933, scatter of setting stars 0.027, nights {2019: 20, 2020: 29, 2021: 33, 2022: 25, 2023: 48, 2024: 65, 2025: 53, 2026: 2}
+   comparison stars 26: change middle +0.003, spread 0.014, largest [0.062 0.036 0.031 0.023 0.021]
+   OURS: D = +0.077 +- 0.023 (3.3 E); seasons {2019: 0.0, 2020: -0.007, 2021: 0.009, 2022: 0.018, 2023: 0.058, 2024: 0.049}; parts {'line': np.float64(0.018), 'season_out': np.float64(0.023), 'telescope_out': 0, 'nights': 0.009, 'stars': np.float64(0.014)}; without one telescope {}; comparison stars as much 0 of 26
+   OURS, circle m10: D = +0.075 +- 0.023 (3.3 E); seasons {2019: 0.0, 2020: -0.006, 2021: 0.005, 2022: 0.016, 2023: 0.056, 2024: 0.048}; parts {'line': np.float64(0.018), 'season_out': np.float64(0.023), 'telescope_out': 0, 'nights': 0.008, 'stars': np.float64(0.012)}; without one telescope {}; comparison stars as much 0 of 27
+   OURS, circle m20: D = +0.084 +- 0.023 (3.6 E); seasons {2019: 0.0, 2020: -0.006, 2021: 0.007, 2022: 0.025, 2023: 0.061, 2024: 0.054}; parts {'line': np.float64(0.018), 'season_out': np.float64(0.023), 'telescope_out': 0, 'nights': 0.008, 'stars': np.float64(0.021)}; without one telescope {}; comparison stars as much 0 of 26
+   ANSWER CATALINA Mt. Bigelow: TOO ROUGH

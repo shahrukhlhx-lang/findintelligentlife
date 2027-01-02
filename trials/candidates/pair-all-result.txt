@@ -1,0 +1,130 @@
+TRIAL 300 found 0.943 before 0.0
+   r 15.5 39 found 0.949
+   r 16.0 37 found 1.0
+   r 16.5 68 found 0.971
+   r 17.0 67 found 0.94
+   r 17.5 89 found 0.899
+left out, by half magnitude in r:
+   (12.0, 'a season with fewer than 5 points in r') 1
+   (12.0, 'measurable') 11
+   (12.0, 'shared match') 2
+   (12.5, 'a season with fewer than 5 points in g') 2
+   (12.5, 'measurable') 35
+   (12.5, 'no match in g') 1
+   (13.0, 'a season with fewer than 5 points in g') 2
+   (13.0, 'a season with fewer than 5 points in r') 1
+   (13.0, 'measurable') 50
+   (13.5, 'a season with fewer than 5 points in r') 2
+   (13.5, 'measurable') 59
+   (13.5, 'shared match') 2
+   (14.0, 'a season with fewer than 5 points in g') 4
+   (14.0, 'measurable') 109
+   (14.0, 'shared match') 4
+   (14.5, 'a season with fewer than 5 points in g') 3
+   (14.5, 'a season with fewer than 5 points in r') 2
+   (14.5, 'measurable') 122
+   (14.5, 'shared match') 6
+   (15.0, 'a season with fewer than 5 points in g') 7
+   (15.0, 'a season with fewer than 5 points in r') 1
+   (15.0, 'measurable') 161
+   (15.0, 'no match in g') 1
+   (15.0, 'shared match') 6
+   (15.5, 'a season with fewer than 5 points in g') 8
+   (15.5, 'a season with fewer than 5 points in r') 3
+   (15.5, 'measurable') 206
+   (15.5, 'no match in g') 2
+   (15.5, 'shared match') 6
+   (16.0, 'a season with fewer than 5 points in g') 7
+   (16.0, 'a season with fewer than 5 points in r') 1
+   (16.0, 'measurable') 251
+   (16.0, 'no match in g') 2
+   (16.0, 'shared match') 10
+   (16.5, 'a season with fewer than 5 points in g') 13
+   (16.5, 'a season with fewer than 5 points in r') 3
+   (16.5, 'measurable') 329
+   (16.5, 'shared match') 4
+   (17.0, 'a season with fewer than 5 points in g') 11
+   (17.0, 'a season with fewer than 5 points in r') 4
+   (17.0, 'measurable') 374
+   (17.0, 'no match in g') 3
+   (17.0, 'shared match') 10
+   (17.5, 'a season with fewer than 5 points in g') 16
+   (17.5, 'a season with fewer than 5 points in r') 4
+   (17.5, 'measurable') 422
+   (17.5, 'no match in g') 5
+   (17.5, 'shared match') 9
+   (18.0, 'a season with fewer than 5 points in g') 21
+   (18.0, 'a season with fewer than 5 points in r') 3
+   (18.0, 'measurable') 490
+   (18.0, 'no match in g') 4
+   (18.0, 'shared match') 9
+   (18.5, 'a season with fewer than 5 points in g') 78
+   (18.5, 'a season with fewer than 5 points in r') 7
+   (18.5, 'measurable') 587
+   (18.5, 'no match in g') 9
+   (18.5, 'shared match') 9
+   (19.0, 'a season with fewer than 5 points in g') 330
+   (19.0, 'a season with fewer than 5 points in r') 6
+   (19.0, 'measurable') 370
+   (19.0, 'no match in g') 66
+   (19.0, 'shared match') 8
+   (19.5, 'a season with fewer than 5 points in g') 190
+   (19.5, 'a season with fewer than 5 points in r') 1
+   (19.5, 'measurable') 192
+   (19.5, 'no match in g') 504
+   (20.0, 'a season with fewer than 5 points in g') 160
+   (20.0, 'a season with fewer than 5 points in r') 10
+   (20.0, 'measurable') 46
+   (20.0, 'no match in g') 836
+   (20.5, 'a season with fewer than 5 points in g') 2
+   (20.5, 'no match in g') 770
+too few references: 663 of 3814 ; main group 201
+
+## MAIN, pair unmasked: g +0.124+-0.009 score 17.6, r +0.090+-0.006 score 16.0
+size: 0 of 1213 = 0.00% (-0.00 to 0.32), fading 0, brightening 0
+    without those Gaia calls variable: 0 of 1142
+score: 0 of 1213 = 0.00% (-0.00 to 0.32), fading 0, brightening 0
+    without those Gaia calls variable: 0 of 1142
+
+## MAIN, pair masked: g +0.120+-0.017 score 17.0, r +0.089+-0.006 score 15.8
+size: 0 of 1213 = 0.00% (-0.00 to 0.32), fading 0, brightening 0
+    without those Gaia calls variable: 0 of 1142
+score: 0 of 1213 = 0.00% (-0.00 to 0.32), fading 0, brightening 0
+    without those Gaia calls variable: 0 of 1142
+
+## ALL, pair unmasked: g +0.124+-0.009 score 17.0, r +0.090+-0.006 score 15.8
+size: 9 of 3150 = 0.29% (0.15 to 0.54), fading 4, brightening 5
+    without those Gaia calls variable: 3 of 2926
+      5682895564070486912 AGN r 18.17 {'g': ([-0.457, 0.136], -33.8), 'r': ([-0.328, 0.109], -29.5)}
+      5682897183274391552  r 18.1 {'g': ([-0.151, 0.017], -9.8), 'r': ([-0.12, 0.019], -10.7)}
+      5683288055360914432 AGN r 19.59 {'g': ([-0.231, 0.109], -6.2), 'r': ([-0.28, 0.108], -9.0)}
+      5683345539203505024  r 18.18 {'g': ([0.14, 0.124], 5.1), 'r': ([0.104, 0.095], 9.5)}
+      5683347635147638400  r 18.93 {'g': ([-0.534, 0.31], -12.4), 'r': ([-0.209, 0.123], -11.4)}
+      5683348597220364160 AGN r 19.07 {'g': ([-0.164, 0.26], -6.1), 'r': ([-0.119, 0.223], -5.6)}
+      5683353579382988416 AGN r 19.55 {'g': ([0.405, 0.208], 7.9), 'r': ([0.403, 0.203], 13.0)}
+      5683385980616430208 AGN r 19.28 {'g': ([0.265, 0.102], 9.4), 'r': ([0.275, 0.091], 11.8)}
+      5731015999697220736 AGN r 18.99 {'g': ([0.171, 0.095], 3.5), 'r': ([0.1, 0.064], 5.1)}
+score: 1 of 3139 = 0.03% (0.01 to 0.18), fading 0, brightening 1
+    without those Gaia calls variable: 0 of 2918
+      5682895564070486912 AGN r 18.17 {'g': ([-0.457, 0.136], -33.8), 'r': ([-0.328, 0.109], -29.5)}
+
+## ALL, pair masked: g +0.120+-0.017 score 16.4, r +0.089+-0.006 score 15.6
+size: 10 of 3150 = 0.32% (0.17 to 0.58), fading 4, brightening 6
+    without those Gaia calls variable: 3 of 2926
+      5682895564070486912 AGN r 18.17 {'g': ([-0.457, 0.136], -33.8), 'r': ([-0.328, 0.109], -29.5)}
+      5682897183274391552  r 18.1 {'g': ([-0.151, 0.017], -9.8), 'r': ([-0.12, 0.019], -10.7)}
+      5683288055360914432 AGN r 19.59 {'g': ([-0.231, 0.109], -6.2), 'r': ([-0.28, 0.108], -9.0)}
+      5683289120512833024 SOLARLIKE r 18.08 {'g': ([-0.122, 0.049], -4.5), 'r': ([-0.105, 0.021], -9.7)}
+      5683345539203505024  r 18.18 {'g': ([0.14, 0.124], 5.1), 'r': ([0.104, 0.095], 9.5)}
+      5683347635147638400  r 18.93 {'g': ([-0.534, 0.31], -12.4), 'r': ([-0.209, 0.123], -11.4)}
+      5683348597220364160 AGN r 19.07 {'g': ([-0.164, 0.26], -6.1), 'r': ([-0.119, 0.223], -5.6)}
+      5683353579382988416 AGN r 19.55 {'g': ([0.405, 0.208], 7.9), 'r': ([0.403, 0.203], 13.0)}
+      5683385980616430208 AGN r 19.28 {'g': ([0.265, 0.102], 9.4), 'r': ([0.275, 0.091], 11.8)}
+      5731015999697220736 AGN r 18.99 {'g': ([0.171, 0.095], 3.5), 'r': ([0.1, 0.064], 5.1)}
+score: 1 of 3139 = 0.03% (0.01 to 0.18), fading 0, brightening 1
+    without those Gaia calls variable: 0 of 2918
+      5682895564070486912 AGN r 18.17 {'g': ([-0.457, 0.136], -33.8), 'r': ([-0.328, 0.109], -29.5)}
+
+largest upper end 0.316 %
+SENTENCE: uncommon among the measurable objects of this field
+references from the same quarter: pair [np.float64(0.123), np.float64(0.088)] 0 of 517
