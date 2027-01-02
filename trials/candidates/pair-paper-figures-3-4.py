@@ -10,7 +10,7 @@ for b in 'rg':
     for c in C:
         k=c['oid_'+b]; m=mids(X[k][:,1],X[k][:,2]) if k in X else {}
         M.append([m[y] for y in Y] if set(me)<=set(m) else [np.nan]*len(Y))
-    M=np.array(M); M=M-M.mean(1)[:,None]; E=np.nanmedian(M,0); V[b]=(np.array([line(dict(zip(Y,m-E)))[0]*7 if np.isfinite(m).all() else np.nan for m in M]),line({y:me[y]-E[i] for i,y in enumerate(Y)}))
+    M=np.array(M); M=M-M.mean(1)[:,None]; E=np.nanmedian(M,0); V[b]=(np.array([line(dict(zip(Y,m-np.nanmedian(np.delete(M,i,0),0))))[0]*7 if np.isfinite(m).all() else np.nan for i,m in enumerate(M)]),line({y:me[y]-E[i] for i,y in enumerate(Y)}))
 f,a=plt.subplots(figsize=(3.35,3.1)); r,g=V['r'][0],V['g'][0]; a.axhline(0,c='#bbb',lw=.6); a.axvline(0,c='#bbb',lw=.6)
 a.plot(r,g,'o',ms=3.2,mfc='none',mec='#555',mew=.7,label='100 comparison stars'); a.errorbar(V['r'][1][0]*7,V['g'][1][0]*7,V['g'][1][1]*7,V['r'][1][1]*7,fmt='o',c='#c45a00',ms=5.5,lw=1.2,label='this star')
 a.set_xlabel('Change in $r$, 2017 to 2024 (mag)'); a.set_ylabel('Change in $g$ (mag; positive = fainter)'); a.legend(frameon=False,fontsize=8,loc='upper left'); a.set_xlim(-.03,.125); a.set_ylim(-.06,.165); plt.tight_layout(); plt.savefig(O/'figure-3.pdf'); plt.savefig(O/'figure-3.png',dpi=200)
